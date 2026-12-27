@@ -1,0 +1,704 @@
+{
+  "activity": {
+    "deleted_expense": "{actor, select, you {Je hebt de uitgave <expense/> verwijderd} other {<name/> heeft de uitgave <expense/> verwijderd}}",
+    "paid_for": "{actor, select, you {Je hebt <expense/> betaald} other {<name/> heeft <expense/> betaald}}",
+    "settled_up": "{actor, select, you {Je hebt vereffend} other {<name/> heeft vereffend}}",
+    "settled_up_in": "{actor, select, you {Je hebt vereffend in <group/>} other {<name/> heeft vereffend in <group/>}}",
+    "payers_two_paid_for": "{actor, select, you {Jij en <name/> hebben <expense/> betaald} other {<name/> en <other/> hebben <expense/> betaald}}",
+    "payers_many_paid_for": "{actor, select, you {Jij en {count, plural, one {# ander} other {# anderen}} hebben <expense/> betaald} other {<name/> en {count, plural, one {# ander} other {# anderen}} hebben <expense/> betaald}}"
+  },
+  "add": {
+    "add_more_friends": "Meer vrienden toevoegen",
+    "add_to_opossum_split": "Toevoegen aan Opossum Split",
+    "all_currencies": "Alle valuta",
+    "default_split_added_equal": "{count, plural, one {{names} staat nog niet in de standaardsplitsing en wordt gelijk meegenomen.} other {{names} staan nog niet in de standaardsplitsing en worden gelijk meegenomen.}}",
+    "default_split_added_share": "{count, plural, one {{names} staat nog niet in de standaardsplitsing en krijgt 1 aandeel.} other {{names} staan nog niet in de standaardsplitsing en krijgen elk 1 aandeel.}}",
+    "default_split_outdated": "De standaardsplitsing moet worden bijgewerkt voor de huidige leden, dus voorlopig wordt gelijk verdeeld.",
+    "default_split_used": "De standaardsplitsing van de groep wordt gebruikt.",
+    "empty_image_alt": "lege afbeelding",
+    "form_error": "Dit uitgavenformulier kon niet worden geladen.",
+    "invite_disabled": "Let op: uitnodigingen sturen is voorlopig uitgeschakeld vanwege spam",
+    "invite_failed": "Vriend uitnodigen mislukt",
+    "invite_warning": "Let op: gebruik 'uitnodiging sturen' niet bij een ongeldig e-mailadres, maar 'Toevoegen aan Opossum Split'. Je account wordt geblokkeerd als deze functie wordt misbruikt",
+    "no_currency": "Geen valuta gevonden.",
+    "recent": "Recent",
+    "search_currency": "Valuta zoeken",
+    "send_invite": "Uitnodiging sturen",
+    "split_waiting": "Er staat nog een uitnodiging open. Controleer de splitsing als die klaar is.",
+    "add_group_member": "Iemand uit de groep toevoegen"
+  },
+  "ads": {
+    "keeps_free": "Houdt Opossum Split gratis",
+    "sponsored": "Gesponsord"
+  },
+  "app_download": {
+    "dismiss": "Sluiten",
+    "drawer_description": "Download de Opossum Split-app voor iPhone of Android.",
+    "get_app": "Download de app",
+    "get_phone_app": "Download de app voor je telefoon:"
+  },
+  "auth": {
+    "account_deleted": "Je account is verwijderd.",
+    "code_invalid": "Die code is ongeldig of verlopen. Vraag een nieuwe aan.",
+    "otp_sent": "We hebben je een e-mail met de code gestuurd. Bekijk je inbox",
+    "rate_limited": "Te veel pogingen, probeer het over {count, plural, one {# minuut} other {# minuten}} opnieuw."
+  },
+  "delete_account": {
+    "balances_footer": "Deze blijven bij je vrienden staan. Misschien wil je eerst vereffenen.",
+    "code_hint": "We sturen een code naar {email} ter bevestiging.",
+    "code_hint_no_email": "We sturen je een code per e-mail ter bevestiging.",
+    "code_resent": "We hebben je een nieuwe code gestuurd",
+    "code_sent": "Voer de code in die we naar {email} hebben gestuurd om je account te verwijderen.",
+    "code_title": "Bekijk je e-mail",
+    "enter_code": "Voer de code van {length} tekens in",
+    "group_archived": "Wordt gearchiveerd",
+    "group_next_owner": "Gaat naar {name}",
+    "groups": "Groepen die je hebt gemaakt",
+    "groups_footer": "Groepen gaan over naar een ander lid en groepen met alleen jou worden gearchiveerd. Je blijft in groepen waar je nog een saldo hebt, zodat het vereffend kan worden.",
+    "permanent": "Dit kan niet ongedaan worden gemaakt.",
+    "removed": "Je naam en e-mailadres worden verwijderd en je wordt op alle apparaten uitgelogd.",
+    "resend_code": "Code opnieuw sturen",
+    "resend_code_in": "Code opnieuw sturen over {time}",
+    "shared": "Gedeelde uitgaven blijven bestaan voor de anderen, als 'Verwijderde gebruiker'.",
+    "too_many_attempts": "Te veel pogingen. Probeer het over {time} opnieuw."
+  },
+  "errors": {
+    "amount_too_large": "Dit bedrag is te hoog. Bedragen en saldo's mogen maximaal {max} zijn.",
+    "decimals": "Gebruik maximaal 2 decimalen.",
+    "give_one_share": "Geef minstens één lid een aandeel.",
+    "include_one_member": "Neem minstens één lid mee.",
+    "include_or_leave_out": "Neem elk lid mee of laat het weg.",
+    "members_changed": "De groepsleden zijn gewijzigd. Laad opnieuw en probeer het nog eens.",
+    "percentage_sum": "Percentages moeten samen 100% zijn.",
+    "share_range": "Gebruik een waarde van 0 tot 1.000.000.",
+    "paid_sum": "De betaalde bedragen moeten optellen tot het bedrag van de uitgave",
+    "repeating_one_payer": "Terugkerende uitgaven kunnen voorlopig maar één betaler hebben",
+    "fx_target_changed": "De valuta waarnaar deze uitgave wordt omgerekend, is veranderd. Laad de pagina opnieuw en controleer de koers.",
+    "fx_target_changed_payment": "De valuta waarnaar deze betaling wordt omgerekend, is veranderd. Laad de pagina opnieuw en controleer de koers."
+  },
+  "expense": {
+    "delete_failed": "Uitgave verwijderen mislukt",
+    "nothing": "Niets",
+    "user_gets_back": "{name} krijgt {amount} terug",
+    "you_get_back": "Je krijgt {amount} terug",
+    "payers_two": "{actor, select, you {Jij en {name} betaalden {amount}} other {{name} en {other} betaalden {amount}}}",
+    "payers_many": "{actor, select, you {Jij en {count, plural, one {# ander} other {# anderen}} betaalden {amount}} other {{name} en {count, plural, one {# ander} other {# anderen}} betaalden {amount}}}",
+    "added_via_api": "Toegevoegd via de API",
+    "added_via_app": "Toegevoegd via {name}",
+    "split_types": {
+      "ADJUSTMENT": "Splitsen met aanpassing",
+      "EXACT": "Splitsen op exacte bedragen",
+      "PERCENTAGE": "Splitsen op percentage",
+      "SHARE": "Splitsen op aandelen"
+    }
+  },
+  "feedback": {
+    "too_long": "Feedback mag maximaal 5000 tekens lang zijn"
+  },
+  "friend": {
+    "in_group": "in {group}"
+  },
+  "group": {
+    "archive": "Archiveren",
+    "archive_confirm": "Gearchiveerde groepen zijn verborgen in je lijst. Je kunt ze altijd weer uit het archief halen. Saldi veranderen niet.",
+    "archive_confirm_title": "Deze groep archiveren?",
+    "archive_group": "Groep archiveren",
+    "archived_notice": "Deze groep is gearchiveerd. Haal hem uit het archief om uitgaven toe te voegen of te wijzigen.",
+    "cannot_archive": "De groep kan pas worden gearchiveerd als iedereen het saldo heeft vereffend",
+    "change_default_split": "Standaardsplitsing wijzigen",
+    "default_split_description": "Nieuwe uitgaven in {name} beginnen met deze splitsing. Per uitgave kan die nog worden aangepast.",
+    "default_split_equally": "Gelijk verdeeld tussen {names}",
+    "default_split_none": "Geen, nieuwe uitgaven worden gelijk verdeeld",
+    "default_split_set_by": "Ingesteld door {name}",
+    "empty_alt": "Leeg",
+    "include_member": "{name} meenemen",
+    "invite_title": "Doe mee met {name} in Opossum Split",
+    "member_percentage": "Percentage van {name}",
+    "member_shares": "Aandelen van {name}",
+    "remove_default_split": "Standaardsplitsing verwijderen",
+    "set_default_split": "Standaardsplitsing instellen",
+    "share_count": "{count, plural, one {# aandeel} other {# aandelen}}",
+    "unarchive": "Uit archief halen",
+    "unarchive_group": "Groep uit archief halen"
+  },
+  "groups": {
+    "archived_groups": "Gearchiveerde groepen",
+    "currency": "Valuta",
+    "currency_hint": "Nieuwe uitgaven in deze groep gebruiken deze standaard."
+  },
+  "import": {
+    "friends": "Vrienden ({count})",
+    "groups": "Groepen ({count})",
+    "members": "{count, plural, one {# lid} other {# leden}}"
+  },
+  "language": {
+    "browser": "Browsertaal",
+    "search": "Talen zoeken"
+  },
+  "recurrence": {
+    "dont_repeat": "Niet herhalen",
+    "every_day": "Elke dag",
+    "every_month_on": "Elke maand op de {day}e",
+    "every_week_on": "Elke week op {weekday}",
+    "every_year_on": "Elk jaar op {date}",
+    "group_none": "Geen. Gebruik Herhalen bij het toevoegen van een uitgave.",
+    "group_title": "Terugkerende uitgaven",
+    "last_day_of_month": "Laatste dag van elke maand",
+    "next_on": "Volgende op {date}",
+    "pause": "Pauzeren",
+    "paused": "Gepauzeerd",
+    "repeat": "Herhalen",
+    "repeats": "Herhaalt",
+    "resume": "Hervatten",
+    "resumed": "Hervat",
+    "short": {
+      "LAST_DAY_OF_MONTH": "Einde van de maand"
+    },
+    "status_reason": "{status}: {reason}",
+    "stop_description": "Er worden geen uitgaven meer toegevoegd. De al toegevoegde blijven staan.",
+    "stop_repeating": "Herhaling stoppen",
+    "stop_title": "Herhaling stoppen?",
+    "stopped": "Gestopt",
+    "stopped_repeating": "Herhaling gestopt"
+  },
+  "settle": {
+    "all_balances": "Alle saldo's",
+    "all_balances_hint": "Alles betalen vereffent ook elke groep",
+    "archived_group_hint": "Deze groep is gearchiveerd",
+    "changed_currency": "De saldo's zijn gewijzigd. Kies opnieuw wat je wilt vereffenen.",
+    "changed_destination": "De saldo's zijn gewijzigd. Kies opnieuw waar deze betaling naartoe gaat.",
+    "changed_member": "De saldo's zijn gewijzigd. Kies opnieuw met wie je wilt vereffenen.",
+    "destination_title": "Waar gaat deze betaling naartoe?",
+    "group_settled": "Alles is vereffend in deze groep",
+    "group_title": "Vereffenen in deze groep",
+    "group_you_left": "Een groep die je hebt verlaten",
+    "left_group_hint": "Niet meer in deze groep",
+    "left_member": "Iemand die de groep heeft verlaten",
+    "left_member_hint": "Vereffen met die persoon via zijn of haar vriendenpagina",
+    "outside_groups": "Buiten groepen: {amount}",
+    "payment_date": "Betaaldatum",
+    "settled": "vereffend",
+    "settled_in_groups": "In totaal vereffend, open in groepen",
+    "you_get_amount": "je krijgt {amount}"
+  },
+  "share": {
+    "no_balance": "Geen saldo"
+  },
+  "split": {
+    "invite_pending": "Uitnodiging in behandeling",
+    "per_person": "{amount} per persoon",
+    "remaining_amount": "Resterend {amount}",
+    "remaining_percentage": "Resterend {percentage}%",
+    "remaining_to_split_equally": "Nog gelijk te verdelen {amount}",
+    "total_shares": "Totaal aantal delen {shares}",
+    "you": "jou",
+    "multiple_people": "Meerdere personen",
+    "who_paid": "Wie heeft betaald?",
+    "done": "Klaar",
+    "payers_count": "{count, plural, one {# persoon} other {# personen}}",
+    "payers_total": "Totaal {amount}",
+    "amount_over": "{amount} te veel",
+    "payers_mismatch": "De betaalde bedragen komen op {paid}, niet {total}. Tik om te corrigeren.",
+    "choose_payer": "kiezen",
+    "no_payer": "Kies wie heeft betaald om deze uitgave op te slaan."
+  },
+  "balances": {
+    "you_get": "Je krijgt",
+    "you_get_short": "je krijgt"
+  },
+  "expense_search": {
+    "no_matches": "Geen uitgaven gevonden voor je zoekopdracht",
+    "settlements": "Verrekeningen"
+  },
+  "account": {
+    "api_access": "API & AI"
+  },
+  "api_access": {
+    "title": "API & AI",
+    "intro": "Koppel AI-assistenten zoals Claude of ChatGPT, of je eigen scripts, aan je Opossum Split-account.",
+    "mcp_title": "MCP-server",
+    "mcp_hint": "Voeg deze URL toe aan een AI-assistent die MCP ondersteunt. Die vraagt je in te loggen, of je geeft hem een API-sleutel.",
+    "docs_link": "Zo maak je verbinding en gebruik je de API",
+    "keys_title": "API-sleutels",
+    "keys_hint": "Voor scripts en assistenten die een sleutel accepteren. Elke sleutel handelt namens jou.",
+    "keys_empty": "Nog geen API-sleutels.",
+    "create_key": "API-sleutel maken",
+    "create": "Maken",
+    "key": "API-sleutel",
+    "key_name": "Naam",
+    "key_name_placeholder": "bijv. Claude Code op mijn laptop",
+    "name_required": "Geef de sleutel een naam",
+    "access": "Toegang",
+    "read_only": "Alleen lezen",
+    "read_only_hint": "Je saldi, groepen en uitgaven bekijken",
+    "read_write": "Lezen en schrijven",
+    "read_write_hint": "Ook uitgaven toevoegen, wijzigen en verwijderen en terugbetalingen vastleggen",
+    "created_title": "Kopieer je sleutel",
+    "created_hint": "Kopieer hem nu: je ziet hem niet nog een keer. Houd hem geheim, iedereen die hem heeft kan je account gebruiken.",
+    "copy": "Kopiëren",
+    "done": "Klaar",
+    "create_failed": "De sleutel kon niet worden gemaakt",
+    "last_used": "Laatst gebruikt op {date}",
+    "never_used": "Nooit gebruikt",
+    "revoke": "Intrekken",
+    "revoke_title": "Deze sleutel intrekken?",
+    "revoke_description": "Alles wat {name} gebruikt, werkt meteen niet meer. Dit kan niet ongedaan worden gemaakt.",
+    "revoked": "Sleutel ingetrokken",
+    "apps_title": "Gekoppelde apps",
+    "apps_hint": "Apps die je door in te loggen toegang tot je account hebt gegeven, zoals Claude of ChatGPT.",
+    "apps_empty": "Geen gekoppelde apps.",
+    "disconnect": "Ontkoppelen",
+    "disconnect_title": "{name} ontkoppelen?",
+    "disconnect_description": "De app verliest meteen de toegang. Je kunt hem later opnieuw koppelen.",
+    "disconnected": "App ontkoppeld"
+  },
+  "whats_new": {
+    "title": "Wat is er nieuw",
+    "unseen": "Nieuwe updates",
+    "try_it": "Proberen",
+    "tag_new": "Nieuw",
+    "tag_improved": "Verbeterd",
+    "tag_fixed": "Opgelost",
+    "also_new": "Ook nieuw",
+    "see_all": "Alle updates bekijken"
+  },
+  "money": {
+    "owes_you": "is je schuldig",
+    "youre_owed": "je krijgt",
+    "you_owe": "je bent schuldig",
+    "owes_you_named": "{name} is je schuldig",
+    "you_owe_named": "je bent {name} schuldig",
+    "gets_back": "krijgt terug",
+    "owes": "is schuldig",
+    "settled": "quitte",
+    "not_involved": "niet betrokken"
+  },
+  "app": {
+    "more_actions": "Meer acties",
+    "balances": {
+      "total": "In totaal, in {currency}",
+      "from_people": "{count, plural, one {van # persoon} other {van # personen}}",
+      "to_people": "{count, plural, one {aan # persoon} other {aan # personen}}",
+      "other_currencies": "In andere valuta",
+      "other_note": "Elke valuta blijft apart. Er wordt niets omgerekend.",
+      "settle": "Verrekenen",
+      "invite": "Vriend uitnodigen",
+      "people": "Per persoon",
+      "empty_title": "Nog niets in de buidel.",
+      "empty_body": "Voeg de eerste uitgave toe, het rekenwerk doe ik.",
+      "empty_add": "Eerste uitgave toevoegen",
+      "empty_group": "Groep maken"
+    },
+    "back": "Terug",
+    "friend": {
+      "between": "Tussen jou en {name}",
+      "list_title": "Uitgaven met {name}",
+      "export": "Uitgaven exporteren",
+      "delete": "Vriend verwijderen",
+      "delete_hint": "Alleen als jullie quitte staan."
+    },
+    "row": {
+      "paid": "{payer} betaalde {amount}",
+      "you_paid": "Jij betaalde {amount}",
+      "payment": "Betaling",
+      "payment_meta": "{from} betaalde {to}",
+      "you": "Jij",
+      "paid_you": "{from} betaalde jou",
+      "you_paid_person": "Jij betaalde {to}"
+    },
+    "groups": {
+      "new": "Nieuwe groep",
+      "section_open": "Met openstaande saldi",
+      "section_settled": "Verrekend",
+      "all_square": "Iedereen quitte",
+      "people": "{count, plural, one {# persoon} other {# personen}}",
+      "last_expense": "laatste uitgave {date}",
+      "empty_title": "Nog geen groepen",
+      "empty_body": "Maak er een voor een reis, het huis of een etentje en nodig de anderen uit.",
+      "empty_join": "Uitnodigingslink van een vriend gekregen? Open hem en je zit in de groep.",
+      "you_square": "Je staat quitte"
+    },
+    "group": {
+      "spent": "{amount} in totaal uitgegeven",
+      "invite": "Uitnodigen",
+      "pouch_title": "Buidel",
+      "pouch_sub": "Wie geld terugkrijgt en wie schuldig is, in deze groep.",
+      "pouch_yours": "Jouw deel",
+      "settle": "Buidel legen",
+      "list_title": "Uitgaven",
+      "pay_meta": "Van {from} aan {to}",
+      "pay_you": "jou",
+      "settled_title": "Iedereen quitte.",
+      "settled_body": "Niemand is iemand iets schuldig. Tot het volgende etentje.",
+      "stamp_alt": "VEREFFEND",
+      "menu_info": "Groepsgegevens",
+      "menu_members": "Mensen toevoegen",
+      "menu_link": "Uitnodigingslink kopiëren",
+      "link_copied": "Link gekopieerd.",
+      "menu_leave": "Groep verlaten",
+      "leave_hint": "Alleen als jouw deel verrekend is.",
+      "archive_hint": "Alleen als iedereen quitte staat."
+    },
+    "filter": "Filteren",
+    "add": {
+      "remove_group": "Groep weghalen",
+      "remove_person": "{name} weghalen",
+      "group_locked": "Tijdens bewerken blijft de groep vast",
+      "for_you": "Voor jou",
+      "own_share": "Helemaal voor jou: niemand is iets schuldig.",
+      "type_amount": "Typ een bedrag om te zien wie wat schuldig is."
+    },
+    "expense": {
+      "title": "Uitgave",
+      "edit": "Bewerken",
+      "total": "Totaal",
+      "not_in": "Je doet niet mee aan deze uitgave.",
+      "settle_with": "Verrekenen met {name}",
+      "details": "Details",
+      "date": "Datum",
+      "group": "Groep",
+      "category": "Categorie",
+      "receipt": "Bonnetje",
+      "delete": "Uitgave verwijderen",
+      "delete_hint": "Ieders saldo wordt opnieuw berekend."
+    },
+    "error": {
+      "title": "Deze pagina kon niet worden geladen.",
+      "body": "Je gegevens zijn veilig. Controleer je verbinding en probeer het opnieuw.",
+      "retry": "Opnieuw proberen"
+    },
+    "join": {
+      "eyebrow": "Groepsuitnodiging",
+      "title": "Lid worden van {group}?",
+      "members": "{count, plural, one {Er zit 1 persoon in: {names}.} other {Er zitten # mensen in: {names}.}}",
+      "empty": "Er zit nog niemand anders in.",
+      "what": "Zodra je erin zit, zie je de uitgaven van de groep en kunnen anderen je aan uitgaven toevoegen.",
+      "go": "Word lid",
+      "not_now": "Niet nu",
+      "joined": "Je zit in {group}.",
+      "failed": "Lid worden lukte niet. Probeer het opnieuw.",
+      "already_title": "Je zit al in {group}",
+      "already_body": "Niets te doen: de groep staat in je lijst.",
+      "already_go": "Groep openen",
+      "bad_title": "Deze uitnodigingslink werkt niet",
+      "bad_body": "De groep is misschien verwijderd, of de link is maar half gekopieerd. Vraag om een nieuwe.",
+      "archived_title": "{group} is gearchiveerd",
+      "archived_body": "Een gearchiveerde groep neemt geen nieuwe leden of uitgaven aan. Vraag een lid of hij heropend moet worden.",
+      "to_groups": "Naar je groepen"
+    },
+    "activity": {
+      "intro": "Alles waar je bij hoort, op datum van de uitgave.",
+      "you_paid": "Jij betaalde {amount}",
+      "paid": "{name} betaalde {amount}",
+      "several_paid": "Meerdere mensen betaalden {amount}",
+      "added_late": "toegevoegd op {date}",
+      "deleted_by": "{name} verwijderde hem op {date}",
+      "you_deleted": "Jij verwijderde hem op {date}",
+      "refund_meta": "Terugbetaling · totaal {amount}",
+      "paid_you": "{name} heeft jou betaald",
+      "you_paid_person": "Jij betaalde {name}",
+      "payment": "Betaling",
+      "outside": "Buiten groepen",
+      "deleted": "Verwijderd",
+      "today": "Vandaag",
+      "yesterday": "Gisteren",
+      "repeats": "Herhaalt",
+      "side_title": "Waar je staat",
+      "side_body": "Activiteit laat zien wat er gebeurde. Saldi laten zien waar je staat.",
+      "side_open": "Naar saldi",
+      "empty_title": "Er is nog niets gebeurd.",
+      "empty_body": "Voeg een uitgave toe of word lid van een groep, dan schrijf ik hier alles op, dag na dag.",
+      "empty_add": "Uitgave toevoegen",
+      "error_title": "Je activiteit kon niet worden geladen.",
+      "more": "Oudere tonen"
+    },
+    "loading": "Laden…",
+    "account": {
+      "sec_app": "App",
+      "sec_data": "Je gegevens",
+      "sec_help": "Hulp en juridisch",
+      "new_badge": "Nieuw",
+      "notifications": "Meldingen",
+      "notifications_on": "Aan, op dit apparaat",
+      "notifications_off": "Uit",
+      "get_app": "Download de telefoon-app",
+      "download_hint": "Een JSON-bestand met alles uit je account.",
+      "api": "API en AI-assistenten",
+      "privacy": "Privacybeleid",
+      "terms": "Servicevoorwaarden",
+      "version": "Versie {version}",
+      "currency_note": "Hoofdvaluta: komt met ondersteuning voor meerdere valuta's.",
+      "edit_name": "Naam wijzigen",
+      "sign_out": "Uitloggen",
+      "delete": "Account verwijderen",
+      "delete_hint": "Verwijdert je naam en e-mail. Gedeelde uitgaven blijven voor de anderen."
+    },
+    "api": {
+      "created_title": "Kopieer je sleutel nu",
+      "created_body": "Hij wordt alleen nu getoond. Wie hem heeft, kan je account gebruiken, dus bewaar hem veilig.",
+      "copied_it": "Gekopieerd",
+      "error_title": "Je sleutels en apps konden niet worden geladen."
+    },
+    "delete": {
+      "title": "Je account verwijderen",
+      "what": "Wat er gebeurt",
+      "bal_title": "Openstaande saldi",
+      "bal_body": "Deze saldi blijven bij je vrienden en je kunt ze daarna niet meer verrekenen. Verreken eerst als dat kan.",
+      "bal_settle": "Eerst verrekenen",
+      "bal_none": "Je staat met iedereen quitte.",
+      "go": "Stuur me een code om te bevestigen",
+      "go_hint": "We sturen hem naar {email}. Er wordt niets verwijderd tot je hem invoert.",
+      "code_title": "Voer de code in",
+      "code_body": "We hebben een code van 6 tekens naar {email} gestuurd. Hij verloopt over 15 minuten.",
+      "code_go": "Mijn account verwijderen",
+      "err_code": "De code is onjuist of verlopen.",
+      "err_locked": "Te veel pogingen. Vraag over {time} een nieuwe code.",
+      "send_failed": "De code is niet verstuurd. Probeer het zo opnieuw."
+    },
+    "import": {
+      "title": "Importeren uit Splitwise",
+      "intro": "Neem je vrienden, wat jullie elkaar schulden en je groepen mee. Losse uitgaven komen niet mee: elk saldo komt als één bedrag.",
+      "step": "Stap {n} van 3",
+      "s1_title": "Exporteer je Splitwise-gegevens",
+      "s1_body": "Splitwise heeft geen eigen export. Deze gratis tool, gemaakt door iemand anders, logt in bij Splitwise en slaat een JSON-bestand voor je op.",
+      "s1_go": "Exporttool openen",
+      "s2_title": "Kies het bestand",
+      "s2_pick": "Kies een JSON-bestand",
+      "s2_none": "Geen bestand gekozen",
+      "s2_change": "Kies een ander",
+      "s3_title": "Kies wat je meeneemt",
+      "s3_friends": "Vrienden met een saldo ({n})",
+      "s3_groups": "Groepen ({n})",
+      "s3_members": "{n} mensen",
+      "s3_new": "nieuw hier",
+      "s3_new_note": "Mensen met \"nieuw hier\" krijgen een account met hun e-mail, zodat ze later kunnen inloggen, zoals wanneer je een vriend toevoegt. Niemand krijgt een e-mail.",
+      "s3_groups_note": "Groepen komen met hun leden en zonder uitgaven.",
+      "go": "{n, plural, one {1 item importeren} other {# items importeren}}",
+      "working": "Bezig met importeren…",
+      "working_body": "Vrienden en groepen worden toegevoegd. Houd de pagina open, het duurt een paar seconden.",
+      "done_title": "Import klaar",
+      "done_body": "{f} vrienden en {g} groepen staan nu in Opossum Split.",
+      "done_balances": "Hun saldi staan bij Saldi, elk als één bedrag uit Splitwise.",
+      "done_go": "Saldi bekijken",
+      "done_again": "Als je hetzelfde bestand opnieuw importeert, wordt wat er al is overgeslagen.",
+      "err_file": "Dit bestand kan niet worden gelezen. Kies het JSON-bestand dat de exporttool opsloeg, ongewijzigd.",
+      "err_server": "De import is niet gelukt. Er is niets toegevoegd. Probeer het opnieuw."
+    },
+    "people": {
+      "friends": "Vrienden",
+      "groups": "Groepen",
+      "groups_hidden": "Groepen zijn verborgen terwijl je mensen één voor één kiest: een uitgave is óf in een groep óf tussen vrienden.",
+      "no_match": "Niemand heet \"{q}\". Typ het e-mailadres om iemand toe te voegen.",
+      "add_title": "Nog niet bij je vrienden",
+      "add_go": "{email} toevoegen",
+      "add_invite": "Toevoegen en uitnodiging mailen",
+      "add_hint": "\"Toevoegen\" voegt iemand toe zonder te mailen. \"Toevoegen en uitnodiging mailen\" stuurt ook een korte mail van jou, dus controleer het adres.",
+      "add_off": "Uitnodigingsmails staan voorlopig uit. Je kunt iemand toch toevoegen: diegene kan later met dit e-mailadres inloggen.",
+      "add_invalid": "Typ het e-mailadres af om iemand nieuws toe te voegen.",
+      "error_title": "Je vrienden en groepen konden niet worden geladen."
+    },
+    "members": {
+      "title": "Mensen toevoegen aan {group}",
+      "ph": "Naam of e-mail",
+      "friends": "Je vrienden die niet in de groep zitten",
+      "all_in": "Al je vrienden zitten al in de groep. Typ een e-mailadres om iemand nieuws toe te voegen.",
+      "link": "Iemand die niet bij je vrienden hoort?",
+      "link_copy": "Uitnodigingslink kopiëren",
+      "go_zero": "Mensen toevoegen",
+      "go": "{n} aan de groep toevoegen",
+      "failed": "Toevoegen mislukt. Er is niemand toegevoegd. Probeer het opnieuw."
+    },
+    "fx": {
+      "currency": {
+        "name": {
+          "EUR": "Euro",
+          "GBP": "British pound",
+          "USD": "US dollar",
+          "CHF": "Swiss franc",
+          "JPY": "Japanese yen",
+          "CZK": "Czech koruna",
+          "HUF": "Hungarian forint",
+          "NOK": "Norwegian krone",
+          "THB": "Thai baht",
+          "VND": "Vietnamese dong",
+          "MAD": "Moroccan dirham",
+          "ARS": "Argentine peso"
+        },
+        "pl": {
+          "EUR": "euros",
+          "GBP": "pounds",
+          "USD": "dollars",
+          "CHF": "Swiss francs",
+          "JPY": "yen",
+          "VND": "dong"
+        }
+      },
+      "box": {
+        "in": {
+          "group": "in {cur}, the group's currency",
+          "main": "in {cur}, your main currency"
+        },
+        "src": {
+          "ecb": "ECB rate of {date}",
+          "weekend": "No ECB rate on weekends and holidays: this is the last working day's."
+        },
+        "edit": "Change rate",
+        "loading": "Getting the ECB rate of {date}…",
+        "rate": {
+          "label": "Rate",
+          "hint": "Type the rate you really got, for example the one on your card statement."
+        },
+        "hand": {
+          "mark": "Rate set by hand",
+          "kept": "Kept when the date changed.",
+          "reset": "Use the ECB rate ({rate})"
+        },
+        "date": {
+          "updated": "Rate updated for {date} (it was {old})."
+        },
+        "none": {
+          "title": "The ECB publishes no rate for {code} ({name}).",
+          "body": "Type the rate to convert the amount into {cur}.",
+          "save": "Type the rate to save.",
+          "result": "Type the rate to see who owes what."
+        },
+        "fail": {
+          "title": "Couldn't get the ECB rate.",
+          "body": "Type the rate yourself, or try again.",
+          "retry": "Try again",
+          "save": "Type a rate or try again to save."
+        },
+        "shares": {
+          "in": "Shares in {cur}"
+        }
+      },
+      "picker": {
+        "title": "Currency",
+        "search": "Search currency",
+        "group": "The group's currency",
+        "main": "Your main currency",
+        "recent": "Recent",
+        "all": "All currencies",
+        "tag": {
+          "hand": "rate by hand"
+        },
+        "note": "For currencies marked \"rate by hand\" the ECB publishes no rate: you type it when you add the expense.",
+        "close": "Close"
+      },
+      "add": {
+        "amount": {
+          "currency": "Currency: {name}. Change"
+        },
+        "with": {
+          "label": "With",
+          "value": "{name} · outside groups"
+        }
+      },
+      "expense": {
+        "tot": {
+          "paid": "Paid: {amount}"
+        },
+        "kv": {
+          "paid": "Amount paid",
+          "conv": "In {cur}",
+          "rate": "Rate",
+          "src": "Rate from"
+        },
+        "src": {
+          "ecb": "ECB, {date}",
+          "ecbLast": "ECB, {date}, the last working day before {exp}",
+          "hand": "Set by hand by {name}",
+          "handYou": "Set by hand by you"
+        },
+        "handNote": "ECB rate that day: {rate}.",
+        "fixed": "Balances use the amount in {cur}. It was fixed when the expense was saved and is never converted again.",
+        "with": "With",
+        "outside": "Outside groups"
+      },
+      "group": {
+        "settlesIn": "Settles in {code}",
+        "pouch": {
+          "in": "Everything in {cur}, the group's currency."
+        },
+        "before": {
+          "title": "From before, in {cur}",
+          "body": "Added before the group had one currency. It isn't converted: it's settled on its own, as before.",
+          "chip": "from before"
+        },
+        "det": {
+          "cur": {
+            "label": "Settle in",
+            "hint": "Everyone sees and settles what they owe in this currency. Expenses in other currencies are converted into it when they're saved."
+          },
+          "change": "Change",
+          "locked": "It can be changed once everyone is settled up.",
+          "members": "Members",
+          "split": {
+            "label": "Default split",
+            "v": "Equally"
+          },
+          "created": "Created"
+        },
+        "pick": {
+          "title": "Settle in",
+          "sub": "Only expenses added from now on are converted into the new currency. Nothing already in the group changes.",
+          "save": "Settle in {code}"
+        }
+      },
+      "new_group": {
+        "title": "Create a group",
+        "name": {
+          "label": "Group name",
+          "ph": "Trip, flat, team…"
+        },
+        "cur": {
+          "label": "Settle in",
+          "hint": "Everyone sees and settles what they owe in this currency. It starts as your main currency.",
+          "other": "Expenses in other currencies are converted at the ECB rate of their date. It can be changed later, while everyone is settled up."
+        },
+        "create": "Create group",
+        "groups": "Groups",
+        "new": "New group"
+      },
+      "settle": {
+        "title": "Settle up",
+        "pair": "From you to {name}",
+        "amount": "Amount",
+        "hint": "Paid in another currency, for example in cash on the trip? Pick it: it's converted into {cur} at today's rate.",
+        "today": "Today's rate: ECB, {date} (the latest)",
+        "settles": "This settles what you owe {name}.",
+        "leaves": "{amount} still to settle with {name}.",
+        "record": "Record {amount}",
+        "recordFx": "Record {orig} ({conv})",
+        "cancel": "Cancel"
+      },
+      "account": {
+        "main": {
+          "label": "Main currency",
+          "hint": "New groups start in it. Expenses with friends outside groups are converted into it."
+        },
+        "sheet": {
+          "sub": "Changing it doesn't touch the groups and balances you already have."
+        }
+      },
+      "activity": {
+        "line": "{orig} → {conv} · rate set by hand by {name}",
+        "lineYou": "{orig} → {conv} · rate set by hand by you"
+      }
+    },
+    "feedback": {
+      "title": "Je berichten",
+      "lead": "Wat je via Feedback sturen hebt gestuurd, en de antwoorden.",
+      "new_message": "Nieuw bericht",
+      "new_reply": "Nieuw antwoord",
+      "team": "Opossum Split",
+      "you": "Jij",
+      "answer_label": "Je antwoord",
+      "answer_placeholder": "Schrijf een antwoord",
+      "send": "Versturen",
+      "empty": "Nog geen berichten.",
+      "empty_hint": "Ideeën, problemen, vragen: ze komen bij de mensen die de app maken.",
+      "failed": "Niet verstuurd. Probeer het opnieuw."
+    }
+  }
+}

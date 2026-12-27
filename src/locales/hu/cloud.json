@@ -1,0 +1,707 @@
+{
+  "activity": {
+    "deleted_expense": "{actor, select, you {Törölted ezt a költséget: <expense/>} other {<name/> törölte ezt a költséget: <expense/>}}",
+    "paid_for": "{actor, select, you {Kifizetted ezt: <expense/>} other {<name/> kifizette ezt: <expense/>}}",
+    "settled_up": "{actor, select, you {Kiegyenlítettél} other {<name/> kiegyenlített}}",
+    "settled_up_in": "{actor, select, you {Kiegyenlítettél ebben a csoportban: <group/>} other {<name/> kiegyenlített ebben a csoportban: <group/>}}",
+    "payers_two_paid_for": "{actor, select, you {Te és <name/> kifizettétek ezt: <expense/>} other {<name/> és <other/> kifizette ezt: <expense/>}}",
+    "payers_many_paid_for": "{actor, select, you {Te és {count, plural, one {# másik ember} other {# másik ember}} kifizettétek ezt: <expense/>} other {<name/> és {count, plural, one {# másik ember} other {# másik ember}} kifizette ezt: <expense/>}}"
+  },
+  "add": {
+    "add_more_friends": "További barátok hozzáadása",
+    "add_to_opossum_split": "Hozzáadás a Opossum Split-hoz",
+    "all_currencies": "Összes pénznem",
+    "default_split_added_equal": "{count, plural, one {{names} még nincs benne az alapértelmezett felosztásban, ezért egyenlő részt kap.} other {{names} még nincsenek benne az alapértelmezett felosztásban, ezért egyenlő részt kapnak.}}",
+    "default_split_added_share": "{count, plural, one {{names} még nincs benne az alapértelmezett felosztásban, és 1 részt kap.} other {{names} még nincsenek benne az alapértelmezett felosztásban, és fejenként 1 részt kapnak.}}",
+    "default_split_outdated": "Az alapértelmezett felosztást frissíteni kell a jelenlegi tagokhoz, ezért most egyenlően osztjuk el.",
+    "default_split_used": "A csoport alapértelmezett felosztása van használatban.",
+    "empty_image_alt": "üres kép",
+    "form_error": "Ezt a költségűrlapot nem sikerült betölteni.",
+    "invite_disabled": "Megjegyzés: a meghívók küldése a spam miatt egyelőre ki van kapcsolva",
+    "invite_failed": "Nem sikerült meghívni a barátot",
+    "invite_warning": "Figyelem: ne használd a „meghívó küldése” opciót érvénytelen e-mail-címhez, helyette a „Hozzáadás a Opossum Split-hoz” opciót. A fiókod letiltjuk, ha visszaélsz ezzel a funkcióval",
+    "no_currency": "Nem található pénznem.",
+    "recent": "Legutóbbiak",
+    "search_currency": "Pénznem keresése",
+    "send_invite": "Meghívó küldése",
+    "split_waiting": "Egy meghívó még függőben van. Ha kész, nézd át a felosztást.",
+    "add_group_member": "Valaki hozzáadása a csoportból"
+  },
+  "ads": {
+    "keeps_free": "Így marad ingyenes a Opossum Split",
+    "sponsored": "Szponzorált"
+  },
+  "app_download": {
+    "dismiss": "Bezárás",
+    "drawer_description": "Töltsd le a Opossum Split appot iPhone-ra vagy Androidra.",
+    "get_app": "App letöltése",
+    "get_phone_app": "Töltsd le a telefonos appot:"
+  },
+  "auth": {
+    "account_deleted": "A fiókodat töröltük.",
+    "code_invalid": "A kód érvénytelen vagy lejárt. Kérj újat.",
+    "otp_sent": "Elküldtük e-mailben a kódot. Nézd meg a beérkező leveleidet",
+    "rate_limited": "Túl sok próbálkozás, próbáld újra {count, plural, one {# perc} other {# perc}} múlva."
+  },
+  "delete_account": {
+    "balances_footer": "Ezek a barátaidnál maradnak. Érdemes lehet előbb kiegyenlíteni.",
+    "code_hint": "A megerősítéshez kódot küldünk ide: {email}.",
+    "code_hint_no_email": "A megerősítéshez kódot küldünk e-mailben.",
+    "code_resent": "Küldtünk egy új kódot",
+    "code_sent": "Írd be a kódot, amelyet ide küldtünk: {email}, hogy töröld a fiókodat.",
+    "code_title": "Nézd meg az e-mailjeidet",
+    "enter_code": "Írd be a(z) {length} karakteres kódot",
+    "group_archived": "Archiválódik",
+    "group_next_owner": "Átkerül hozzá: {name}",
+    "groups": "Általad létrehozott csoportok",
+    "groups_footer": "A csoportok egy másik taghoz kerülnek, a csak veled létező csoportok archiválódnak. Azokban a csoportokban maradsz, ahol még van egyenleged, hogy ki lehessen egyenlíteni.",
+    "permanent": "Ez nem vonható vissza.",
+    "removed": "A neved és az e-mail-címed törlődik, és minden eszközön kijelentkezel.",
+    "resend_code": "Kód újraküldése",
+    "resend_code_in": "Kód újraküldése: {time}",
+    "shared": "A közös költségek megmaradnak a többieknek „Törölt felhasználó” néven.",
+    "too_many_attempts": "Túl sok próbálkozás. Próbáld újra ennyi idő múlva: {time}."
+  },
+  "errors": {
+    "amount_too_large": "Ez az összeg túl nagy. Az összegek és egyenlegek legfeljebb ennyik lehetnek: {max}.",
+    "decimals": "Legfeljebb 2 tizedesjegyet használj.",
+    "give_one_share": "Legalább egy tagnak adj részt.",
+    "include_one_member": "Legalább egy tagot vegyél bele.",
+    "include_or_leave_out": "Minden tagot vegyél bele vagy hagyj ki.",
+    "members_changed": "A csoport tagjai megváltoztak. Töltsd újra az oldalt, és próbáld újra.",
+    "percentage_sum": "A százalékok összegének 100%-nak kell lennie.",
+    "share_range": "0 és 1 000 000 közötti értéket adj meg.",
+    "paid_sum": "A kifizetett összegeknek ki kell adniuk a kiadás összegét",
+    "repeating_one_payer": "Az ismétlődő kiadásoknak egyelőre csak egy fizetője lehet",
+    "fx_target_changed": "Megváltozott a pénznem, amelyre ez a kiadás átváltódik. Töltsd újra az oldalt, és ellenőrizd az árfolyamot.",
+    "fx_target_changed_payment": "Megváltozott a pénznem, amelyre ez a fizetés átváltódik. Töltsd újra az oldalt, és ellenőrizd az árfolyamot."
+  },
+  "expense": {
+    "delete_failed": "Nem sikerült törölni a költséget",
+    "nothing": "Semmi",
+    "user_gets_back": "{name} visszakap: {amount}",
+    "you_get_back": "Visszakapsz: {amount}",
+    "payers_two": "{actor, select, you {Te és {name} fizettetek {amount}} other {{name} és {other} fizetett {amount}}}",
+    "payers_many": "{actor, select, you {Te és {count, plural, one {# másik ember} other {# másik ember}} fizettetek {amount}} other {{name} és {count, plural, one {# másik ember} other {# másik ember}} fizetett {amount}}}",
+    "added_via_api": "API-n keresztül hozzáadva",
+    "added_via_app": "{name} által hozzáadva",
+    "split_types": {
+      "ADJUSTMENT": "Felosztás kiigazítással",
+      "EXACT": "Felosztás pontos összegekkel",
+      "PERCENTAGE": "Felosztás százalék szerint",
+      "SHARE": "Felosztás részek szerint"
+    }
+  },
+  "feedback": {
+    "too_long": "A visszajelzés legfeljebb 5000 karakter lehet"
+  },
+  "friend": {
+    "in_group": "csoport: {group}",
+    "you_lent": "Kölcsönadtál"
+  },
+  "group": {
+    "archive": "Archiválás",
+    "archive_confirm": "Az archivált csoportok rejtve vannak a listádban. Az archiválást bármikor visszavonhatod. Az egyenlegek nem változnak.",
+    "archive_confirm_title": "Archiválod ezt a csoportot?",
+    "archive_group": "Csoport archiválása",
+    "archived_notice": "Ez a csoport archiválva van. Vond vissza az archiválást, hogy költségeket adhass hozzá vagy módosíthass.",
+    "cannot_archive": "A csoport nem archiválható, amíg mindenki ki nem egyenlíti az egyenlegét",
+    "change_default_split": "Alapértelmezett felosztás módosítása",
+    "default_split_description": "A(z) {name} csoport új költségei ezzel a felosztással indulnak. Költségenként továbbra is módosítható.",
+    "default_split_equally": "Egyenlően köztük: {names}",
+    "default_split_none": "Nincs, az új költségeket egyenlően osztjuk el",
+    "default_split_set_by": "Beállította: {name}",
+    "empty_alt": "Üres",
+    "include_member": "Bevonás: {name}",
+    "invite_title": "Csatlakozz ehhez a csoporthoz a SplitPróban: {name}",
+    "member_percentage": "Százalék: {name}",
+    "member_shares": "Részek: {name}",
+    "remove_default_split": "Alapértelmezett felosztás törlése",
+    "set_default_split": "Alapértelmezett felosztás beállítása",
+    "share_count": "{count, plural, one {# rész} other {# rész}}",
+    "unarchive": "Archiválás visszavonása",
+    "unarchive_group": "Csoport archiválásának visszavonása"
+  },
+  "groups": {
+    "archived_groups": "Archivált csoportok",
+    "currency": "Pénznem",
+    "currency_hint": "A csoport új költségei alapértelmezetten ezt használják.",
+    "you_lent": "kölcsönadtál"
+  },
+  "import": {
+    "friends": "Barátok ({count})",
+    "groups": "Csoportok ({count})",
+    "members": "{count, plural, one {# tag} other {# tag}}"
+  },
+  "language": {
+    "browser": "Böngésző nyelve",
+    "search": "Nyelvek keresése"
+  },
+  "recurrence": {
+    "dont_repeat": "Nincs ismétlés",
+    "every_day": "Minden nap",
+    "every_month_on": "Minden hónap {day}. napján",
+    "every_week_on": "Minden héten: {weekday}",
+    "every_year_on": "Minden évben: {date}",
+    "group_none": "Nincs. Költség hozzáadásakor használd az Ismétlés opciót.",
+    "group_title": "Ismétlődő költségek",
+    "last_day_of_month": "Minden hónap utolsó napján",
+    "next_on": "Következő: {date}",
+    "pause": "Szüneteltetés",
+    "paused": "Szüneteltetve",
+    "repeat": "Ismétlés",
+    "repeats": "Ismétlődik",
+    "resume": "Folytatás",
+    "resumed": "Folytatva",
+    "short": {
+      "LAST_DAY_OF_MONTH": "Hónap vége"
+    },
+    "status_reason": "{status}: {reason}",
+    "stop_description": "Nem kerül hozzá több költség. A már hozzáadottak megmaradnak.",
+    "stop_repeating": "Ismétlés leállítása",
+    "stop_title": "Leállítod az ismétlést?",
+    "stopped": "Leállítva",
+    "stopped_repeating": "Ismétlés leállítva"
+  },
+  "settle": {
+    "all_balances": "Összes egyenleg",
+    "all_balances_hint": "Ha mindent kifizetsz, minden csoport is kiegyenlítődik",
+    "archived_group_hint": "Ez a csoport archiválva van",
+    "changed_currency": "Az egyenlegek megváltoztak. Válaszd ki újra, mit egyenlítesz ki.",
+    "changed_destination": "Az egyenlegek megváltoztak. Válaszd ki újra, mire vonatkozik ez a fizetés.",
+    "changed_member": "Az egyenlegek megváltoztak. Válaszd ki újra, kivel egyenlítesz ki.",
+    "destination_title": "Mire vonatkozik ez a fizetés?",
+    "group_settled": "Ebben a csoportban minden ki van egyenlítve",
+    "group_title": "Kiegyenlítés ebben a csoportban",
+    "group_you_left": "Egy csoport, amelyből kiléptél",
+    "left_group_hint": "Már nincs ebben a csoportban",
+    "left_member": "Valaki, aki kilépett a csoportból",
+    "left_member_hint": "Vele a barátoldalán egyenlíts ki",
+    "outside_groups": "Csoportokon kívül: {amount}",
+    "payment_date": "Fizetés dátuma",
+    "settled": "kiegyenlítve",
+    "settled_in_groups": "Összesen kiegyenlítve, csoportokban nyitott",
+    "you_get_amount": "jár neked {amount}"
+  },
+  "share": {
+    "no_balance": "Nincs egyenleg",
+    "lent": "Kölcsönadtál"
+  },
+  "split": {
+    "invite_pending": "Meghívó függőben",
+    "per_person": "{amount} fejenként",
+    "remaining_amount": "Hátralévő: {amount}",
+    "remaining_percentage": "Hátralévő: {percentage}%",
+    "remaining_to_split_equally": "Még egyenlően elosztandó: {amount}",
+    "total_shares": "Összes rész: {shares}",
+    "you": "te",
+    "multiple_people": "Több ember",
+    "who_paid": "Ki fizetett?",
+    "done": "Kész",
+    "payers_count": "{count, plural, one {# fő} other {# fő}}",
+    "payers_total": "Összesen {amount}",
+    "amount_over": "{amount} túl sok",
+    "payers_mismatch": "A kifizetett összegek együtt {paid}, nem {total}. Koppints a javításhoz.",
+    "choose_payer": "válassz",
+    "no_payer": "Válaszd ki, ki fizetett, hogy menthesd a kiadást."
+  },
+  "balances": {
+    "you_get": "Jár neked",
+    "you_get_short": "jár neked"
+  },
+  "expense_search": {
+    "no_matches": "Egy költség sem felel meg a keresésnek",
+    "settlements": "Kiegyenlítések"
+  },
+  "account": {
+    "api_access": "API és MI"
+  },
+  "api_access": {
+    "title": "API és MI",
+    "intro": "Csatlakoztass MI-asszisztenseket, például a Claude-ot vagy a ChatGPT-t, vagy saját szkripteket a Opossum Split-fiókodhoz.",
+    "mcp_title": "MCP-szerver",
+    "mcp_hint": "Add hozzá ezt az URL-t egy MCP-t támogató MI-asszisztenshez. Bejelentkezést kér, vagy megadsz neki egy API-kulcsot.",
+    "docs_link": "Csatlakozás és az API használata",
+    "keys_title": "API-kulcsok",
+    "keys_hint": "Szkriptekhez és kulcsot elfogadó asszisztensekhez. Minden kulcs a nevedben jár el.",
+    "keys_empty": "Még nincsenek API-kulcsok.",
+    "create_key": "API-kulcs létrehozása",
+    "create": "Létrehozás",
+    "key": "API-kulcs",
+    "key_name": "Név",
+    "key_name_placeholder": "pl. Claude Code a laptopomon",
+    "name_required": "Adj nevet a kulcsnak",
+    "access": "Hozzáférés",
+    "read_only": "Csak olvasás",
+    "read_only_hint": "Egyenlegeid, csoportjaid és kiadásaid megtekintése",
+    "read_write": "Olvasás és írás",
+    "read_write_hint": "Kiadások hozzáadása, módosítása és törlése, valamint kiegyenlítések rögzítése is",
+    "created_title": "Másold ki a kulcsot",
+    "created_hint": "Másold ki most: többé nem fogod látni. Tartsd titokban, bárki, akinél megvan, használhatja a fiókodat.",
+    "copy": "Másolás",
+    "done": "Kész",
+    "create_failed": "Nem sikerült létrehozni a kulcsot",
+    "last_used": "Utoljára használva: {date}",
+    "never_used": "Még nem használt",
+    "revoke": "Visszavonás",
+    "revoke_title": "Visszavonod ezt a kulcsot?",
+    "revoke_description": "Minden, ami a(z) {name} kulcsot használja, azonnal leáll. Ez nem vonható vissza.",
+    "revoked": "Kulcs visszavonva",
+    "apps_title": "Csatlakoztatott alkalmazások",
+    "apps_hint": "Alkalmazások, amelyeknek bejelentkezéssel engedélyezted a fiókod használatát, például a Claude vagy a ChatGPT.",
+    "apps_empty": "Nincsenek csatlakoztatott alkalmazások.",
+    "disconnect": "Leválasztás",
+    "disconnect_title": "Leválasztod: {name}?",
+    "disconnect_description": "Azonnal elveszíti a hozzáférést. Később újra csatlakoztathatod.",
+    "disconnected": "Alkalmazás leválasztva"
+  },
+  "whats_new": {
+    "title": "Újdonságok",
+    "unseen": "Új frissítések",
+    "try_it": "Kipróbálom",
+    "tag_new": "Új",
+    "tag_improved": "Továbbfejlesztve",
+    "tag_fixed": "Javítva",
+    "also_new": "Szintén új",
+    "see_all": "Összes újdonság"
+  },
+  "money": {
+    "owes_you": "tartozik neked",
+    "youre_owed": "tartoznak neked",
+    "you_owe": "tartozol",
+    "owes_you_named": "{name} tartozik neked",
+    "you_owe_named": "tartozol: {name}",
+    "gets_back": "visszakap",
+    "owes": "tartozik",
+    "settled": "rendezve",
+    "not_involved": "nem veszel részt"
+  },
+  "app": {
+    "more_actions": "További műveletek",
+    "balances": {
+      "total": "Összesen, {currency} pénznemben",
+      "from_people": "{count, plural, one {# személytől} other {# személytől}}",
+      "to_people": "{count, plural, one {# személynek} other {# személynek}}",
+      "other_currencies": "Más pénznemekben",
+      "other_note": "Minden pénznem külön marad. Nincs átváltás.",
+      "settle": "Rendezés",
+      "invite": "Barát meghívása",
+      "people": "Személyenként",
+      "empty_title": "Még semmi sincs itt.",
+      "empty_body": "Add hozzá az első kiadást, a számolás az én dolgom.",
+      "empty_add": "Első kiadás hozzáadása",
+      "empty_group": "Csoport létrehozása"
+    },
+    "back": "Vissza",
+    "friend": {
+      "between": "Közted és {name} között",
+      "list_title": "Kiadások vele: {name}",
+      "export": "Kiadások exportálása",
+      "delete": "Barát eltávolítása",
+      "delete_hint": "Csak ha rendeztétek egymással."
+    },
+    "row": {
+      "paid": "{payer} fizetett: {amount}",
+      "you_paid": "Te fizettél: {amount}",
+      "payment": "Fizetés",
+      "payment_meta": "{from} fizetett neki: {to}",
+      "you": "Te",
+      "paid_you": "{from} fizetett neked",
+      "you_paid_person": "Fizettél neki: {to}"
+    },
+    "groups": {
+      "new": "Új csoport",
+      "section_open": "Nyitott egyenleggel",
+      "section_settled": "Rendezve",
+      "all_square": "Mindenki rendezve",
+      "people": "{count, plural, one {# személy} other {# személy}}",
+      "last_expense": "utolsó kiadás {date}",
+      "empty_title": "Még nincs csoport",
+      "empty_body": "Hozz létre egyet egy utazáshoz, lakáshoz vagy vacsorához, aztán hívd meg a többieket.",
+      "empty_join": "Kaptál meghívó linket egy baráttól? Nyisd meg, és bent vagy a csoportjában.",
+      "you_square": "Rendezve vagy"
+    },
+    "group": {
+      "spent": "összesen {amount} elköltve",
+      "invite": "Meghívás",
+      "pouch_title": "Erszény",
+      "pouch_sub": "Ki kap vissza és ki tartozik ebben a csoportban.",
+      "pouch_yours": "A te részed",
+      "settle": "Erszény kiürítése",
+      "list_title": "Kiadások",
+      "pay_meta": "{from} → {to}",
+      "pay_you": "te",
+      "settled_title": "Mindenki rendezve.",
+      "settled_body": "Senki nem tartozik senkinek. A következő vacsoráig.",
+      "stamp_alt": "RENDEZVE",
+      "menu_info": "Csoport adatai",
+      "menu_members": "Személyek hozzáadása",
+      "menu_link": "Meghívó link másolása",
+      "link_copied": "Link másolva.",
+      "menu_leave": "Kilépés a csoportból",
+      "leave_hint": "Csak ha a részed rendezve van.",
+      "archive_hint": "Csak ha mindenki rendezte."
+    },
+    "filter": "Szűrés",
+    "add": {
+      "remove_group": "Csoport eltávolítása",
+      "remove_person": "{name} eltávolítása",
+      "group_locked": "Szerkesztés közben a csoport nem változtatható",
+      "for_you": "Neked",
+      "own_share": "Teljesen a tiéd: senki nem tartozik.",
+      "type_amount": "Írj be egy összeget, hogy lásd, ki mivel tartozik."
+    },
+    "expense": {
+      "title": "Kiadás",
+      "edit": "Szerkesztés",
+      "total": "Összesen",
+      "not_in": "Ebben a kiadásban nem veszel részt.",
+      "settle_with": "Rendezés vele: {name}",
+      "details": "Részletek",
+      "date": "Dátum",
+      "group": "Csoport",
+      "category": "Kategória",
+      "receipt": "Blokk",
+      "delete": "Kiadás törlése",
+      "delete_hint": "Mindenki egyenlege újraszámolódik."
+    },
+    "error": {
+      "title": "Az oldal betöltése nem sikerült.",
+      "body": "Az adataid biztonságban vannak. Ellenőrizd a kapcsolatot, és próbáld újra.",
+      "retry": "Újra"
+    },
+    "join": {
+      "eyebrow": "Csoportmeghívó",
+      "title": "Csatlakozol ehhez: {group}?",
+      "members": "{count, plural, one {1 tagja van: {names}.} other {# tagja van: {names}.}}",
+      "empty": "Még nincs benne más.",
+      "what": "Ha bent vagy, látod a csoport kiadásait, és mások hozzáadhatnak a kiadásokhoz.",
+      "go": "Csatlakozom",
+      "not_now": "Most nem",
+      "joined": "Bent vagy: {group}.",
+      "failed": "Nem sikerült csatlakozni. Próbáld újra.",
+      "already_title": "Már bent vagy: {group}",
+      "already_body": "Nincs teendő: a csoport már a listádban van.",
+      "already_go": "Csoport megnyitása",
+      "bad_title": "Ez a meghívó link nem működik",
+      "bad_body": "Lehet, hogy a csoportot törölték, vagy a link csak részben lett kimásolva. Kérj újat a küldőtől.",
+      "archived_title": "{group} archiválva van",
+      "archived_body": "Az archivált csoportba nem lehet új tagot vagy kiadást felvenni. Kérdezz meg egy tagot, nyissák-e újra.",
+      "to_groups": "Csoportjaid"
+    },
+    "activity": {
+      "intro": "Minden, amiben részt veszel, a kiadás dátuma szerint.",
+      "you_paid": "Te fizettél {amount}",
+      "paid": "{name} fizetett {amount}",
+      "several_paid": "Többen fizettek {amount}",
+      "added_late": "hozzáadva: {date}",
+      "deleted_by": "{name} törölte: {date}",
+      "you_deleted": "Törölted: {date}",
+      "refund_meta": "Visszatérítés · összesen {amount}",
+      "paid_you": "{name} fizetett neked",
+      "you_paid_person": "Fizettél neki: {name}",
+      "payment": "Fizetés",
+      "outside": "Csoporton kívül",
+      "deleted": "Törölve",
+      "today": "Ma",
+      "yesterday": "Tegnap",
+      "repeats": "Ismétlődik",
+      "side_title": "Hol tartasz",
+      "side_body": "A tevékenység megmutatja, mi történt. Az egyenlegek, hol tartasz.",
+      "side_open": "Egyenlegek",
+      "empty_title": "Még nem történt semmi.",
+      "empty_body": "Adj hozzá egy kiadást vagy csatlakozz egy csoporthoz, és itt mindent felírok, napról napra.",
+      "empty_add": "Kiadás hozzáadása",
+      "error_title": "Nem sikerült betölteni a tevékenységet.",
+      "more": "Régebbiek"
+    },
+    "loading": "Betöltés…",
+    "account": {
+      "sec_app": "Alkalmazás",
+      "sec_data": "Adataid",
+      "sec_help": "Súgó és jogi információk",
+      "new_badge": "Új",
+      "notifications": "Értesítések",
+      "notifications_on": "Bekapcsolva ezen az eszközön",
+      "notifications_off": "Kikapcsolva",
+      "get_app": "Töltsd le a telefonos alkalmazást",
+      "download_hint": "Egy JSON-fájl a fiókod teljes tartalmával.",
+      "api": "API és AI-asszisztensek",
+      "privacy": "Adatvédelmi tájékoztató",
+      "terms": "Felhasználási feltételek",
+      "version": "Verzió: {version}",
+      "currency_note": "Fő pénznem: a több pénznem támogatásával érkezik.",
+      "edit_name": "Név szerkesztése",
+      "sign_out": "Kijelentkezés",
+      "delete": "Fiók törlése",
+      "delete_hint": "Eltávolítja a neved és e-mail-címed. A közös kiadások megmaradnak a többieknek."
+    },
+    "api": {
+      "created_title": "Másold ki most a kulcsot",
+      "created_body": "Csak most látható. Akinél ott van, használhatja a fiókodat, ezért tartsd biztonságban.",
+      "copied_it": "Kimásoltam",
+      "error_title": "Nem sikerült betölteni a kulcsokat és alkalmazásokat."
+    },
+    "delete": {
+      "title": "Fiók törlése",
+      "what": "Mi történik",
+      "bal_title": "Nyitott egyenlegek",
+      "bal_body": "Ezek az egyenlegek a barátaidnál maradnak, és utána már nem tudod rendezni őket. Ha lehet, rendezd előtte.",
+      "bal_settle": "Előbb rendezem",
+      "bal_none": "Mindenkivel rendezve vagy.",
+      "go": "Küldj megerősítő kódot",
+      "go_hint": "Elküldjük ide: {email}. Amíg nem írod be, semmi sem törlődik.",
+      "code_title": "Add meg a kódot",
+      "code_body": "6 karakteres kódot küldtünk ide: {email}. 15 perc múlva lejár.",
+      "code_go": "Fiókom törlése",
+      "err_code": "A kód hibás vagy lejárt.",
+      "err_locked": "Túl sok próbálkozás. {time} múlva kérj új kódot.",
+      "send_failed": "A kód nem ment el. Próbáld újra egy kicsit később."
+    },
+    "import": {
+      "title": "Importálás a Splitwise-ból",
+      "intro": "Hozd át a barátaidat, a tartozásokat és a csoportjaidat. Az egyes kiadások nem jönnek át: minden egyenleg egy összegként érkezik.",
+      "step": "{n}. lépés a 3-ból",
+      "s1_title": "Exportáld a Splitwise-adataidat",
+      "s1_body": "A Splitwise-nak nincs saját exportja. Ez az ingyenes, más által készített eszköz belép a Splitwise-ba és ment neked egy JSON-fájlt.",
+      "s1_go": "Exportáló eszköz megnyitása",
+      "s2_title": "Válaszd ki a fájlt",
+      "s2_pick": "JSON-fájl kiválasztása",
+      "s2_none": "Nincs kiválasztott fájl",
+      "s2_change": "Másik kiválasztása",
+      "s3_title": "Válaszd ki, mit hozol át",
+      "s3_friends": "Barátok egyenleggel ({n})",
+      "s3_groups": "Csoportok ({n})",
+      "s3_members": "{n} fő",
+      "s3_new": "új itt",
+      "s3_new_note": "Az „új itt” jelölésűek fiókot kapnak az e-mail-címükkel, hogy később beléphessenek, mint amikor barátot adsz hozzá. Senkinek nem írunk.",
+      "s3_groups_note": "A csoportok a tagjaikkal, kiadások nélkül érkeznek.",
+      "go": "{n, plural, other {# elem importálása}}",
+      "working": "Importálás…",
+      "working_body": "Barátok és csoportok hozzáadása. Hagyd nyitva az oldalt, pár másodperc.",
+      "done_title": "Az importálás kész",
+      "done_body": "{f} barát és {g} csoport már az Opossum Splitben van.",
+      "done_balances": "Egyenlegeik az Egyenlegek között vannak, mindegyik egy összegként a Splitwise-ból.",
+      "done_go": "Egyenlegek",
+      "done_again": "Ha ugyanazt a fájlt újra importálod, a meglévők kimaradnak.",
+      "err_file": "Ez a fájl nem olvasható. Válaszd az exportáló eszköz által mentett JSON-fájlt, módosítás nélkül.",
+      "err_server": "Az importálás nem sikerült. Semmi sem került be. Próbáld újra."
+    },
+    "people": {
+      "friends": "Barátok",
+      "groups": "Csoportok",
+      "groups_hidden": "A csoportok el vannak rejtve, amíg egyenként választasz: egy kiadás vagy csoportban van, vagy barátok között.",
+      "no_match": "Senkit sem hívnak így: „{q}”. Írd be az e-mail-címét a hozzáadáshoz.",
+      "add_title": "Még nincs a barátaid között",
+      "add_go": "{email} hozzáadása",
+      "add_invite": "Hozzáadás és meghívó küldése",
+      "add_hint": "A „Hozzáadás” e-mail nélkül veszi fel. A „Hozzáadás és meghívó küldése” rövid e-mailt is küld tőled, ezért ellenőrizd a címet.",
+      "add_off": "A meghívó e-mailek egyelőre ki vannak kapcsolva. Hozzáadhatod: később ezzel a címmel beléphet.",
+      "add_invalid": "Fejezd be az e-mail-címet, hogy új embert adj hozzá.",
+      "error_title": "Nem sikerült betölteni a barátokat és csoportokat."
+    },
+    "members": {
+      "title": "Emberek hozzáadása: {group}",
+      "ph": "Név vagy e-mail",
+      "friends": "Barátaid, akik nincsenek a csoportban",
+      "all_in": "Minden barátod már a csoportban van. Írj be egy e-mail-címet új ember hozzáadásához.",
+      "link": "Valaki, aki nincs a barátaid között?",
+      "link_copy": "Meghívó link másolása",
+      "go_zero": "Emberek hozzáadása",
+      "go": "{n} hozzáadása a csoporthoz",
+      "failed": "A hozzáadás nem sikerült. Senki sem került be. Próbáld újra."
+    },
+    "fx": {
+      "currency": {
+        "name": {
+          "EUR": "Euro",
+          "GBP": "British pound",
+          "USD": "US dollar",
+          "CHF": "Swiss franc",
+          "JPY": "Japanese yen",
+          "CZK": "Czech koruna",
+          "HUF": "Hungarian forint",
+          "NOK": "Norwegian krone",
+          "THB": "Thai baht",
+          "VND": "Vietnamese dong",
+          "MAD": "Moroccan dirham",
+          "ARS": "Argentine peso"
+        },
+        "pl": {
+          "EUR": "euros",
+          "GBP": "pounds",
+          "USD": "dollars",
+          "CHF": "Swiss francs",
+          "JPY": "yen",
+          "VND": "dong"
+        }
+      },
+      "box": {
+        "in": {
+          "group": "in {cur}, the group's currency",
+          "main": "in {cur}, your main currency"
+        },
+        "src": {
+          "ecb": "ECB rate of {date}",
+          "weekend": "No ECB rate on weekends and holidays: this is the last working day's."
+        },
+        "edit": "Change rate",
+        "loading": "Getting the ECB rate of {date}…",
+        "rate": {
+          "label": "Rate",
+          "hint": "Type the rate you really got, for example the one on your card statement."
+        },
+        "hand": {
+          "mark": "Rate set by hand",
+          "kept": "Kept when the date changed.",
+          "reset": "Use the ECB rate ({rate})"
+        },
+        "date": {
+          "updated": "Rate updated for {date} (it was {old})."
+        },
+        "none": {
+          "title": "The ECB publishes no rate for {code} ({name}).",
+          "body": "Type the rate to convert the amount into {cur}.",
+          "save": "Type the rate to save.",
+          "result": "Type the rate to see who owes what."
+        },
+        "fail": {
+          "title": "Couldn't get the ECB rate.",
+          "body": "Type the rate yourself, or try again.",
+          "retry": "Try again",
+          "save": "Type a rate or try again to save."
+        },
+        "shares": {
+          "in": "Shares in {cur}"
+        }
+      },
+      "picker": {
+        "title": "Currency",
+        "search": "Search currency",
+        "group": "The group's currency",
+        "main": "Your main currency",
+        "recent": "Recent",
+        "all": "All currencies",
+        "tag": {
+          "hand": "rate by hand"
+        },
+        "note": "For currencies marked \"rate by hand\" the ECB publishes no rate: you type it when you add the expense.",
+        "close": "Close"
+      },
+      "add": {
+        "amount": {
+          "currency": "Currency: {name}. Change"
+        },
+        "with": {
+          "label": "With",
+          "value": "{name} · outside groups"
+        }
+      },
+      "expense": {
+        "tot": {
+          "paid": "Paid: {amount}"
+        },
+        "kv": {
+          "paid": "Amount paid",
+          "conv": "In {cur}",
+          "rate": "Rate",
+          "src": "Rate from"
+        },
+        "src": {
+          "ecb": "ECB, {date}",
+          "ecbLast": "ECB, {date}, the last working day before {exp}",
+          "hand": "Set by hand by {name}",
+          "handYou": "Set by hand by you"
+        },
+        "handNote": "ECB rate that day: {rate}.",
+        "fixed": "Balances use the amount in {cur}. It was fixed when the expense was saved and is never converted again.",
+        "with": "With",
+        "outside": "Outside groups"
+      },
+      "group": {
+        "settlesIn": "Settles in {code}",
+        "pouch": {
+          "in": "Everything in {cur}, the group's currency."
+        },
+        "before": {
+          "title": "From before, in {cur}",
+          "body": "Added before the group had one currency. It isn't converted: it's settled on its own, as before.",
+          "chip": "from before"
+        },
+        "det": {
+          "cur": {
+            "label": "Settle in",
+            "hint": "Everyone sees and settles what they owe in this currency. Expenses in other currencies are converted into it when they're saved."
+          },
+          "change": "Change",
+          "locked": "It can be changed once everyone is settled up.",
+          "members": "Members",
+          "split": {
+            "label": "Default split",
+            "v": "Equally"
+          },
+          "created": "Created"
+        },
+        "pick": {
+          "title": "Settle in",
+          "sub": "Only expenses added from now on are converted into the new currency. Nothing already in the group changes.",
+          "save": "Settle in {code}"
+        }
+      },
+      "new_group": {
+        "title": "Create a group",
+        "name": {
+          "label": "Group name",
+          "ph": "Trip, flat, team…"
+        },
+        "cur": {
+          "label": "Settle in",
+          "hint": "Everyone sees and settles what they owe in this currency. It starts as your main currency.",
+          "other": "Expenses in other currencies are converted at the ECB rate of their date. It can be changed later, while everyone is settled up."
+        },
+        "create": "Create group",
+        "groups": "Groups",
+        "new": "New group"
+      },
+      "settle": {
+        "title": "Settle up",
+        "pair": "From you to {name}",
+        "amount": "Amount",
+        "hint": "Paid in another currency, for example in cash on the trip? Pick it: it's converted into {cur} at today's rate.",
+        "today": "Today's rate: ECB, {date} (the latest)",
+        "settles": "This settles what you owe {name}.",
+        "leaves": "{amount} still to settle with {name}.",
+        "record": "Record {amount}",
+        "recordFx": "Record {orig} ({conv})",
+        "cancel": "Cancel"
+      },
+      "account": {
+        "main": {
+          "label": "Main currency",
+          "hint": "New groups start in it. Expenses with friends outside groups are converted into it."
+        },
+        "sheet": {
+          "sub": "Changing it doesn't touch the groups and balances you already have."
+        }
+      },
+      "activity": {
+        "line": "{orig} → {conv} · rate set by hand by {name}",
+        "lineYou": "{orig} → {conv} · rate set by hand by you"
+      }
+    },
+    "feedback": {
+      "title": "Üzeneteid",
+      "lead": "Amit a Visszajelzés küldésével küldtél, és a válaszok.",
+      "new_message": "Új üzenet",
+      "new_reply": "Új válasz",
+      "team": "Opossum Split",
+      "you": "Te",
+      "answer_label": "Válaszod",
+      "answer_placeholder": "Írj választ",
+      "send": "Küldés",
+      "empty": "Még nincsenek üzenetek.",
+      "empty_hint": "Ötletek, problémák, kérdések: eljutnak az alkalmazás készítőihez.",
+      "failed": "Nem sikerült elküldeni. Próbáld újra."
+    }
+  }
+}

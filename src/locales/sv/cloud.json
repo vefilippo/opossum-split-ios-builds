@@ -1,0 +1,704 @@
+{
+  "activity": {
+    "deleted_expense": "{actor, select, you {Du raderade utgiften <expense/>} other {<name/> raderade utgiften <expense/>}}",
+    "paid_for": "{actor, select, you {Du betalade <expense/>} other {<name/> betalade <expense/>}}",
+    "settled_up": "{actor, select, you {Du gjorde kvitt} other {<name/> gjorde kvitt}}",
+    "settled_up_in": "{actor, select, you {Du gjorde kvitt i <group/>} other {<name/> gjorde kvitt i <group/>}}",
+    "payers_two_paid_for": "{actor, select, you {Du och <name/> betalade <expense/>} other {<name/> och <other/> betalade <expense/>}}",
+    "payers_many_paid_for": "{actor, select, you {Du och {count, plural, one {# annan} other {# andra}} betalade <expense/>} other {<name/> och {count, plural, one {# annan} other {# andra}} betalade <expense/>}}"
+  },
+  "add": {
+    "add_more_friends": "Lägg till fler vänner",
+    "add_to_opossum_split": "Lägg till i Opossum Split",
+    "all_currencies": "Alla valutor",
+    "default_split_added_equal": "{count, plural, one {{names} är inte med i standarddelningen än och tas med lika.} other {{names} är inte med i standarddelningen än och tas med lika.}}",
+    "default_split_added_share": "{count, plural, one {{names} är inte med i standarddelningen än och får 1 del.} other {{names} är inte med i standarddelningen än och får 1 del var.}}",
+    "default_split_outdated": "Standarddelningen behöver uppdateras för de nuvarande medlemmarna, så tills vidare delas det lika.",
+    "default_split_used": "Gruppens standarddelning används.",
+    "empty_image_alt": "tom bild",
+    "form_error": "Det gick inte att läsa in utgiftsformuläret.",
+    "invite_disabled": "Obs! Att skicka inbjudningar är avstängt tills vidare på grund av spam",
+    "invite_failed": "Det gick inte att bjuda in vännen",
+    "invite_warning": "Varning: Använd inte ”skicka inbjudan” om mejladressen är ogiltig, använd ”Lägg till i Opossum Split” i stället. Ditt konto blockeras om funktionen missbrukas",
+    "no_currency": "Ingen valuta hittades.",
+    "recent": "Senaste",
+    "search_currency": "Sök valuta",
+    "send_invite": "Skicka inbjudan till användaren",
+    "split_waiting": "En inbjudan väntar fortfarande. Granska delningen när den är klar.",
+    "add_group_member": "Lägg till någon från gruppen"
+  },
+  "ads": {
+    "keeps_free": "Håller Opossum Split gratis",
+    "sponsored": "Sponsrat"
+  },
+  "app_download": {
+    "dismiss": "Stäng",
+    "drawer_description": "Skaffa Opossum Split-appen för iPhone eller Android.",
+    "get_app": "Skaffa appen",
+    "get_phone_app": "Skaffa mobilappen:"
+  },
+  "auth": {
+    "account_deleted": "Ditt konto har raderats.",
+    "code_invalid": "Koden är ogiltig eller har gått ut. Begär en ny.",
+    "otp_sent": "Vi har skickat ett mejl med koden. Kolla din inkorg",
+    "rate_limited": "För många försök, försök igen om {count, plural, one {# minut} other {# minuter}}."
+  },
+  "delete_account": {
+    "balances_footer": "De här finns kvar hos dina vänner. Du kanske vill göra kvitt först.",
+    "code_hint": "Vi mejlar en kod till {email} för att bekräfta.",
+    "code_hint_no_email": "Vi mejlar dig en kod för att bekräfta.",
+    "code_resent": "Vi har skickat en ny kod till dig",
+    "code_sent": "Ange koden vi skickade till {email} för att radera ditt konto.",
+    "code_title": "Kolla din mejl",
+    "enter_code": "Ange koden på {length} tecken",
+    "group_archived": "Arkiveras",
+    "group_next_owner": "Går till {name}",
+    "groups": "Grupper du har skapat",
+    "groups_footer": "Grupper går över till en annan medlem och grupper där bara du är med arkiveras. Du blir kvar i grupper där du fortfarande har ett saldo, så att det kan göras kvitt.",
+    "permanent": "Det här kan inte ångras.",
+    "removed": "Ditt namn och din mejladress tas bort och du loggas ut på alla enheter.",
+    "resend_code": "Skicka koden igen",
+    "resend_code_in": "Skicka koden igen om {time}",
+    "shared": "Delade utgifter finns kvar för de andra, som ”Raderad användare”.",
+    "too_many_attempts": "För många försök. Försök igen om {time}."
+  },
+  "errors": {
+    "amount_too_large": "Beloppet är för stort. Belopp och saldon får vara högst {max}.",
+    "decimals": "Använd högst 2 decimaler.",
+    "give_one_share": "Ge minst en medlem en del.",
+    "include_one_member": "Ta med minst en medlem.",
+    "include_or_leave_out": "Ta med eller utelämna varje medlem.",
+    "members_changed": "Gruppens medlemmar har ändrats. Ladda om och försök igen.",
+    "percentage_sum": "Procentsatserna måste bli 100 % tillsammans.",
+    "share_range": "Använd ett värde från 0 till 1 000 000.",
+    "paid_sum": "De betalda beloppen måste bli utgiftens belopp",
+    "repeating_one_payer": "Återkommande utgifter kan bara ha en betalare tills vidare",
+    "fx_target_changed": "Valutan som utgiften räknas om till har ändrats. Ladda om sidan och kontrollera kursen.",
+    "fx_target_changed_payment": "Valutan som betalningen räknas om till har ändrats. Ladda om sidan och kontrollera kursen."
+  },
+  "expense": {
+    "delete_failed": "Det gick inte att radera utgiften",
+    "nothing": "Inget",
+    "user_gets_back": "{name} får tillbaka {amount}",
+    "you_get_back": "Du får tillbaka {amount}",
+    "payers_two": "{actor, select, you {Du och {name} betalade {amount}} other {{name} och {other} betalade {amount}}}",
+    "payers_many": "{actor, select, you {Du och {count, plural, one {# annan} other {# andra}} betalade {amount}} other {{name} och {count, plural, one {# annan} other {# andra}} betalade {amount}}}",
+    "added_via_api": "Tillagd via API:t",
+    "added_via_app": "Tillagd via {name}",
+    "split_types": {
+      "ADJUSTMENT": "Dela med justering",
+      "EXACT": "Dela med exakta belopp",
+      "PERCENTAGE": "Dela i procent",
+      "SHARE": "Dela efter delar"
+    }
+  },
+  "feedback": {
+    "too_long": "Feedback får vara högst 5000 tecken"
+  },
+  "friend": {
+    "in_group": "i {group}"
+  },
+  "group": {
+    "archive": "Arkivera",
+    "archive_confirm": "Arkiverade grupper döljs i din lista. Du kan avarkivera dem när som helst. Saldon ändras inte.",
+    "archive_confirm_title": "Arkivera den här gruppen?",
+    "archive_group": "Arkivera grupp",
+    "archived_notice": "Den här gruppen är arkiverad. Avarkivera den för att lägga till eller ändra utgifter.",
+    "cannot_archive": "Gruppen kan inte arkiveras förrän alla har gjort upp sina saldon",
+    "change_default_split": "Ändra standarddelning",
+    "default_split_description": "Nya utgifter i {name} börjar med den här delningen. Den kan fortfarande ändras för varje utgift.",
+    "default_split_equally": "Lika mellan {names}",
+    "default_split_none": "Ingen, nya utgifter delas lika",
+    "default_split_set_by": "Inställd av {name}",
+    "empty_alt": "Tomt",
+    "include_member": "Ta med {name}",
+    "invite_title": "Gå med i {name} på Opossum Split",
+    "member_percentage": "Procent för {name}",
+    "member_shares": "Delar för {name}",
+    "remove_default_split": "Ta bort standarddelning",
+    "set_default_split": "Ställ in standarddelning",
+    "share_count": "{count, plural, one {# del} other {# delar}}",
+    "unarchive": "Avarkivera",
+    "unarchive_group": "Avarkivera grupp"
+  },
+  "groups": {
+    "archived_groups": "Arkiverade grupper",
+    "currency": "Valuta",
+    "currency_hint": "Nya utgifter i den här gruppen använder den som standard."
+  },
+  "import": {
+    "friends": "Vänner ({count})",
+    "groups": "Grupper ({count})",
+    "members": "{count, plural, one {# medlem} other {# medlemmar}}"
+  },
+  "language": {
+    "browser": "Webbläsarens språk",
+    "search": "Sök språk"
+  },
+  "recurrence": {
+    "dont_repeat": "Upprepa inte",
+    "every_day": "Varje dag",
+    "every_month_on": "Varje månad den {day}:e",
+    "every_week_on": "Varje vecka på {weekday}",
+    "every_year_on": "Varje år den {date}",
+    "group_none": "Inga. Använd Upprepa när du lägger till en utgift.",
+    "group_title": "Återkommande utgifter",
+    "last_day_of_month": "Sista dagen varje månad",
+    "next_on": "Nästa den {date}",
+    "pause": "Pausa",
+    "paused": "Pausad",
+    "repeat": "Upprepa",
+    "repeats": "Upprepas",
+    "resume": "Återuppta",
+    "resumed": "Återupptagen",
+    "short": {
+      "LAST_DAY_OF_MONTH": "Månadsslut"
+    },
+    "status_reason": "{status}: {reason}",
+    "stop_description": "Inga fler utgifter läggs till. De som redan lagts till finns kvar.",
+    "stop_repeating": "Sluta upprepa",
+    "stop_title": "Sluta upprepa?",
+    "stopped": "Stoppad",
+    "stopped_repeating": "Upprepningen stoppad"
+  },
+  "settle": {
+    "all_balances": "Alla saldon",
+    "all_balances_hint": "Att betala allt gör också kvitt i alla grupper",
+    "archived_group_hint": "Den här gruppen är arkiverad",
+    "changed_currency": "Saldona har ändrats. Välj igen vad du vill göra kvitt.",
+    "changed_destination": "Saldona har ändrats. Välj igen vart betalningen ska gå.",
+    "changed_member": "Saldona har ändrats. Välj igen vem du vill göra kvitt med.",
+    "destination_title": "Vart går den här betalningen?",
+    "group_settled": "Allt är kvitt i den här gruppen",
+    "group_title": "Gör kvitt i den här gruppen",
+    "group_you_left": "En grupp du har lämnat",
+    "left_group_hint": "Inte längre med i gruppen",
+    "left_member": "Någon som har lämnat gruppen",
+    "left_member_hint": "Gör kvitt med personen från dennes vänsida",
+    "outside_groups": "Utanför grupper: {amount}",
+    "payment_date": "Betalningsdatum",
+    "settled": "kvitt",
+    "settled_in_groups": "Kvitt totalt, öppet i grupper",
+    "you_get_amount": "du får {amount}"
+  },
+  "share": {
+    "no_balance": "Inget saldo"
+  },
+  "split": {
+    "invite_pending": "Inbjudan väntar",
+    "per_person": "{amount} per person",
+    "remaining_amount": "Kvar {amount}",
+    "remaining_percentage": "Kvar {percentage} %",
+    "remaining_to_split_equally": "Kvar att dela lika {amount}",
+    "total_shares": "Totalt antal delar {shares}",
+    "you": "dig",
+    "multiple_people": "Flera personer",
+    "who_paid": "Vem betalade?",
+    "done": "Klar",
+    "payers_count": "{count, plural, one {# person} other {# personer}}",
+    "payers_total": "Totalt {amount}",
+    "amount_over": "{amount} för mycket",
+    "payers_mismatch": "De betalda beloppen blir {paid}, inte {total}. Tryck för att rätta.",
+    "choose_payer": "välj",
+    "no_payer": "Välj vem som betalade för att spara utgiften."
+  },
+  "balances": {
+    "you_get": "Du får",
+    "you_get_short": "du får"
+  },
+  "expense_search": {
+    "no_matches": "Inga utgifter matchar din sökning",
+    "settlements": "Kvittningar"
+  },
+  "account": {
+    "api_access": "API och AI"
+  },
+  "api_access": {
+    "title": "API och AI",
+    "intro": "Anslut AI-assistenter som Claude eller ChatGPT, eller dina egna skript, till ditt Opossum Split-konto.",
+    "mcp_title": "MCP-server",
+    "mcp_hint": "Lägg till den här URL:en i en AI-assistent som stöder MCP. Den ber dig logga in, eller så ger du den en API-nyckel.",
+    "docs_link": "Så ansluter du och använder API:t",
+    "keys_title": "API-nycklar",
+    "keys_hint": "För skript och assistenter som tar en nyckel. Varje nyckel agerar som du.",
+    "keys_empty": "Inga API-nycklar än.",
+    "create_key": "Skapa API-nyckel",
+    "create": "Skapa",
+    "key": "API-nyckel",
+    "key_name": "Namn",
+    "key_name_placeholder": "t.ex. Claude Code på min laptop",
+    "name_required": "Ge nyckeln ett namn",
+    "access": "Åtkomst",
+    "read_only": "Endast läsning",
+    "read_only_hint": "Se dina saldon, grupper och utgifter",
+    "read_write": "Läsa och skriva",
+    "read_write_hint": "Även lägga till, ändra och ta bort utgifter och registrera återbetalningar",
+    "created_title": "Kopiera din nyckel",
+    "created_hint": "Kopiera den nu: du ser den inte igen. Håll den hemlig, alla som har den kan använda ditt konto.",
+    "copy": "Kopiera",
+    "done": "Klar",
+    "create_failed": "Det gick inte att skapa nyckeln",
+    "last_used": "Senast använd {date}",
+    "never_used": "Aldrig använd",
+    "revoke": "Återkalla",
+    "revoke_title": "Återkalla den här nyckeln?",
+    "revoke_description": "Allt som använder {name} slutar fungera direkt. Det går inte att ångra.",
+    "revoked": "Nyckeln återkallad",
+    "apps_title": "Anslutna appar",
+    "apps_hint": "Appar som du har gett åtkomst till ditt konto genom att logga in, till exempel Claude eller ChatGPT.",
+    "apps_empty": "Inga anslutna appar.",
+    "disconnect": "Koppla från",
+    "disconnect_title": "Koppla från {name}?",
+    "disconnect_description": "Appen förlorar åtkomsten direkt. Du kan ansluta den igen senare.",
+    "disconnected": "Appen frånkopplad"
+  },
+  "whats_new": {
+    "title": "Nyheter",
+    "unseen": "Nya uppdateringar",
+    "try_it": "Testa",
+    "tag_new": "Nytt",
+    "tag_improved": "Förbättrat",
+    "tag_fixed": "Åtgärdat",
+    "also_new": "Också nytt",
+    "see_all": "Se alla uppdateringar"
+  },
+  "money": {
+    "owes_you": "är skyldig dig",
+    "youre_owed": "du har att få",
+    "you_owe": "du är skyldig",
+    "owes_you_named": "{name} är skyldig dig",
+    "you_owe_named": "du är skyldig {name}",
+    "gets_back": "får tillbaka",
+    "owes": "är skyldig",
+    "settled": "kvitt",
+    "not_involved": "inte med"
+  },
+  "app": {
+    "more_actions": "Fler åtgärder",
+    "balances": {
+      "total": "Totalt, i {currency}",
+      "from_people": "{count, plural, one {från # person} other {från # personer}}",
+      "to_people": "{count, plural, one {till # person} other {till # personer}}",
+      "other_currencies": "I andra valutor",
+      "other_note": "Varje valuta hålls för sig. Inget räknas om.",
+      "settle": "Gör upp",
+      "invite": "Bjud in en vän",
+      "people": "Person för person",
+      "empty_title": "Inget här än.",
+      "empty_body": "Lägg till den första utgiften så räknar jag.",
+      "empty_add": "Lägg till första utgiften",
+      "empty_group": "Skapa en grupp"
+    },
+    "back": "Tillbaka",
+    "friend": {
+      "between": "Mellan dig och {name}",
+      "list_title": "Utgifter med {name}",
+      "export": "Exportera utgifter",
+      "delete": "Ta bort vän",
+      "delete_hint": "Bara när ni är kvitt."
+    },
+    "row": {
+      "paid": "{payer} betalade {amount}",
+      "you_paid": "Du betalade {amount}",
+      "payment": "Betalning",
+      "payment_meta": "{from} betalade {to}",
+      "you": "Du",
+      "paid_you": "{from} betalade dig",
+      "you_paid_person": "Du betalade {to}"
+    },
+    "groups": {
+      "new": "Ny grupp",
+      "section_open": "Med öppna saldon",
+      "section_settled": "Kvitt",
+      "all_square": "Alla kvitt",
+      "people": "{count, plural, one {# person} other {# personer}}",
+      "last_expense": "senaste utgift {date}",
+      "empty_title": "Inga grupper än",
+      "empty_body": "Skapa en för en resa, lägenheten eller en middag och bjud sedan in de andra.",
+      "empty_join": "Fått en inbjudningslänk från en vän? Öppna den så är du med i gruppen.",
+      "you_square": "Du är kvitt"
+    },
+    "group": {
+      "spent": "{amount} spenderat totalt",
+      "invite": "Bjud in",
+      "pouch_title": "Pungen",
+      "pouch_sub": "Vem som får tillbaka och vem som är skyldig, i den här gruppen.",
+      "pouch_yours": "Din del",
+      "settle": "Töm pungen",
+      "list_title": "Utgifter",
+      "pay_meta": "Från {from} till {to}",
+      "pay_you": "dig",
+      "settled_title": "Alla kvitt.",
+      "settled_body": "Ingen är skyldig någon något. Till nästa middag.",
+      "stamp_alt": "KVITT",
+      "menu_info": "Gruppdetaljer",
+      "menu_members": "Lägg till personer",
+      "menu_link": "Kopiera inbjudningslänken",
+      "link_copied": "Länken kopierad.",
+      "menu_leave": "Lämna gruppen",
+      "leave_hint": "Bara när din del är kvitt.",
+      "archive_hint": "Bara när alla är kvitt."
+    },
+    "filter": "Filtrera",
+    "add": {
+      "remove_group": "Ta bort gruppen",
+      "remove_person": "Ta bort {name}",
+      "group_locked": "Gruppen kan inte ändras när du redigerar",
+      "for_you": "För dig",
+      "own_share": "Helt din: ingen är skyldig något.",
+      "type_amount": "Skriv ett belopp för att se vem som är skyldig vad."
+    },
+    "expense": {
+      "title": "Utgift",
+      "edit": "Redigera",
+      "total": "Totalt",
+      "not_in": "Du är inte med i den här utgiften.",
+      "settle_with": "Gör upp med {name}",
+      "details": "Detaljer",
+      "date": "Datum",
+      "group": "Grupp",
+      "category": "Kategori",
+      "receipt": "Kvitto",
+      "delete": "Ta bort utgift",
+      "delete_hint": "Allas saldon räknas om."
+    },
+    "error": {
+      "title": "Sidan kunde inte laddas.",
+      "body": "Dina uppgifter är säkra. Kontrollera anslutningen och försök igen.",
+      "retry": "Försök igen"
+    },
+    "join": {
+      "eyebrow": "Gruppinbjudan",
+      "title": "Gå med i {group}?",
+      "members": "{count, plural, one {1 person är med: {names}.} other {# personer är med: {names}.}}",
+      "empty": "Ingen annan är med än.",
+      "what": "När du är med ser du gruppens utgifter och andra kan lägga till dig i utgifter.",
+      "go": "Gå med i gruppen",
+      "not_now": "Inte nu",
+      "joined": "Du är med i {group}.",
+      "failed": "Det gick inte att gå med. Försök igen.",
+      "already_title": "Du är redan med i {group}",
+      "already_body": "Inget att göra: gruppen finns i din lista.",
+      "already_go": "Öppna gruppen",
+      "bad_title": "Den här inbjudningslänken fungerar inte",
+      "bad_body": "Gruppen kan ha tagits bort, eller så kopierades bara en del av länken. Be om en ny.",
+      "archived_title": "{group} är arkiverad",
+      "archived_body": "En arkiverad grupp tar inte emot nya medlemmar eller utgifter. Fråga en medlem om den ska öppnas igen.",
+      "to_groups": "Till dina grupper"
+    },
+    "activity": {
+      "intro": "Allt du är med i, efter utgiftens datum.",
+      "you_paid": "Du betalade {amount}",
+      "paid": "{name} betalade {amount}",
+      "several_paid": "Flera betalade {amount}",
+      "added_late": "tillagd {date}",
+      "deleted_by": "{name} tog bort den {date}",
+      "you_deleted": "Du tog bort den {date}",
+      "refund_meta": "Återbetalning · totalt {amount}",
+      "paid_you": "{name} betalade dig",
+      "you_paid_person": "Du betalade {name}",
+      "payment": "Betalning",
+      "outside": "Utanför grupper",
+      "deleted": "Borttagen",
+      "today": "Idag",
+      "yesterday": "Igår",
+      "repeats": "Upprepas",
+      "side_title": "Så ligger du till",
+      "side_body": "Aktivitet visar vad som hänt. Saldon visar hur du ligger till.",
+      "side_open": "Öppna saldon",
+      "empty_title": "Inget har hänt än.",
+      "empty_body": "Lägg till en utgift eller gå med i en grupp, så skriver jag upp allt här, dag för dag.",
+      "empty_add": "Lägg till utgift",
+      "error_title": "Din aktivitet kunde inte laddas.",
+      "more": "Visa äldre"
+    },
+    "loading": "Laddar…",
+    "account": {
+      "sec_app": "App",
+      "sec_data": "Dina uppgifter",
+      "sec_help": "Hjälp och juridik",
+      "new_badge": "Nytt",
+      "notifications": "Aviseringar",
+      "notifications_on": "På, på den här enheten",
+      "notifications_off": "Av",
+      "get_app": "Hämta mobilappen",
+      "download_hint": "En JSON-fil med allt i ditt konto.",
+      "api": "API och AI-assistenter",
+      "privacy": "Integritetspolicy",
+      "terms": "Användarvillkor",
+      "version": "Version {version}",
+      "currency_note": "Huvudvaluta: kommer med stöd för flera valutor.",
+      "edit_name": "Ändra namn",
+      "sign_out": "Logga ut",
+      "delete": "Radera konto",
+      "delete_hint": "Tar bort namn och e-post. Delade utgifter finns kvar för de andra."
+    },
+    "api": {
+      "created_title": "Kopiera nyckeln nu",
+      "created_body": "Den visas bara nu. Den som har den kan använda ditt konto, så förvara den säkert.",
+      "copied_it": "Jag har kopierat den",
+      "error_title": "Dina nycklar och appar kunde inte laddas."
+    },
+    "delete": {
+      "title": "Radera ditt konto",
+      "what": "Vad som händer",
+      "bal_title": "Öppna saldon",
+      "bal_body": "Saldona finns kvar hos dina vänner och du kan inte reglera dem längre. Reglera först om du kan.",
+      "bal_settle": "Reglera först",
+      "bal_none": "Du är kvitt med alla.",
+      "go": "Mejla mig en kod för att bekräfta",
+      "go_hint": "Vi skickar den till {email}. Inget raderas förrän du anger den.",
+      "code_title": "Ange koden",
+      "code_body": "Vi skickade en kod på 6 tecken till {email}. Den går ut om 15 minuter.",
+      "code_go": "Radera mitt konto",
+      "err_code": "Koden är fel eller har gått ut.",
+      "err_locked": "För många försök. Be om en ny kod om {time}.",
+      "send_failed": "Koden skickades inte. Försök igen om en stund."
+    },
+    "import": {
+      "title": "Importera från Splitwise",
+      "intro": "Ta med dina vänner, vad ni är skyldiga varandra och dina grupper. Enskilda utgifter följer inte med: varje saldo kommer som ett belopp.",
+      "step": "Steg {n} av 3",
+      "s1_title": "Exportera din Splitwise-data",
+      "s1_body": "Splitwise har ingen egen export. Det här gratisverktyget, gjort av någon annan, loggar in på Splitwise och sparar en JSON-fil åt dig.",
+      "s1_go": "Öppna exportverktyget",
+      "s2_title": "Välj filen",
+      "s2_pick": "Välj en JSON-fil",
+      "s2_none": "Ingen fil vald",
+      "s2_change": "Välj en annan",
+      "s3_title": "Välj vad som följer med",
+      "s3_friends": "Vänner med saldo ({n})",
+      "s3_groups": "Grupper ({n})",
+      "s3_members": "{n} personer",
+      "s3_new": "ny här",
+      "s3_new_note": "Personer märkta \"ny här\" får ett konto med sin e-post så att de kan logga in senare, som när du lägger till en vän. Ingen får något mejl.",
+      "s3_groups_note": "Grupper kommer med sina medlemmar och utan utgifter.",
+      "go": "{n, plural, one {Importera 1 sak} other {Importera # saker}}",
+      "working": "Importerar…",
+      "working_body": "Lägger till vänner och grupper. Låt sidan vara öppen, det tar några sekunder.",
+      "done_title": "Importen är klar",
+      "done_body": "{f} vänner och {g} grupper finns nu i Opossum Split.",
+      "done_balances": "Deras saldon finns under Saldon, vart och ett som ett belopp från Splitwise.",
+      "done_go": "Visa saldon",
+      "done_again": "Om du importerar samma fil igen hoppas det som redan finns över.",
+      "err_file": "Filen kan inte läsas. Välj JSON-filen som exportverktyget sparade, oförändrad.",
+      "err_server": "Importen gick inte igenom. Inget lades till. Försök igen."
+    },
+    "people": {
+      "friends": "Vänner",
+      "groups": "Grupper",
+      "groups_hidden": "Grupper döljs medan du väljer personer en och en: en utgift hör till en grupp eller är mellan vänner.",
+      "no_match": "Ingen heter \"{q}\". Skriv e-postadressen för att lägga till.",
+      "add_title": "Inte bland dina vänner än",
+      "add_go": "Lägg till {email}",
+      "add_invite": "Lägg till och mejla en inbjudan",
+      "add_hint": "\"Lägg till\" tar med personen utan mejl. \"Lägg till och mejla en inbjudan\" skickar också ett kort mejl från dig, så kolla adressen.",
+      "add_off": "Inbjudningsmejl är avstängda tills vidare. Du kan ändå lägga till personen: den kan logga in senare med den här adressen.",
+      "add_invalid": "Skriv klart e-postadressen för att lägga till någon ny.",
+      "error_title": "Dina vänner och grupper kunde inte laddas."
+    },
+    "members": {
+      "title": "Lägg till personer i {group}",
+      "ph": "Namn eller e-post",
+      "friends": "Dina vänner som inte är med i gruppen",
+      "all_in": "Alla dina vänner är redan med i gruppen. Skriv en e-postadress för att lägga till någon ny.",
+      "link": "Någon som inte är bland dina vänner?",
+      "link_copy": "Kopiera inbjudningslänken",
+      "go_zero": "Lägg till personer",
+      "go": "Lägg till {n} i gruppen",
+      "failed": "Det gick inte att lägga till. Ingen lades till. Försök igen."
+    },
+    "fx": {
+      "currency": {
+        "name": {
+          "EUR": "Euro",
+          "GBP": "British pound",
+          "USD": "US dollar",
+          "CHF": "Swiss franc",
+          "JPY": "Japanese yen",
+          "CZK": "Czech koruna",
+          "HUF": "Hungarian forint",
+          "NOK": "Norwegian krone",
+          "THB": "Thai baht",
+          "VND": "Vietnamese dong",
+          "MAD": "Moroccan dirham",
+          "ARS": "Argentine peso"
+        },
+        "pl": {
+          "EUR": "euros",
+          "GBP": "pounds",
+          "USD": "dollars",
+          "CHF": "Swiss francs",
+          "JPY": "yen",
+          "VND": "dong"
+        }
+      },
+      "box": {
+        "in": {
+          "group": "in {cur}, the group's currency",
+          "main": "in {cur}, your main currency"
+        },
+        "src": {
+          "ecb": "ECB rate of {date}",
+          "weekend": "No ECB rate on weekends and holidays: this is the last working day's."
+        },
+        "edit": "Change rate",
+        "loading": "Getting the ECB rate of {date}…",
+        "rate": {
+          "label": "Rate",
+          "hint": "Type the rate you really got, for example the one on your card statement."
+        },
+        "hand": {
+          "mark": "Rate set by hand",
+          "kept": "Kept when the date changed.",
+          "reset": "Use the ECB rate ({rate})"
+        },
+        "date": {
+          "updated": "Rate updated for {date} (it was {old})."
+        },
+        "none": {
+          "title": "The ECB publishes no rate for {code} ({name}).",
+          "body": "Type the rate to convert the amount into {cur}.",
+          "save": "Type the rate to save.",
+          "result": "Type the rate to see who owes what."
+        },
+        "fail": {
+          "title": "Couldn't get the ECB rate.",
+          "body": "Type the rate yourself, or try again.",
+          "retry": "Try again",
+          "save": "Type a rate or try again to save."
+        },
+        "shares": {
+          "in": "Shares in {cur}"
+        }
+      },
+      "picker": {
+        "title": "Currency",
+        "search": "Search currency",
+        "group": "The group's currency",
+        "main": "Your main currency",
+        "recent": "Recent",
+        "all": "All currencies",
+        "tag": {
+          "hand": "rate by hand"
+        },
+        "note": "For currencies marked \"rate by hand\" the ECB publishes no rate: you type it when you add the expense.",
+        "close": "Close"
+      },
+      "add": {
+        "amount": {
+          "currency": "Currency: {name}. Change"
+        },
+        "with": {
+          "label": "With",
+          "value": "{name} · outside groups"
+        }
+      },
+      "expense": {
+        "tot": {
+          "paid": "Paid: {amount}"
+        },
+        "kv": {
+          "paid": "Amount paid",
+          "conv": "In {cur}",
+          "rate": "Rate",
+          "src": "Rate from"
+        },
+        "src": {
+          "ecb": "ECB, {date}",
+          "ecbLast": "ECB, {date}, the last working day before {exp}",
+          "hand": "Set by hand by {name}",
+          "handYou": "Set by hand by you"
+        },
+        "handNote": "ECB rate that day: {rate}.",
+        "fixed": "Balances use the amount in {cur}. It was fixed when the expense was saved and is never converted again.",
+        "with": "With",
+        "outside": "Outside groups"
+      },
+      "group": {
+        "settlesIn": "Settles in {code}",
+        "pouch": {
+          "in": "Everything in {cur}, the group's currency."
+        },
+        "before": {
+          "title": "From before, in {cur}",
+          "body": "Added before the group had one currency. It isn't converted: it's settled on its own, as before.",
+          "chip": "from before"
+        },
+        "det": {
+          "cur": {
+            "label": "Settle in",
+            "hint": "Everyone sees and settles what they owe in this currency. Expenses in other currencies are converted into it when they're saved."
+          },
+          "change": "Change",
+          "locked": "It can be changed once everyone is settled up.",
+          "members": "Members",
+          "split": {
+            "label": "Default split",
+            "v": "Equally"
+          },
+          "created": "Created"
+        },
+        "pick": {
+          "title": "Settle in",
+          "sub": "Only expenses added from now on are converted into the new currency. Nothing already in the group changes.",
+          "save": "Settle in {code}"
+        }
+      },
+      "new_group": {
+        "title": "Create a group",
+        "name": {
+          "label": "Group name",
+          "ph": "Trip, flat, team…"
+        },
+        "cur": {
+          "label": "Settle in",
+          "hint": "Everyone sees and settles what they owe in this currency. It starts as your main currency.",
+          "other": "Expenses in other currencies are converted at the ECB rate of their date. It can be changed later, while everyone is settled up."
+        },
+        "create": "Create group",
+        "groups": "Groups",
+        "new": "New group"
+      },
+      "settle": {
+        "title": "Settle up",
+        "pair": "From you to {name}",
+        "amount": "Amount",
+        "hint": "Paid in another currency, for example in cash on the trip? Pick it: it's converted into {cur} at today's rate.",
+        "today": "Today's rate: ECB, {date} (the latest)",
+        "settles": "This settles what you owe {name}.",
+        "leaves": "{amount} still to settle with {name}.",
+        "record": "Record {amount}",
+        "recordFx": "Record {orig} ({conv})",
+        "cancel": "Cancel"
+      },
+      "account": {
+        "main": {
+          "label": "Main currency",
+          "hint": "New groups start in it. Expenses with friends outside groups are converted into it."
+        },
+        "sheet": {
+          "sub": "Changing it doesn't touch the groups and balances you already have."
+        }
+      },
+      "activity": {
+        "line": "{orig} → {conv} · rate set by hand by {name}",
+        "lineYou": "{orig} → {conv} · rate set by hand by you"
+      }
+    },
+    "feedback": {
+      "title": "Dina meddelanden",
+      "lead": "Det du skickat med Skicka feedback, och svaren.",
+      "new_message": "Nytt meddelande",
+      "new_reply": "Nytt svar",
+      "team": "Opossum Split",
+      "you": "Du",
+      "answer_label": "Ditt svar",
+      "answer_placeholder": "Skriv ett svar",
+      "send": "Skicka",
+      "empty": "Inga meddelanden än.",
+      "empty_hint": "Idéer, problem, frågor: de når dem som gör appen.",
+      "failed": "Skickades inte. Försök igen."
+    }
+  }
+}

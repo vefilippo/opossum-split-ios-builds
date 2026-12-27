@@ -1,0 +1,707 @@
+{
+  "activity": {
+    "deleted_expense": "{actor, select, you {Smazali jste výdaj <expense/>} other {<name/> smazal(a) výdaj <expense/>}}",
+    "paid_for": "{actor, select, you {Zaplatili jste <expense/>} other {<name/> zaplatil(a) <expense/>}}",
+    "settled_up": "{actor, select, you {Vyrovnali jste se} other {<name/> se vyrovnal(a)}}",
+    "settled_up_in": "{actor, select, you {Vyrovnali jste se ve skupině <group/>} other {<name/> se vyrovnal(a) ve skupině <group/>}}",
+    "payers_two_paid_for": "{actor, select, you {Vy a <name/> jste zaplatili <expense/>} other {<name/> a <other/> zaplatili <expense/>}}",
+    "payers_many_paid_for": "{actor, select, you {Vy a {count, plural, one {# další} few {# další} many {# dalšího} other {# dalších}} jste zaplatili <expense/>} other {<name/> a {count, plural, one {# další} few {# další} many {# dalšího} other {# dalších}} zaplatili <expense/>}}"
+  },
+  "add": {
+    "add_more_friends": "Přidat další přátele",
+    "add_to_opossum_split": "Přidat do Opossum Split",
+    "all_currencies": "Všechny měny",
+    "default_split_added_equal": "{count, plural, one {{names} zatím není ve výchozím rozdělení a je zahrnut(a) rovnoměrně.} other {{names} zatím nejsou ve výchozím rozdělení a jsou zahrnuti rovnoměrně.}}",
+    "default_split_added_share": "{count, plural, one {{names} zatím není ve výchozím rozdělení a dostává 1 podíl.} other {{names} zatím nejsou ve výchozím rozdělení a každý dostává 1 podíl.}}",
+    "default_split_outdated": "Výchozí rozdělení je potřeba aktualizovat pro současné členy, proto se zatím dělí rovnoměrně.",
+    "default_split_used": "Používá se výchozí rozdělení skupiny.",
+    "empty_image_alt": "prázdný obrázek",
+    "form_error": "Tento formulář výdaje se nepodařilo načíst.",
+    "invite_disabled": "Poznámka: posílání pozvánek je kvůli spamu zatím vypnuté",
+    "invite_failed": "Přítele se nepodařilo pozvat",
+    "invite_warning": "Upozornění: nepoužívejte „odeslat pozvánku“ u neplatného e-mailu, místo toho použijte „Přidat do Opossum Split“. Při zneužití této funkce bude váš účet zablokován",
+    "no_currency": "Žádná měna nenalezena.",
+    "recent": "Nedávné",
+    "search_currency": "Hledat měnu",
+    "send_invite": "Poslat pozvánku uživateli",
+    "split_waiting": "Pozvánka ještě čeká na vyřízení. Po dokončení rozdělení zkontrolujte.",
+    "add_group_member": "Přidat někoho ze skupiny"
+  },
+  "ads": {
+    "keeps_free": "Díky tomu je Opossum Split zdarma",
+    "sponsored": "Sponzorováno"
+  },
+  "app_download": {
+    "dismiss": "Zavřít",
+    "drawer_description": "Stáhněte si aplikaci Opossum Opossum Split iPhone nebo Android.",
+    "get_app": "Stáhnout aplikaci",
+    "get_phone_app": "Stáhněte si aplikaci do telefonu:"
+  },
+  "auth": {
+    "account_deleted": "Váš účet byl smazán.",
+    "code_invalid": "Tento kód je neplatný nebo vypršel. Vyžádejte si nový.",
+    "otp_sent": "Poslali jsme vám e-mail s kódem. Zkontrolujte svou schránku",
+    "rate_limited": "Příliš mnoho pokusů, zkuste to znovu za {count, plural, one {# minutu} few {# minuty} many {# minuty} other {# minut}}."
+  },
+  "delete_account": {
+    "balances_footer": "Tyto zůstatky zůstanou vašim přátelům. Možná se budete chtít nejdřív vyrovnat.",
+    "code_hint": "Pro potvrzení pošleme kód na {email}.",
+    "code_hint_no_email": "Pro potvrzení vám pošleme kód e-mailem.",
+    "code_resent": "Poslali jsme vám nový kód",
+    "code_sent": "Zadejte kód, který jsme poslali na {email}, a smažte tak svůj účet.",
+    "code_title": "Zkontrolujte e-mail",
+    "enter_code": "Zadejte {length}místný kód",
+    "group_archived": "Bude archivována",
+    "group_next_owner": "Přejde na: {name}",
+    "groups": "Skupiny, které jste vytvořili",
+    "groups_footer": "Skupiny přejdou na jiného člena a ty, ve kterých jste sami, budou archivovány. Ve skupinách, kde ještě máte zůstatek, zůstanete, aby se dal vyrovnat.",
+    "permanent": "Tuto akci nelze vrátit zpět.",
+    "removed": "Vaše jméno a e-mail budou odstraněny a budete odhlášeni na všech zařízeních.",
+    "resend_code": "Znovu poslat kód",
+    "resend_code_in": "Znovu poslat kód za {time}",
+    "shared": "Sdílené výdaje zůstanou ostatním pod označením „Smazaný uživatel“.",
+    "too_many_attempts": "Příliš mnoho pokusů. Zkuste to znovu za {time}."
+  },
+  "errors": {
+    "amount_too_large": "Tato částka je příliš vysoká. Částky a zůstatky mohou být nejvýše {max}.",
+    "decimals": "Použijte nejvýše 2 desetinná místa.",
+    "give_one_share": "Dejte podíl alespoň jednomu členovi.",
+    "include_one_member": "Zahrňte alespoň jednoho člena.",
+    "include_or_leave_out": "Každého člena zahrňte, nebo vynechte.",
+    "members_changed": "Členové skupiny se změnili. Načtěte stránku znovu a zkuste to znovu.",
+    "percentage_sum": "Procenta musí dát dohromady 100 %.",
+    "share_range": "Použijte hodnotu od 0 do 1 000 000.",
+    "paid_sum": "Zaplacené částky musí dát dohromady částku výdaje",
+    "repeating_one_payer": "Opakované výdaje zatím mohou mít jen jednoho plátce",
+    "fx_target_changed": "Měna, na kterou se tento výdaj převádí, se změnila. Načtěte stránku znovu a zkontrolujte kurz.",
+    "fx_target_changed_payment": "Měna, na kterou se tato platba převádí, se změnila. Načtěte stránku znovu a zkontrolujte kurz."
+  },
+  "expense": {
+    "delete_failed": "Výdaj se nepodařilo smazat",
+    "nothing": "Nic",
+    "user_gets_back": "{name} dostane zpět {amount}",
+    "you_get_back": "Dostanete zpět {amount}",
+    "payers_two": "{actor, select, you {Vy a {name}: zaplaceno {amount}} other {{name} a {other}: zaplaceno {amount}}}",
+    "payers_many": "{actor, select, you {Vy a {count, plural, one {# další} few {# další} many {# dalšího} other {# dalších}}: zaplaceno {amount}} other {{name} a {count, plural, one {# další} few {# další} many {# dalšího} other {# dalších}}: zaplaceno {amount}}}",
+    "added_via_api": "Přidáno přes API",
+    "added_via_app": "Přidáno přes {name}",
+    "split_types": {
+      "ADJUSTMENT": "Rozdělit s úpravou",
+      "EXACT": "Rozdělit přesnými částkami",
+      "PERCENTAGE": "Rozdělit procentuálně",
+      "SHARE": "Rozdělit podle podílů"
+    }
+  },
+  "feedback": {
+    "too_long": "Zpětná vazba může mít nejvýše 5000 znaků"
+  },
+  "friend": {
+    "in_group": "ve skupině {group}",
+    "you_lent": "Půjčili jste"
+  },
+  "group": {
+    "archive": "Archivovat",
+    "archive_confirm": "Archivované skupiny jsou skryté z vašeho seznamu. Archivaci můžete kdykoli zrušit. Zůstatky se nezmění.",
+    "archive_confirm_title": "Archivovat tuto skupinu?",
+    "archive_group": "Archivovat skupinu",
+    "archived_notice": "Tato skupina je archivovaná. Zrušte archivaci, abyste mohli přidávat nebo měnit výdaje.",
+    "cannot_archive": "Skupinu nelze archivovat, dokud všichni nevyrovnají zůstatek",
+    "change_default_split": "Změnit výchozí rozdělení",
+    "default_split_description": "Nové výdaje ve skupině {name} začínají s tímto rozdělením. U každého výdaje ho lze ještě změnit.",
+    "default_split_equally": "Rovnoměrně mezi: {names}",
+    "default_split_none": "Žádné, nové výdaje se dělí rovnoměrně",
+    "default_split_set_by": "Nastavil(a): {name}",
+    "empty_alt": "Prázdné",
+    "include_member": "Zahrnout: {name}",
+    "invite_title": "Připojte se ke skupině {name} ve Opossum Split",
+    "member_percentage": "Procenta: {name}",
+    "member_shares": "Podíly: {name}",
+    "remove_default_split": "Odebrat výchozí rozdělení",
+    "set_default_split": "Nastavit výchozí rozdělení",
+    "share_count": "{count, plural, one {# podíl} few {# podíly} many {# podílu} other {# podílů}}",
+    "unarchive": "Zrušit archivaci",
+    "unarchive_group": "Zrušit archivaci skupiny"
+  },
+  "groups": {
+    "archived_groups": "Archivované skupiny",
+    "currency": "Měna",
+    "currency_hint": "Nové výdaje v této skupině ji používají jako výchozí.",
+    "you_lent": "půjčili jste"
+  },
+  "import": {
+    "friends": "Přátelé ({count})",
+    "groups": "Skupiny ({count})",
+    "members": "{count, plural, one {# člen} few {# členové} many {# člena} other {# členů}}"
+  },
+  "language": {
+    "browser": "Jazyk prohlížeče",
+    "search": "Hledat jazyky"
+  },
+  "recurrence": {
+    "dont_repeat": "Neopakovat",
+    "every_day": "Každý den",
+    "every_month_on": "Každý měsíc {day}. dne",
+    "every_week_on": "Každý týden: {weekday}",
+    "every_year_on": "Každý rok: {date}",
+    "group_none": "Žádné. Při přidávání výdaje použijte Opakovat.",
+    "group_title": "Opakované výdaje",
+    "last_day_of_month": "Poslední den každého měsíce",
+    "next_on": "Další: {date}",
+    "pause": "Pozastavit",
+    "paused": "Pozastaveno",
+    "repeat": "Opakovat",
+    "repeats": "Opakuje se",
+    "resume": "Obnovit",
+    "resumed": "Obnoveno",
+    "short": {
+      "LAST_DAY_OF_MONTH": "Konec měsíce"
+    },
+    "status_reason": "{status}: {reason}",
+    "stop_description": "Žádné další výdaje se nepřidají. Ty už přidané zůstanou.",
+    "stop_repeating": "Ukončit opakování",
+    "stop_title": "Ukončit opakování?",
+    "stopped": "Ukončeno",
+    "stopped_repeating": "Opakování ukončeno"
+  },
+  "settle": {
+    "all_balances": "Všechny zůstatky",
+    "all_balances_hint": "Zaplacením všeho se vyrovnají i všechny skupiny",
+    "archived_group_hint": "Tato skupina je archivovaná",
+    "changed_currency": "Zůstatky se změnily. Znovu vyberte, co vyrovnat.",
+    "changed_destination": "Zůstatky se změnily. Znovu vyberte, kam tato platba patří.",
+    "changed_member": "Zůstatky se změnily. Znovu vyberte, s kým se vyrovnat.",
+    "destination_title": "Kam tato platba patří?",
+    "group_settled": "V této skupině je vše vyrovnáno",
+    "group_title": "Vyrovnat se v této skupině",
+    "group_you_left": "Skupina, kterou jste opustili",
+    "left_group_hint": "Už není v této skupině",
+    "left_member": "Někdo, kdo skupinu opustil",
+    "left_member_hint": "Vyrovnejte se s ním na jeho stránce přítele",
+    "outside_groups": "Mimo skupiny: {amount}",
+    "payment_date": "Datum platby",
+    "settled": "vyrovnáno",
+    "settled_in_groups": "Celkově vyrovnáno, ve skupinách otevřeno",
+    "you_get_amount": "dostanete {amount}"
+  },
+  "share": {
+    "no_balance": "Bez zůstatku",
+    "lent": "Půjčili jste"
+  },
+  "split": {
+    "invite_pending": "Pozvánka čeká",
+    "per_person": "{amount} na osobu",
+    "remaining_amount": "Zbývá {amount}",
+    "remaining_percentage": "Zbývá {percentage} %",
+    "remaining_to_split_equally": "Zbývá rozdělit rovnoměrně {amount}",
+    "total_shares": "Celkem podílů {shares}",
+    "you": "vámi",
+    "multiple_people": "Více lidí",
+    "who_paid": "Kdo platil?",
+    "done": "Hotovo",
+    "payers_count": "{count, plural, one {# osoba} few {# osoby} many {# osoby} other {# osob}}",
+    "payers_total": "Celkem {amount}",
+    "amount_over": "{amount} navíc",
+    "payers_mismatch": "Zaplacené částky dávají dohromady {paid}, ne {total}. Klepnutím opravíte.",
+    "choose_payer": "vyberte",
+    "no_payer": "Vyberte, kdo platil, abyste mohli výdaj uložit."
+  },
+  "balances": {
+    "you_get": "Dostanete",
+    "you_get_short": "dostanete"
+  },
+  "expense_search": {
+    "no_matches": "Hledání neodpovídají žádné výdaje",
+    "settlements": "Vyrovnání"
+  },
+  "account": {
+    "api_access": "API a AI"
+  },
+  "api_access": {
+    "title": "API a AI",
+    "intro": "Propojte se svým účtem Opossum Split asistenty AI, jako je Claude nebo ChatGPT, nebo vlastní skripty.",
+    "mcp_title": "MCP server",
+    "mcp_hint": "Přidejte tuto adresu URL do asistenta AI, který podporuje MCP. Požádá vás o přihlášení, nebo mu zadáte klíč API.",
+    "docs_link": "Jak se připojit a používat API",
+    "keys_title": "Klíče API",
+    "keys_hint": "Pro skripty a asistenty, kteří přijímají klíč. Každý klíč jedná vaším jménem.",
+    "keys_empty": "Zatím žádné klíče API.",
+    "create_key": "Vytvořit klíč API",
+    "create": "Vytvořit",
+    "key": "Klíč API",
+    "key_name": "Název",
+    "key_name_placeholder": "např. Claude Code na mém notebooku",
+    "name_required": "Pojmenujte klíč",
+    "access": "Přístup",
+    "read_only": "Jen čtení",
+    "read_only_hint": "Zobrazit vaše zůstatky, skupiny a výdaje",
+    "read_write": "Čtení a zápis",
+    "read_write_hint": "Také přidávat, měnit a mazat výdaje a zaznamenávat vyrovnání",
+    "created_title": "Zkopírujte klíč",
+    "created_hint": "Zkopírujte ho teď: znovu ho už neuvidíte. Uchovejte ho v tajnosti, kdokoli s ním může používat váš účet.",
+    "copy": "Kopírovat",
+    "done": "Hotovo",
+    "create_failed": "Klíč se nepodařilo vytvořit",
+    "last_used": "Naposledy použit {date}",
+    "never_used": "Nikdy nepoužit",
+    "revoke": "Zrušit",
+    "revoke_title": "Zrušit tento klíč?",
+    "revoke_description": "Vše, co používá {name}, okamžitě přestane fungovat. Tuto akci nelze vrátit.",
+    "revoked": "Klíč zrušen",
+    "apps_title": "Připojené aplikace",
+    "apps_hint": "Aplikace, kterým jste přihlášením povolili používat váš účet, například Claude nebo ChatGPT.",
+    "apps_empty": "Žádné připojené aplikace.",
+    "disconnect": "Odpojit",
+    "disconnect_title": "Odpojit {name}?",
+    "disconnect_description": "Okamžitě ztratí přístup. Později ji můžete připojit znovu.",
+    "disconnected": "Aplikace odpojena"
+  },
+  "whats_new": {
+    "title": "Co je nového",
+    "unseen": "Nové aktualizace",
+    "try_it": "Vyzkoušet",
+    "tag_new": "Nové",
+    "tag_improved": "Vylepšeno",
+    "tag_fixed": "Opraveno",
+    "also_new": "Další novinky",
+    "see_all": "Zobrazit všechny novinky"
+  },
+  "money": {
+    "owes_you": "ti dluží",
+    "youre_owed": "dluží ti",
+    "you_owe": "dlužíš",
+    "owes_you_named": "{name} ti dluží",
+    "you_owe_named": "dlužíš: {name}",
+    "gets_back": "dostane zpět",
+    "owes": "dluží",
+    "settled": "vyrovnáno",
+    "not_involved": "neúčastníš se"
+  },
+  "app": {
+    "more_actions": "Další akce",
+    "balances": {
+      "total": "Celkem, v {currency}",
+      "from_people": "{count, plural, one {od # osoby} few {od # osob} many {od # osoby} other {od # osob}}",
+      "to_people": "{count, plural, one {# osobě} few {# osobám} many {# osoby} other {# osobám}}",
+      "other_currencies": "V jiných měnách",
+      "other_note": "Každá měna zůstává zvlášť. Nic se nepřevádí.",
+      "settle": "Vyrovnat",
+      "invite": "Pozvat přítele",
+      "people": "Osoba po osobě",
+      "empty_title": "Zatím tu nic není.",
+      "empty_body": "Přidej první výdaj a počítání nech na mně.",
+      "empty_add": "Přidat první výdaj",
+      "empty_group": "Vytvořit skupinu"
+    },
+    "back": "Zpět",
+    "friend": {
+      "between": "Mezi tebou a {name}",
+      "list_title": "Výdaje s {name}",
+      "export": "Exportovat výdaje",
+      "delete": "Odebrat přítele",
+      "delete_hint": "Jen když jste vyrovnaní."
+    },
+    "row": {
+      "paid": "{payer} zaplatil(a) {amount}",
+      "you_paid": "Zaplatil(a) jsi {amount}",
+      "payment": "Platba",
+      "payment_meta": "{from} zaplatil(a) {to}",
+      "you": "Ty",
+      "paid_you": "{from} ti zaplatil(a)",
+      "you_paid_person": "Zaplatil(a) jsi {to}"
+    },
+    "groups": {
+      "new": "Nová skupina",
+      "section_open": "S otevřenými zůstatky",
+      "section_settled": "Vyrovnané",
+      "all_square": "Všichni vyrovnáni",
+      "people": "{count, plural, one {# osoba} few {# osoby} many {# osoby} other {# osob}}",
+      "last_expense": "poslední výdaj {date}",
+      "empty_title": "Zatím žádné skupiny",
+      "empty_body": "Vytvoř ji pro výlet, byt nebo večeři a pozvi ostatní.",
+      "empty_join": "Máš od přítele pozvánku? Otevři ji a jsi v jeho skupině.",
+      "you_square": "Jsi vyrovnaný(á)"
+    },
+    "group": {
+      "spent": "celkem utraceno {amount}",
+      "invite": "Pozvat",
+      "pouch_title": "Pokladnička",
+      "pouch_sub": "Kdo má dostat zpět a kdo dluží, v této skupině.",
+      "pouch_yours": "Tvůj podíl",
+      "settle": "Vyrovnat skupinu",
+      "list_title": "Výdaje",
+      "pay_meta": "Od {from} pro {to}",
+      "pay_you": "tebe",
+      "settled_title": "Všichni vyrovnáni.",
+      "settled_body": "Nikdo nikomu nic nedluží. Do příští večeře.",
+      "stamp_alt": "VYROVNÁNO",
+      "menu_info": "Podrobnosti skupiny",
+      "menu_members": "Přidat lidi",
+      "menu_link": "Kopírovat odkaz s pozvánkou",
+      "link_copied": "Odkaz zkopírován.",
+      "menu_leave": "Opustit skupinu",
+      "leave_hint": "Jen když je tvůj podíl vyrovnaný.",
+      "archive_hint": "Jen když jsou všichni vyrovnáni."
+    },
+    "filter": "Filtrovat",
+    "add": {
+      "remove_group": "Odebrat skupinu",
+      "remove_person": "Odebrat {name}",
+      "group_locked": "Při úpravě nelze skupinu změnit",
+      "for_you": "Pro tebe",
+      "own_share": "Celé je to tvoje: nikdo nic nedluží.",
+      "type_amount": "Zadej částku a uvidíš, kdo co dluží."
+    },
+    "expense": {
+      "title": "Výdaj",
+      "edit": "Upravit",
+      "total": "Celkem",
+      "not_in": "Tohoto výdaje se neúčastníš.",
+      "settle_with": "Vyrovnat s {name}",
+      "details": "Podrobnosti",
+      "date": "Datum",
+      "group": "Skupina",
+      "category": "Kategorie",
+      "receipt": "Účtenka",
+      "delete": "Smazat výdaj",
+      "delete_hint": "Zůstatky všech se přepočítají."
+    },
+    "error": {
+      "title": "Stránku se nepodařilo načíst.",
+      "body": "Vaše data jsou v bezpečí. Zkontrolujte připojení a zkuste to znovu.",
+      "retry": "Zkusit znovu"
+    },
+    "join": {
+      "eyebrow": "Pozvánka do skupiny",
+      "title": "Připojit se ke skupině {group}?",
+      "members": "{count, plural, one {Je v ní 1 osoba: {names}.} other {Je v ní # osob: {names}.}}",
+      "empty": "Zatím v ní nikdo další není.",
+      "what": "Jakmile budete uvnitř, uvidíte výdaje skupiny a ostatní vás mohou přidávat k výdajům.",
+      "go": "Připojit se",
+      "not_now": "Teď ne",
+      "joined": "Jste ve skupině {group}.",
+      "failed": "Do skupiny se nepodařilo připojit. Zkuste to znovu.",
+      "already_title": "Už jste ve skupině {group}",
+      "already_body": "Není co dělat: skupinu už máte v seznamu.",
+      "already_go": "Otevřít skupinu",
+      "bad_title": "Tento odkaz na pozvánku nefunguje",
+      "bad_body": "Skupina mohla být smazána, nebo se zkopírovala jen část odkazu. Požádejte odesílatele o nový.",
+      "archived_title": "Skupina {group} je archivovaná",
+      "archived_body": "Archivovaná skupina nepřijímá nové členy ani výdaje. Zeptejte se člena, zda ji znovu otevřít.",
+      "to_groups": "Přejít na skupiny"
+    },
+    "activity": {
+      "intro": "Vše, čeho se účastníte, podle data výdaje.",
+      "you_paid": "Zaplatili jste {amount}",
+      "paid": "{name} zaplatil(a) {amount}",
+      "several_paid": "Několik lidí zaplatilo {amount}",
+      "added_late": "přidáno {date}",
+      "deleted_by": "{name} smazal(a) {date}",
+      "you_deleted": "Smazali jste {date}",
+      "refund_meta": "Vrácení · celkem {amount}",
+      "paid_you": "{name} vám zaplatil(a)",
+      "you_paid_person": "Zaplatili jste: {name}",
+      "payment": "Platba",
+      "outside": "Mimo skupiny",
+      "deleted": "Smazáno",
+      "today": "Dnes",
+      "yesterday": "Včera",
+      "repeats": "Opakuje se",
+      "side_title": "Jak na tom jste",
+      "side_body": "Aktivita ukazuje, co se stalo. Zůstatky ukazují, jak na tom jste.",
+      "side_open": "Otevřít zůstatky",
+      "empty_title": "Zatím se nic nestalo.",
+      "empty_body": "Přidejte výdaj nebo se připojte ke skupině a já si tu všechno zapíšu, den po dni.",
+      "empty_add": "Přidat výdaj",
+      "error_title": "Aktivitu se nepodařilo načíst.",
+      "more": "Zobrazit starší"
+    },
+    "loading": "Načítání…",
+    "account": {
+      "sec_app": "Aplikace",
+      "sec_data": "Vaše data",
+      "sec_help": "Nápověda a právní informace",
+      "new_badge": "Nové",
+      "notifications": "Oznámení",
+      "notifications_on": "Zapnuto na tomto zařízení",
+      "notifications_off": "Vypnuto",
+      "get_app": "Stáhnout aplikaci do telefonu",
+      "download_hint": "Soubor JSON se vším z vašeho účtu.",
+      "api": "API a AI asistenti",
+      "privacy": "Zásady ochrany soukromí",
+      "terms": "Podmínky služby",
+      "version": "Verze {version}",
+      "currency_note": "Hlavní měna: přijde s podporou více měn.",
+      "edit_name": "Upravit jméno",
+      "sign_out": "Odhlásit se",
+      "delete": "Smazat účet",
+      "delete_hint": "Odstraní vaše jméno a e-mail. Sdílené výdaje zůstanou ostatním."
+    },
+    "api": {
+      "created_title": "Zkopírujte si klíč hned",
+      "created_body": "Zobrazuje se jen teď. Kdo ho má, může používat váš účet, tak ho uložte bezpečně.",
+      "copied_it": "Zkopírováno",
+      "error_title": "Klíče a aplikace se nepodařilo načíst."
+    },
+    "delete": {
+      "title": "Smazat účet",
+      "what": "Co se stane",
+      "bal_title": "Otevřené zůstatky",
+      "bal_body": "Tyto zůstatky zůstanou vašim přátelům a už je nebudete moci vyrovnat. Pokud můžete, vyrovnejte je předem.",
+      "bal_settle": "Nejdřív vyrovnat",
+      "bal_none": "Se všemi jste vyrovnaní.",
+      "go": "Poslat potvrzovací kód e-mailem",
+      "go_hint": "Pošleme ho na {email}. Dokud ho nezadáte, nic se nesmaže.",
+      "code_title": "Zadejte kód",
+      "code_body": "Poslali jsme 6místný kód na {email}. Platí 15 minut.",
+      "code_go": "Smazat můj účet",
+      "err_code": "Kód je špatný nebo vypršel.",
+      "err_locked": "Příliš mnoho pokusů. Nový kód si vyžádejte za {time}.",
+      "send_failed": "Kód se nepodařilo odeslat. Zkuste to za chvíli."
+    },
+    "import": {
+      "title": "Import ze Splitwise",
+      "intro": "Přeneste přátele, vzájemné dluhy a skupiny. Jednotlivé výdaje se nepřenesou: každý zůstatek přijde jako jedna částka.",
+      "step": "Krok {n} ze 3",
+      "s1_title": "Exportujte data ze Splitwise",
+      "s1_body": "Splitwise nemá vlastní export. Tento bezplatný nástroj od někoho jiného se přihlásí do Splitwise a uloží vám soubor JSON.",
+      "s1_go": "Otevřít exportní nástroj",
+      "s2_title": "Vyberte soubor",
+      "s2_pick": "Vybrat soubor JSON",
+      "s2_none": "Nevybrán žádný soubor",
+      "s2_change": "Vybrat jiný",
+      "s3_title": "Vyberte, co přenést",
+      "s3_friends": "Přátelé se zůstatkem ({n})",
+      "s3_groups": "Skupiny ({n})",
+      "s3_members": "{n} lidí",
+      "s3_new": "nový zde",
+      "s3_new_note": "Lidé označení „nový zde“ dostanou účet se svým e-mailem, aby se mohli později přihlásit, jako když přidáte přítele. Nikomu nepíšeme.",
+      "s3_groups_note": "Skupiny přijdou se členy a bez výdajů.",
+      "go": "{n, plural, one {Importovat 1 položku} few {Importovat # položky} other {Importovat # položek}}",
+      "working": "Importuje se…",
+      "working_body": "Přidávám přátele a skupiny. Nechte stránku otevřenou, zabere to pár sekund.",
+      "done_title": "Import dokončen",
+      "done_body": "{f} přátel a {g} skupin je teď v Opossum Split.",
+      "done_balances": "Jejich zůstatky jsou v Zůstatcích, každý jako jedna částka ze Splitwise.",
+      "done_go": "Zobrazit zůstatky",
+      "done_again": "Pokud stejný soubor importujete znovu, co už tu je, se přeskočí.",
+      "err_file": "Tento soubor nelze přečíst. Vyberte soubor JSON uložený exportním nástrojem, beze změn.",
+      "err_server": "Import se nepovedl. Nic nebylo přidáno. Zkuste to znovu."
+    },
+    "people": {
+      "friends": "Přátelé",
+      "groups": "Skupiny",
+      "groups_hidden": "Skupiny jsou skryté, když vybíráte lidi jednotlivě: výdaj je buď ve skupině, nebo mezi přáteli.",
+      "no_match": "Nikdo se nejmenuje „{q}“. Napište jeho e-mail a přidejte ho.",
+      "add_title": "Zatím mezi přáteli není",
+      "add_go": "Přidat {email}",
+      "add_invite": "Přidat a poslat pozvánku",
+      "add_hint": "„Přidat“ ho přidá bez e-mailu. „Přidat a poslat pozvánku“ pošle i krátký e-mail od vás, tak adresu zkontrolujte.",
+      "add_off": "E-mailové pozvánky jsou zatím vypnuté. Přidat ho můžete: později se může přihlásit tímto e-mailem.",
+      "add_invalid": "Dopište e-mail, abyste přidali někoho nového.",
+      "error_title": "Přátele a skupiny se nepodařilo načíst."
+    },
+    "members": {
+      "title": "Přidat lidi do {group}",
+      "ph": "Jméno nebo e-mail",
+      "friends": "Přátelé, kteří nejsou ve skupině",
+      "all_in": "Všichni vaši přátelé už jsou ve skupině. Napište e-mail a přidejte někoho nového.",
+      "link": "Někdo, kdo není mezi přáteli?",
+      "link_copy": "Zkopírovat odkaz na pozvánku",
+      "go_zero": "Přidat lidi",
+      "go": "Přidat {n} do skupiny",
+      "failed": "Přidání se nepovedlo. Nikdo nebyl přidán. Zkuste to znovu."
+    },
+    "fx": {
+      "currency": {
+        "name": {
+          "EUR": "Euro",
+          "GBP": "British pound",
+          "USD": "US dollar",
+          "CHF": "Swiss franc",
+          "JPY": "Japanese yen",
+          "CZK": "Czech koruna",
+          "HUF": "Hungarian forint",
+          "NOK": "Norwegian krone",
+          "THB": "Thai baht",
+          "VND": "Vietnamese dong",
+          "MAD": "Moroccan dirham",
+          "ARS": "Argentine peso"
+        },
+        "pl": {
+          "EUR": "euros",
+          "GBP": "pounds",
+          "USD": "dollars",
+          "CHF": "Swiss francs",
+          "JPY": "yen",
+          "VND": "dong"
+        }
+      },
+      "box": {
+        "in": {
+          "group": "in {cur}, the group's currency",
+          "main": "in {cur}, your main currency"
+        },
+        "src": {
+          "ecb": "ECB rate of {date}",
+          "weekend": "No ECB rate on weekends and holidays: this is the last working day's."
+        },
+        "edit": "Change rate",
+        "loading": "Getting the ECB rate of {date}…",
+        "rate": {
+          "label": "Rate",
+          "hint": "Type the rate you really got, for example the one on your card statement."
+        },
+        "hand": {
+          "mark": "Rate set by hand",
+          "kept": "Kept when the date changed.",
+          "reset": "Use the ECB rate ({rate})"
+        },
+        "date": {
+          "updated": "Rate updated for {date} (it was {old})."
+        },
+        "none": {
+          "title": "The ECB publishes no rate for {code} ({name}).",
+          "body": "Type the rate to convert the amount into {cur}.",
+          "save": "Type the rate to save.",
+          "result": "Type the rate to see who owes what."
+        },
+        "fail": {
+          "title": "Couldn't get the ECB rate.",
+          "body": "Type the rate yourself, or try again.",
+          "retry": "Try again",
+          "save": "Type a rate or try again to save."
+        },
+        "shares": {
+          "in": "Shares in {cur}"
+        }
+      },
+      "picker": {
+        "title": "Currency",
+        "search": "Search currency",
+        "group": "The group's currency",
+        "main": "Your main currency",
+        "recent": "Recent",
+        "all": "All currencies",
+        "tag": {
+          "hand": "rate by hand"
+        },
+        "note": "For currencies marked \"rate by hand\" the ECB publishes no rate: you type it when you add the expense.",
+        "close": "Close"
+      },
+      "add": {
+        "amount": {
+          "currency": "Currency: {name}. Change"
+        },
+        "with": {
+          "label": "With",
+          "value": "{name} · outside groups"
+        }
+      },
+      "expense": {
+        "tot": {
+          "paid": "Paid: {amount}"
+        },
+        "kv": {
+          "paid": "Amount paid",
+          "conv": "In {cur}",
+          "rate": "Rate",
+          "src": "Rate from"
+        },
+        "src": {
+          "ecb": "ECB, {date}",
+          "ecbLast": "ECB, {date}, the last working day before {exp}",
+          "hand": "Set by hand by {name}",
+          "handYou": "Set by hand by you"
+        },
+        "handNote": "ECB rate that day: {rate}.",
+        "fixed": "Balances use the amount in {cur}. It was fixed when the expense was saved and is never converted again.",
+        "with": "With",
+        "outside": "Outside groups"
+      },
+      "group": {
+        "settlesIn": "Settles in {code}",
+        "pouch": {
+          "in": "Everything in {cur}, the group's currency."
+        },
+        "before": {
+          "title": "From before, in {cur}",
+          "body": "Added before the group had one currency. It isn't converted: it's settled on its own, as before.",
+          "chip": "from before"
+        },
+        "det": {
+          "cur": {
+            "label": "Settle in",
+            "hint": "Everyone sees and settles what they owe in this currency. Expenses in other currencies are converted into it when they're saved."
+          },
+          "change": "Change",
+          "locked": "It can be changed once everyone is settled up.",
+          "members": "Members",
+          "split": {
+            "label": "Default split",
+            "v": "Equally"
+          },
+          "created": "Created"
+        },
+        "pick": {
+          "title": "Settle in",
+          "sub": "Only expenses added from now on are converted into the new currency. Nothing already in the group changes.",
+          "save": "Settle in {code}"
+        }
+      },
+      "new_group": {
+        "title": "Create a group",
+        "name": {
+          "label": "Group name",
+          "ph": "Trip, flat, team…"
+        },
+        "cur": {
+          "label": "Settle in",
+          "hint": "Everyone sees and settles what they owe in this currency. It starts as your main currency.",
+          "other": "Expenses in other currencies are converted at the ECB rate of their date. It can be changed later, while everyone is settled up."
+        },
+        "create": "Create group",
+        "groups": "Groups",
+        "new": "New group"
+      },
+      "settle": {
+        "title": "Settle up",
+        "pair": "From you to {name}",
+        "amount": "Amount",
+        "hint": "Paid in another currency, for example in cash on the trip? Pick it: it's converted into {cur} at today's rate.",
+        "today": "Today's rate: ECB, {date} (the latest)",
+        "settles": "This settles what you owe {name}.",
+        "leaves": "{amount} still to settle with {name}.",
+        "record": "Record {amount}",
+        "recordFx": "Record {orig} ({conv})",
+        "cancel": "Cancel"
+      },
+      "account": {
+        "main": {
+          "label": "Main currency",
+          "hint": "New groups start in it. Expenses with friends outside groups are converted into it."
+        },
+        "sheet": {
+          "sub": "Changing it doesn't touch the groups and balances you already have."
+        }
+      },
+      "activity": {
+        "line": "{orig} → {conv} · rate set by hand by {name}",
+        "lineYou": "{orig} → {conv} · rate set by hand by you"
+      }
+    },
+    "feedback": {
+      "title": "Tvoje zprávy",
+      "lead": "Co jsi poslal(a) přes Odeslat zpětnou vazbu, a odpovědi.",
+      "new_message": "Nová zpráva",
+      "new_reply": "Nová odpověď",
+      "team": "Opossum Split",
+      "you": "Ty",
+      "answer_label": "Tvoje odpověď",
+      "answer_placeholder": "Napiš odpověď",
+      "send": "Odeslat",
+      "empty": "Zatím žádné zprávy.",
+      "empty_hint": "Nápady, problémy, otázky: dostanou se k lidem, kteří aplikaci dělají.",
+      "failed": "Neodesláno. Zkus to znovu."
+    }
+  }
+}

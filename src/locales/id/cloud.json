@@ -1,0 +1,704 @@
+{
+  "activity": {
+    "deleted_expense": "{actor, select, you {Anda menghapus pengeluaran <expense/>} other {<name/> menghapus pengeluaran <expense/>}}",
+    "paid_for": "{actor, select, you {Anda membayar <expense/>} other {<name/> membayar <expense/>}}",
+    "settled_up": "{actor, select, you {Anda melunasi} other {<name/> melunasi}}",
+    "settled_up_in": "{actor, select, you {Anda melunasi di <group/>} other {<name/> melunasi di <group/>}}",
+    "payers_two_paid_for": "{actor, select, you {Anda dan <name/> membayar <expense/>} other {<name/> dan <other/> membayar <expense/>}}",
+    "payers_many_paid_for": "{actor, select, you {Anda dan {count, plural, other {# orang lainnya}} membayar <expense/>} other {<name/> dan {count, plural, other {# orang lainnya}} membayar <expense/>}}"
+  },
+  "add": {
+    "add_more_friends": "Tambah teman lain",
+    "add_to_opossum_split": "Tambahkan ke Opossum Split",
+    "all_currencies": "Semua mata uang",
+    "default_split_added_equal": "{count, plural, other {{names} belum ada di pembagian bawaan dan diikutkan secara rata.}}",
+    "default_split_added_share": "{count, plural, other {{names} belum ada di pembagian bawaan dan masing-masing mendapat 1 bagian.}}",
+    "default_split_outdated": "Pembagian bawaan perlu diperbarui untuk anggota saat ini, jadi untuk sementara dibagi rata.",
+    "default_split_used": "Memakai pembagian bawaan kelompok.",
+    "empty_image_alt": "gambar kosong",
+    "form_error": "Formulir pengeluaran ini tidak dapat dimuat.",
+    "invite_disabled": "Catatan: pengiriman undangan dinonaktifkan untuk sementara karena spam",
+    "invite_failed": "Gagal mengundang teman",
+    "invite_warning": "Peringatan: Jangan pakai \"kirim undangan\" jika email tidak valid, gunakan \"Tambahkan ke Opossum Split\". Akun Anda akan diblokir jika fitur ini disalahgunakan",
+    "no_currency": "Mata uang tidak ditemukan.",
+    "recent": "Terbaru",
+    "search_currency": "Cari mata uang",
+    "send_invite": "Kirim undangan ke pengguna",
+    "split_waiting": "Undangan masih tertunda. Tinjau pembagian setelah selesai.",
+    "add_group_member": "Tambahkan seseorang dari grup"
+  },
+  "ads": {
+    "keeps_free": "Membuat Opossum Split tetap gratis",
+    "sponsored": "Bersponsor"
+  },
+  "app_download": {
+    "dismiss": "Tutup",
+    "drawer_description": "Dapatkan aplikasi Opossum Split untuk iPhone atau Android.",
+    "get_app": "Dapatkan aplikasinya",
+    "get_phone_app": "Dapatkan aplikasi ponselnya:"
+  },
+  "auth": {
+    "account_deleted": "Akun Anda telah dihapus.",
+    "code_invalid": "Kode itu tidak valid atau sudah kedaluwarsa. Silakan minta kode baru.",
+    "otp_sent": "Kami telah mengirim email berisi kode. Silakan periksa kotak masuk Anda",
+    "rate_limited": "Terlalu banyak percobaan, coba lagi dalam {count, plural, other {# menit}}."
+  },
+  "delete_account": {
+    "balances_footer": "Saldo ini tetap ada pada teman Anda. Sebaiknya lunasi dulu.",
+    "code_hint": "Kami akan mengirim kode ke {email} untuk konfirmasi.",
+    "code_hint_no_email": "Kami akan mengirim kode lewat email untuk konfirmasi.",
+    "code_resent": "Kami telah mengirim kode baru",
+    "code_sent": "Masukkan kode yang kami kirim ke {email} untuk menghapus akun Anda.",
+    "code_title": "Periksa email Anda",
+    "enter_code": "Masukkan kode {length} karakter",
+    "group_archived": "Akan diarsipkan",
+    "group_next_owner": "Diteruskan ke {name}",
+    "groups": "Kelompok yang Anda buat",
+    "groups_footer": "Kelompok diteruskan ke anggota lain, dan kelompok yang hanya berisi Anda akan diarsipkan. Anda tetap berada di kelompok yang masih ada saldonya, agar bisa dilunasi.",
+    "permanent": "Tindakan ini tidak dapat dibatalkan.",
+    "removed": "Nama dan email Anda dihapus, dan Anda keluar dari semua perangkat.",
+    "resend_code": "Kirim ulang kode",
+    "resend_code_in": "Kirim ulang kode dalam {time}",
+    "shared": "Pengeluaran bersama tetap ada untuk yang lain, sebagai \"Pengguna terhapus\".",
+    "too_many_attempts": "Terlalu banyak percobaan. Coba lagi dalam {time}."
+  },
+  "errors": {
+    "amount_too_large": "Jumlah ini terlalu besar. Jumlah dan saldo maksimal {max}.",
+    "decimals": "Gunakan maksimal 2 desimal.",
+    "give_one_share": "Beri bagian kepada minimal satu anggota.",
+    "include_one_member": "Ikutkan minimal satu anggota.",
+    "include_or_leave_out": "Ikutkan atau keluarkan setiap anggota.",
+    "members_changed": "Anggota kelompok berubah. Muat ulang dan coba lagi.",
+    "percentage_sum": "Total persentase harus 100%.",
+    "share_range": "Gunakan nilai dari 0 sampai 1.000.000.",
+    "paid_sum": "Jumlah yang dibayar harus sama dengan jumlah pengeluaran",
+    "repeating_one_payer": "Untuk saat ini, pengeluaran berulang hanya bisa punya satu pembayar",
+    "fx_target_changed": "Mata uang konversi pengeluaran ini sudah berubah. Muat ulang halaman dan periksa kursnya.",
+    "fx_target_changed_payment": "Mata uang konversi pembayaran ini sudah berubah. Muat ulang halaman dan periksa kursnya."
+  },
+  "expense": {
+    "delete_failed": "Gagal menghapus pengeluaran",
+    "nothing": "Tidak ada",
+    "user_gets_back": "{name} mendapat kembali {amount}",
+    "you_get_back": "Anda mendapat kembali {amount}",
+    "payers_two": "{actor, select, you {Anda dan {name} membayar {amount}} other {{name} dan {other} membayar {amount}}}",
+    "payers_many": "{actor, select, you {Anda dan {count, plural, other {# orang lainnya}} membayar {amount}} other {{name} dan {count, plural, other {# orang lainnya}} membayar {amount}}}",
+    "added_via_api": "Ditambahkan melalui API",
+    "added_via_app": "Ditambahkan melalui {name}",
+    "split_types": {
+      "ADJUSTMENT": "Bagi dengan penyesuaian",
+      "EXACT": "Bagi berdasarkan jumlah pasti",
+      "PERCENTAGE": "Bagi berdasarkan persentase",
+      "SHARE": "Bagi berdasarkan bagian"
+    }
+  },
+  "feedback": {
+    "too_long": "Masukan maksimal 5000 karakter"
+  },
+  "friend": {
+    "in_group": "di {group}"
+  },
+  "group": {
+    "archive": "Arsipkan",
+    "archive_confirm": "Kelompok yang diarsipkan disembunyikan dari daftar Anda. Anda bisa membatalkan arsipnya kapan saja. Saldo tidak berubah.",
+    "archive_confirm_title": "Arsipkan kelompok ini?",
+    "archive_group": "Arsipkan kelompok",
+    "archived_notice": "Kelompok ini diarsipkan. Batalkan arsipnya untuk menambah atau mengubah pengeluaran.",
+    "cannot_archive": "Tidak dapat mengarsipkan kelompok sampai semua orang melunasi saldonya",
+    "change_default_split": "Ubah pembagian bawaan",
+    "default_split_description": "Pengeluaran baru di {name} dimulai dengan pembagian ini. Masih bisa diubah di setiap pengeluaran.",
+    "default_split_equally": "Rata antara {names}",
+    "default_split_none": "Tidak ada, pengeluaran baru dibagi rata",
+    "default_split_set_by": "Diatur oleh {name}",
+    "empty_alt": "Kosong",
+    "include_member": "Ikutkan {name}",
+    "invite_title": "Bergabunglah dengan {name} di Opossum Split",
+    "member_percentage": "Persentase {name}",
+    "member_shares": "Bagian {name}",
+    "remove_default_split": "Hapus pembagian bawaan",
+    "set_default_split": "Atur pembagian bawaan",
+    "share_count": "{count, plural, other {# bagian}}",
+    "unarchive": "Batalkan arsip",
+    "unarchive_group": "Batalkan arsip kelompok"
+  },
+  "groups": {
+    "archived_groups": "Kelompok yang diarsipkan",
+    "currency": "Mata uang",
+    "currency_hint": "Pengeluaran baru di kelompok ini memakainya secara bawaan."
+  },
+  "import": {
+    "friends": "Teman ({count})",
+    "groups": "Kelompok ({count})",
+    "members": "{count, plural, other {# anggota}}"
+  },
+  "language": {
+    "browser": "Bahasa browser",
+    "search": "Cari bahasa"
+  },
+  "recurrence": {
+    "dont_repeat": "Jangan ulangi",
+    "every_day": "Setiap hari",
+    "every_month_on": "Setiap bulan pada tanggal {day}",
+    "every_week_on": "Setiap minggu pada hari {weekday}",
+    "every_year_on": "Setiap tahun pada {date}",
+    "group_none": "Belum ada. Gunakan Ulangi saat menambahkan pengeluaran.",
+    "group_title": "Pengeluaran berulang",
+    "last_day_of_month": "Hari terakhir setiap bulan",
+    "next_on": "Berikutnya pada {date}",
+    "pause": "Jeda",
+    "paused": "Dijeda",
+    "repeat": "Ulangi",
+    "repeats": "Berulang",
+    "resume": "Lanjutkan",
+    "resumed": "Dilanjutkan",
+    "short": {
+      "LAST_DAY_OF_MONTH": "Akhir bulan"
+    },
+    "status_reason": "{status}: {reason}",
+    "stop_description": "Tidak ada lagi pengeluaran yang ditambahkan. Yang sudah ditambahkan tetap ada.",
+    "stop_repeating": "Hentikan pengulangan",
+    "stop_title": "Hentikan pengulangan?",
+    "stopped": "Dihentikan",
+    "stopped_repeating": "Pengulangan dihentikan"
+  },
+  "settle": {
+    "all_balances": "Semua saldo",
+    "all_balances_hint": "Membayar semuanya juga melunasi setiap kelompok",
+    "archived_group_hint": "Kelompok ini diarsipkan",
+    "changed_currency": "Saldo berubah. Pilih lagi apa yang ingin dilunasi.",
+    "changed_destination": "Saldo berubah. Pilih lagi untuk apa pembayaran ini.",
+    "changed_member": "Saldo berubah. Pilih lagi dengan siapa melunasi.",
+    "destination_title": "Pembayaran ini untuk apa?",
+    "group_settled": "Semua sudah lunas di kelompok ini",
+    "group_title": "Lunasi di kelompok ini",
+    "group_you_left": "Kelompok yang Anda tinggalkan",
+    "left_group_hint": "Tidak lagi di kelompok ini",
+    "left_member": "Seseorang yang keluar dari kelompok",
+    "left_member_hint": "Lunasi dengan orang tersebut dari halaman temannya",
+    "outside_groups": "Di luar kelompok: {amount}",
+    "payment_date": "Tanggal pembayaran",
+    "settled": "lunas",
+    "settled_in_groups": "Lunas secara keseluruhan, terbuka di kelompok",
+    "you_get_amount": "Anda menerima {amount}"
+  },
+  "share": {
+    "no_balance": "Tidak ada saldo"
+  },
+  "split": {
+    "invite_pending": "Undangan tertunda",
+    "per_person": "{amount} per orang",
+    "remaining_amount": "Sisa {amount}",
+    "remaining_percentage": "Sisa {percentage}%",
+    "remaining_to_split_equally": "Sisa untuk dibagi rata {amount}",
+    "total_shares": "Total bagian {shares}",
+    "you": "Anda",
+    "multiple_people": "Beberapa orang",
+    "who_paid": "Siapa yang membayar?",
+    "done": "Selesai",
+    "payers_count": "{count, plural, other {# orang}}",
+    "payers_total": "Total {amount}",
+    "amount_over": "Lebih {amount}",
+    "payers_mismatch": "Jumlah yang dibayar totalnya {paid}, bukan {total}. Ketuk untuk memperbaiki.",
+    "choose_payer": "pilih",
+    "no_payer": "Pilih siapa yang membayar untuk menyimpan pengeluaran ini."
+  },
+  "balances": {
+    "you_get": "Anda menerima",
+    "you_get_short": "Anda menerima"
+  },
+  "expense_search": {
+    "no_matches": "Tidak ada pengeluaran yang cocok dengan pencarianmu",
+    "settlements": "Pelunasan"
+  },
+  "account": {
+    "api_access": "API & AI"
+  },
+  "api_access": {
+    "title": "API & AI",
+    "intro": "Hubungkan asisten AI seperti Claude atau ChatGPT, atau skrip Anda sendiri, ke akun Opossum Split Anda.",
+    "mcp_title": "Server MCP",
+    "mcp_hint": "Tambahkan URL ini ke asisten AI yang mendukung MCP. Asisten akan meminta Anda masuk, atau Anda memberinya kunci API.",
+    "docs_link": "Cara menghubungkan dan menggunakan API",
+    "keys_title": "Kunci API",
+    "keys_hint": "Untuk skrip dan asisten yang menerima kunci. Setiap kunci bertindak atas nama Anda.",
+    "keys_empty": "Belum ada kunci API.",
+    "create_key": "Buat kunci API",
+    "create": "Buat",
+    "key": "Kunci API",
+    "key_name": "Nama",
+    "key_name_placeholder": "mis. Claude Code di laptop saya",
+    "name_required": "Beri nama kunci ini",
+    "access": "Akses",
+    "read_only": "Hanya baca",
+    "read_only_hint": "Melihat saldo, grup, dan pengeluaran Anda",
+    "read_write": "Baca dan tulis",
+    "read_write_hint": "Juga menambah, mengubah, dan menghapus pengeluaran serta mencatat pelunasan",
+    "created_title": "Salin kunci Anda",
+    "created_hint": "Salin sekarang: Anda tidak akan melihatnya lagi. Rahasiakan, siapa pun yang memilikinya dapat menggunakan akun Anda.",
+    "copy": "Salin",
+    "done": "Selesai",
+    "create_failed": "Kunci tidak dapat dibuat",
+    "last_used": "Terakhir digunakan {date}",
+    "never_used": "Belum pernah digunakan",
+    "revoke": "Cabut",
+    "revoke_title": "Cabut kunci ini?",
+    "revoke_description": "Semua yang menggunakan {name} langsung berhenti berfungsi. Tindakan ini tidak dapat dibatalkan.",
+    "revoked": "Kunci dicabut",
+    "apps_title": "Aplikasi terhubung",
+    "apps_hint": "Aplikasi yang Anda izinkan menggunakan akun Anda dengan masuk, seperti Claude atau ChatGPT.",
+    "apps_empty": "Tidak ada aplikasi yang terhubung.",
+    "disconnect": "Putuskan",
+    "disconnect_title": "Putuskan {name}?",
+    "disconnect_description": "Aplikasi langsung kehilangan akses. Anda dapat menghubungkannya lagi nanti.",
+    "disconnected": "Aplikasi diputuskan"
+  },
+  "whats_new": {
+    "title": "Yang baru",
+    "unseen": "Ada pembaruan baru",
+    "try_it": "Coba",
+    "tag_new": "Baru",
+    "tag_improved": "Ditingkatkan",
+    "tag_fixed": "Diperbaiki",
+    "also_new": "Juga baru",
+    "see_all": "Lihat semua pembaruan"
+  },
+  "money": {
+    "owes_you": "berutang padamu",
+    "youre_owed": "kamu akan dapat",
+    "you_owe": "kamu berutang",
+    "owes_you_named": "{name} berutang padamu",
+    "you_owe_named": "kamu berutang ke {name}",
+    "gets_back": "menerima kembali",
+    "owes": "berutang",
+    "settled": "lunas",
+    "not_involved": "tidak terlibat"
+  },
+  "app": {
+    "more_actions": "Tindakan lain",
+    "balances": {
+      "total": "Total, dalam {currency}",
+      "from_people": "{count, plural, other {dari # orang}}",
+      "to_people": "{count, plural, other {ke # orang}}",
+      "other_currencies": "Dalam mata uang lain",
+      "other_note": "Setiap mata uang dihitung sendiri. Tidak ada konversi.",
+      "settle": "Lunasi",
+      "invite": "Undang teman",
+      "people": "Per orang",
+      "empty_title": "Belum ada apa-apa.",
+      "empty_body": "Tambahkan pengeluaran pertama, biar aku yang menghitung.",
+      "empty_add": "Tambah pengeluaran pertama",
+      "empty_group": "Buat grup"
+    },
+    "back": "Kembali",
+    "friend": {
+      "between": "Antara kamu dan {name}",
+      "list_title": "Pengeluaran dengan {name}",
+      "export": "Ekspor pengeluaran",
+      "delete": "Hapus teman",
+      "delete_hint": "Hanya jika kalian sudah lunas."
+    },
+    "row": {
+      "paid": "{payer} membayar {amount}",
+      "you_paid": "Kamu membayar {amount}",
+      "payment": "Pembayaran",
+      "payment_meta": "{from} membayar {to}",
+      "you": "Kamu",
+      "paid_you": "{from} membayarmu",
+      "you_paid_person": "Kamu membayar {to}"
+    },
+    "groups": {
+      "new": "Grup baru",
+      "section_open": "Dengan saldo terbuka",
+      "section_settled": "Lunas",
+      "all_square": "Semua lunas",
+      "people": "{count, plural, other {# orang}}",
+      "last_expense": "pengeluaran terakhir {date}",
+      "empty_title": "Belum ada grup",
+      "empty_body": "Buat satu untuk perjalanan, rumah, atau makan malam, lalu undang yang lain.",
+      "empty_join": "Dapat tautan undangan dari teman? Buka dan kamu masuk ke grupnya.",
+      "you_square": "Kamu sudah lunas"
+    },
+    "group": {
+      "spent": "{amount} dibelanjakan total",
+      "invite": "Undang",
+      "pouch_title": "Kantong",
+      "pouch_sub": "Siapa yang menerima kembali dan siapa yang berutang, di grup ini.",
+      "pouch_yours": "Bagianmu",
+      "settle": "Lunasi grup",
+      "list_title": "Pengeluaran",
+      "pay_meta": "Dari {from} ke {to}",
+      "pay_you": "kamu",
+      "settled_title": "Semua lunas.",
+      "settled_body": "Tidak ada yang berutang. Sampai makan malam berikutnya.",
+      "stamp_alt": "LUNAS",
+      "menu_info": "Detail grup",
+      "menu_members": "Tambah orang",
+      "menu_link": "Salin tautan undangan",
+      "link_copied": "Tautan disalin.",
+      "menu_leave": "Keluar dari grup",
+      "leave_hint": "Hanya jika bagianmu sudah lunas.",
+      "archive_hint": "Hanya jika semua sudah lunas."
+    },
+    "filter": "Saring",
+    "add": {
+      "remove_group": "Hapus grup",
+      "remove_person": "Hapus {name}",
+      "group_locked": "Grup tidak bisa diubah saat mengedit",
+      "for_you": "Untukmu",
+      "own_share": "Semuanya milikmu: tidak ada yang berutang.",
+      "type_amount": "Ketik jumlah untuk melihat siapa berutang apa."
+    },
+    "expense": {
+      "title": "Pengeluaran",
+      "edit": "Edit",
+      "total": "Total",
+      "not_in": "Kamu tidak terlibat dalam pengeluaran ini.",
+      "settle_with": "Lunasi dengan {name}",
+      "details": "Detail",
+      "date": "Tanggal",
+      "group": "Grup",
+      "category": "Kategori",
+      "receipt": "Struk",
+      "delete": "Hapus pengeluaran",
+      "delete_hint": "Saldo semua orang dihitung ulang."
+    },
+    "error": {
+      "title": "Halaman ini gagal dimuat.",
+      "body": "Datamu aman. Periksa koneksi lalu coba lagi.",
+      "retry": "Coba lagi"
+    },
+    "join": {
+      "eyebrow": "Undangan grup",
+      "title": "Gabung ke {group}?",
+      "members": "{count, plural, other {Ada # orang: {names}.}}",
+      "empty": "Belum ada orang lain.",
+      "what": "Setelah masuk, kamu melihat pengeluaran grup dan yang lain bisa menambahkanmu ke pengeluaran.",
+      "go": "Gabung ke grup",
+      "not_now": "Nanti saja",
+      "joined": "Kamu sudah di {group}.",
+      "failed": "Gagal bergabung. Coba lagi.",
+      "already_title": "Kamu sudah ada di {group}",
+      "already_body": "Tidak perlu apa-apa: grup sudah ada di daftarmu.",
+      "already_go": "Buka grup",
+      "bad_title": "Tautan undangan ini tidak berfungsi",
+      "bad_body": "Grup mungkin sudah dihapus, atau tautan hanya tersalin sebagian. Minta yang baru ke pengirimnya.",
+      "archived_title": "{group} sudah diarsipkan",
+      "archived_body": "Grup yang diarsipkan tidak menerima anggota atau pengeluaran baru. Tanyakan anggota apakah perlu dibuka lagi.",
+      "to_groups": "Ke grupmu"
+    },
+    "activity": {
+      "intro": "Semua yang melibatkanmu, menurut tanggal pengeluaran.",
+      "you_paid": "Kamu membayar {amount}",
+      "paid": "{name} membayar {amount}",
+      "several_paid": "Beberapa orang membayar {amount}",
+      "added_late": "ditambahkan {date}",
+      "deleted_by": "{name} menghapusnya pada {date}",
+      "you_deleted": "Kamu menghapusnya pada {date}",
+      "refund_meta": "Pengembalian · total {amount}",
+      "paid_you": "{name} membayarmu",
+      "you_paid_person": "Kamu membayar {name}",
+      "payment": "Pembayaran",
+      "outside": "Di luar grup",
+      "deleted": "Dihapus",
+      "today": "Hari ini",
+      "yesterday": "Kemarin",
+      "repeats": "Berulang",
+      "side_title": "Posisimu",
+      "side_body": "Aktivitas menunjukkan yang terjadi. Saldo menunjukkan posisimu.",
+      "side_open": "Buka saldo",
+      "empty_title": "Belum ada apa-apa.",
+      "empty_body": "Tambahkan pengeluaran atau gabung grup, dan aku catat semuanya di sini, hari demi hari.",
+      "empty_add": "Tambah pengeluaran",
+      "error_title": "Aktivitasmu gagal dimuat.",
+      "more": "Tampilkan yang lebih lama"
+    },
+    "loading": "Memuat…",
+    "account": {
+      "sec_app": "Aplikasi",
+      "sec_data": "Datamu",
+      "sec_help": "Bantuan dan hukum",
+      "new_badge": "Baru",
+      "notifications": "Notifikasi",
+      "notifications_on": "Aktif di perangkat ini",
+      "notifications_off": "Nonaktif",
+      "get_app": "Unduh aplikasi ponsel",
+      "download_hint": "File JSON berisi semua isi akunmu.",
+      "api": "API dan asisten AI",
+      "privacy": "Kebijakan privasi",
+      "terms": "Ketentuan layanan",
+      "version": "Versi {version}",
+      "currency_note": "Mata uang utama: hadir bersama dukungan banyak mata uang.",
+      "edit_name": "Ubah nama",
+      "sign_out": "Keluar",
+      "delete": "Hapus akun",
+      "delete_hint": "Menghapus nama dan emailmu. Pengeluaran bersama tetap untuk yang lain."
+    },
+    "api": {
+      "created_title": "Salin kuncimu sekarang",
+      "created_body": "Ini hanya ditampilkan sekarang. Siapa pun yang memilikinya bisa memakai akunmu, jadi simpan dengan aman.",
+      "copied_it": "Sudah kusalin",
+      "error_title": "Kunci dan aplikasimu gagal dimuat."
+    },
+    "delete": {
+      "title": "Hapus akunmu",
+      "what": "Yang terjadi",
+      "bal_title": "Saldo terbuka",
+      "bal_body": "Saldo ini tetap ada pada temanmu dan kamu tidak bisa melunasinya lagi. Lunasi dulu jika bisa.",
+      "bal_settle": "Lunasi dulu",
+      "bal_none": "Kamu impas dengan semua orang.",
+      "go": "Kirim kode konfirmasi ke emailku",
+      "go_hint": "Kami kirim ke {email}. Tidak ada yang dihapus sampai kamu memasukkannya.",
+      "code_title": "Masukkan kode",
+      "code_body": "Kami mengirim kode 6 karakter ke {email}. Berlaku 15 menit.",
+      "code_go": "Hapus akunku",
+      "err_code": "Kode salah atau sudah kedaluwarsa.",
+      "err_locked": "Terlalu banyak percobaan. Minta kode baru dalam {time}.",
+      "send_failed": "Kode gagal dikirim. Coba lagi sebentar."
+    },
+    "import": {
+      "title": "Impor dari Splitwise",
+      "intro": "Bawa teman, utang-piutang, dan grupmu. Pengeluaran satu per satu tidak ikut: setiap saldo datang sebagai satu jumlah.",
+      "step": "Langkah {n} dari 3",
+      "s1_title": "Ekspor data Splitwise-mu",
+      "s1_body": "Splitwise tidak punya ekspor sendiri. Alat gratis buatan orang lain ini masuk ke Splitwise dan menyimpan file JSON untukmu.",
+      "s1_go": "Buka alat ekspor",
+      "s2_title": "Pilih file",
+      "s2_pick": "Pilih file JSON",
+      "s2_none": "Belum ada file",
+      "s2_change": "Pilih yang lain",
+      "s3_title": "Pilih yang akan dibawa",
+      "s3_friends": "Teman dengan saldo ({n})",
+      "s3_groups": "Grup ({n})",
+      "s3_members": "{n} orang",
+      "s3_new": "baru di sini",
+      "s3_new_note": "Orang bertanda \"baru di sini\" mendapat akun dengan emailnya agar bisa masuk nanti, seperti saat kamu menambah teman. Tidak ada yang dikirimi email.",
+      "s3_groups_note": "Grup datang dengan anggotanya, tanpa pengeluaran.",
+      "go": "{n, plural, other {Impor # item}}",
+      "working": "Mengimpor…",
+      "working_body": "Menambahkan teman dan grup. Biarkan halaman terbuka, butuh beberapa detik.",
+      "done_title": "Impor selesai",
+      "done_body": "{f} teman dan {g} grup sekarang ada di Opossum Split.",
+      "done_balances": "Saldo mereka ada di Saldo, masing-masing sebagai satu jumlah dari Splitwise.",
+      "done_go": "Lihat saldo",
+      "done_again": "Jika kamu mengimpor file yang sama lagi, yang sudah ada dilewati.",
+      "err_file": "File ini tidak bisa dibaca. Pilih file JSON yang disimpan alat ekspor, tanpa diubah.",
+      "err_server": "Impor gagal. Tidak ada yang ditambahkan. Coba lagi."
+    },
+    "people": {
+      "friends": "Teman",
+      "groups": "Grup",
+      "groups_hidden": "Grup disembunyikan saat kamu memilih orang satu per satu: pengeluaran ada di grup atau antar teman.",
+      "no_match": "Belum ada yang bernama \"{q}\". Ketik emailnya untuk menambahkan.",
+      "add_title": "Belum ada di temanmu",
+      "add_go": "Tambah {email}",
+      "add_invite": "Tambah dan kirim undangan",
+      "add_hint": "\"Tambah\" memasukkannya tanpa mengirim email. \"Tambah dan kirim undangan\" juga mengirim email singkat darimu, jadi cek alamatnya dulu.",
+      "add_off": "Email undangan sedang dimatikan. Kamu tetap bisa menambahkannya: nanti ia bisa masuk dengan email ini.",
+      "add_invalid": "Selesaikan email untuk menambah orang baru.",
+      "error_title": "Teman dan grupmu gagal dimuat."
+    },
+    "members": {
+      "title": "Tambah orang ke {group}",
+      "ph": "Nama atau email",
+      "friends": "Temanmu yang belum di grup ini",
+      "all_in": "Semua temanmu sudah di grup ini. Ketik email untuk menambah orang baru.",
+      "link": "Seseorang yang bukan temanmu?",
+      "link_copy": "Salin tautan undangan",
+      "go_zero": "Tambah orang",
+      "go": "Tambah {n} ke grup",
+      "failed": "Gagal menambahkan. Tidak ada yang ditambahkan. Coba lagi."
+    },
+    "fx": {
+      "currency": {
+        "name": {
+          "EUR": "Euro",
+          "GBP": "British pound",
+          "USD": "US dollar",
+          "CHF": "Swiss franc",
+          "JPY": "Japanese yen",
+          "CZK": "Czech koruna",
+          "HUF": "Hungarian forint",
+          "NOK": "Norwegian krone",
+          "THB": "Thai baht",
+          "VND": "Vietnamese dong",
+          "MAD": "Moroccan dirham",
+          "ARS": "Argentine peso"
+        },
+        "pl": {
+          "EUR": "euros",
+          "GBP": "pounds",
+          "USD": "dollars",
+          "CHF": "Swiss francs",
+          "JPY": "yen",
+          "VND": "dong"
+        }
+      },
+      "box": {
+        "in": {
+          "group": "in {cur}, the group's currency",
+          "main": "in {cur}, your main currency"
+        },
+        "src": {
+          "ecb": "ECB rate of {date}",
+          "weekend": "No ECB rate on weekends and holidays: this is the last working day's."
+        },
+        "edit": "Change rate",
+        "loading": "Getting the ECB rate of {date}…",
+        "rate": {
+          "label": "Rate",
+          "hint": "Type the rate you really got, for example the one on your card statement."
+        },
+        "hand": {
+          "mark": "Rate set by hand",
+          "kept": "Kept when the date changed.",
+          "reset": "Use the ECB rate ({rate})"
+        },
+        "date": {
+          "updated": "Rate updated for {date} (it was {old})."
+        },
+        "none": {
+          "title": "The ECB publishes no rate for {code} ({name}).",
+          "body": "Type the rate to convert the amount into {cur}.",
+          "save": "Type the rate to save.",
+          "result": "Type the rate to see who owes what."
+        },
+        "fail": {
+          "title": "Couldn't get the ECB rate.",
+          "body": "Type the rate yourself, or try again.",
+          "retry": "Try again",
+          "save": "Type a rate or try again to save."
+        },
+        "shares": {
+          "in": "Shares in {cur}"
+        }
+      },
+      "picker": {
+        "title": "Currency",
+        "search": "Search currency",
+        "group": "The group's currency",
+        "main": "Your main currency",
+        "recent": "Recent",
+        "all": "All currencies",
+        "tag": {
+          "hand": "rate by hand"
+        },
+        "note": "For currencies marked \"rate by hand\" the ECB publishes no rate: you type it when you add the expense.",
+        "close": "Close"
+      },
+      "add": {
+        "amount": {
+          "currency": "Currency: {name}. Change"
+        },
+        "with": {
+          "label": "With",
+          "value": "{name} · outside groups"
+        }
+      },
+      "expense": {
+        "tot": {
+          "paid": "Paid: {amount}"
+        },
+        "kv": {
+          "paid": "Amount paid",
+          "conv": "In {cur}",
+          "rate": "Rate",
+          "src": "Rate from"
+        },
+        "src": {
+          "ecb": "ECB, {date}",
+          "ecbLast": "ECB, {date}, the last working day before {exp}",
+          "hand": "Set by hand by {name}",
+          "handYou": "Set by hand by you"
+        },
+        "handNote": "ECB rate that day: {rate}.",
+        "fixed": "Balances use the amount in {cur}. It was fixed when the expense was saved and is never converted again.",
+        "with": "With",
+        "outside": "Outside groups"
+      },
+      "group": {
+        "settlesIn": "Settles in {code}",
+        "pouch": {
+          "in": "Everything in {cur}, the group's currency."
+        },
+        "before": {
+          "title": "From before, in {cur}",
+          "body": "Added before the group had one currency. It isn't converted: it's settled on its own, as before.",
+          "chip": "from before"
+        },
+        "det": {
+          "cur": {
+            "label": "Settle in",
+            "hint": "Everyone sees and settles what they owe in this currency. Expenses in other currencies are converted into it when they're saved."
+          },
+          "change": "Change",
+          "locked": "It can be changed once everyone is settled up.",
+          "members": "Members",
+          "split": {
+            "label": "Default split",
+            "v": "Equally"
+          },
+          "created": "Created"
+        },
+        "pick": {
+          "title": "Settle in",
+          "sub": "Only expenses added from now on are converted into the new currency. Nothing already in the group changes.",
+          "save": "Settle in {code}"
+        }
+      },
+      "new_group": {
+        "title": "Create a group",
+        "name": {
+          "label": "Group name",
+          "ph": "Trip, flat, team…"
+        },
+        "cur": {
+          "label": "Settle in",
+          "hint": "Everyone sees and settles what they owe in this currency. It starts as your main currency.",
+          "other": "Expenses in other currencies are converted at the ECB rate of their date. It can be changed later, while everyone is settled up."
+        },
+        "create": "Create group",
+        "groups": "Groups",
+        "new": "New group"
+      },
+      "settle": {
+        "title": "Settle up",
+        "pair": "From you to {name}",
+        "amount": "Amount",
+        "hint": "Paid in another currency, for example in cash on the trip? Pick it: it's converted into {cur} at today's rate.",
+        "today": "Today's rate: ECB, {date} (the latest)",
+        "settles": "This settles what you owe {name}.",
+        "leaves": "{amount} still to settle with {name}.",
+        "record": "Record {amount}",
+        "recordFx": "Record {orig} ({conv})",
+        "cancel": "Cancel"
+      },
+      "account": {
+        "main": {
+          "label": "Main currency",
+          "hint": "New groups start in it. Expenses with friends outside groups are converted into it."
+        },
+        "sheet": {
+          "sub": "Changing it doesn't touch the groups and balances you already have."
+        }
+      },
+      "activity": {
+        "line": "{orig} → {conv} · rate set by hand by {name}",
+        "lineYou": "{orig} → {conv} · rate set by hand by you"
+      }
+    },
+    "feedback": {
+      "title": "Pesanmu",
+      "lead": "Yang kamu kirim lewat Kirim masukan, dan balasannya.",
+      "new_message": "Pesan baru",
+      "new_reply": "Balasan baru",
+      "team": "Opossum Split",
+      "you": "Kamu",
+      "answer_label": "Jawabanmu",
+      "answer_placeholder": "Tulis jawaban",
+      "send": "Kirim",
+      "empty": "Belum ada pesan.",
+      "empty_hint": "Ide, masalah, pertanyaan: sampai ke orang yang membuat aplikasinya.",
+      "failed": "Tidak terkirim. Coba lagi."
+    }
+  }
+}

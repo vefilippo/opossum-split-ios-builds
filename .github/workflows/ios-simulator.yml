@@ -1,0 +1,77 @@
+name: iPhone simulator
+
+# Compiles the iPhone app for the simulator and takes screenshots. No Apple account, no signing.
+# Runs only in the public builds repo, where macOS is free: see mobile/IOS-BUILDS.md
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-simulator
+  cancel-in-progress: true
+
+jobs:
+  simulator:
+    if: github.repository == 'vefilippo/opossum-split-ios-builds'
+    runs-on: macos-26
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: mobile
+    env:
+      # The dev variant, pointed at an address with no server: never at split.opossum.tech
+      APP_VARIANT: dev
+      EXPO_PUBLIC_API_URL: http://localhost:3000
+      BUNDLE_ID: tech.opossum.split.dev
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install
+        run: npx -y pnpm@10.32.1 install --frozen-lockfile
+
+      - name: Generate the Xcode project
+        run: npx expo prebuild --platform ios
+
+      - name: Compile
+        run: |
+          set -o pipefail
+          WORKSPACE="$(ls -d ios/*.xcworkspace)"
+          xcodebuild -workspace "$WORKSPACE" -scheme "$(basename "$WORKSPACE" .xcworkspace)" \
+            -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO > "$RUNNER_TEMP/xcodebuild.log" 2>&1 ||
+            { grep -E 'error:|BUILD FAILED' "$RUNNER_TEMP/xcodebuild.log" | sort -u | head -40; exit 1; }
+
+      - name: Start it and take screenshots
+        run: |
+          mkdir -p shots
+          UDID="$(xcrun simctl list devices available -j | node -e '
+            const all = Object.values(JSON.parse(require("fs").readFileSync(0)).devices).flat();
+            console.log((all.find((d) => /^iPhone 17 Pro$/.test(d.name)) ?? all.find((d) => /^iPhone/.test(d.name))).udid)')"
+          xcrun simctl boot "$UDID" && xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" build/Build/Products/Release-iphonesimulator/*.app
+          for look in light dark; do
+            xcrun simctl ui "$UDID" appearance "$look"
+            xcrun simctl launch --terminate-running-process "$UDID" "$BUNDLE_ID"
+            sleep 12
+            xcrun simctl io "$UDID" screenshot "shots/start-$look.png"
+          done
+
+      - name: Keep the results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: iphone-simulator
+          path: |
+            mobile/shots
+            ${{ runner.temp }}/xcodebuild.log
+          if-no-files-found: ignore
+          retention-days: 7

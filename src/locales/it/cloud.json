@@ -1,0 +1,712 @@
+{
+  "activity": {
+    "deleted_expense": "{actor, select, you {Hai eliminato la spesa <expense/>} other {<name/> ha eliminato la spesa <expense/>}}",
+    "paid_for": "{actor, select, you {Hai pagato <expense/>} other {<name/> ha pagato <expense/>}}",
+    "settled_up": "{actor, select, you {Hai regolato} other {<name/> ha regolato}}",
+    "settled_up_in": "{actor, select, you {Hai regolato in <group/>} other {<name/> ha regolato in <group/>}}",
+    "payers_two_paid_for": "{actor, select, you {Tu e <name/> avete pagato <expense/>} other {<name/> e <other/> hanno pagato <expense/>}}",
+    "payers_many_paid_for": "{actor, select, you {Tu e {count, plural, one {# altra persona} other {# altre persone}} avete pagato <expense/>} other {<name/> e {count, plural, one {# altra persona} other {# altre persone}} hanno pagato <expense/>}}"
+  },
+  "add": {
+    "add_more_friends": "Aggiungi altri amici",
+    "add_to_opossum_split": "Aggiungi a Opossum Split",
+    "all_currencies": "Tutte le valute",
+    "default_split_added_equal": "{count, plural, one {{names} non è ancora nella divisione predefinita ed è incluso equamente.} other {{names} non sono ancora nella divisione predefinita e sono inclusi equamente.}}",
+    "default_split_added_share": "{count, plural, one {{names} non è ancora nella divisione predefinita e riceve 1 condivisione.} other {{names} non sono ancora nella divisione predefinita e ricevono 1 condivisione ciascuno.}}",
+    "default_split_outdated": "La divisione predefinita va aggiornata per i membri attuali, quindi per ora la spesa è divisa equamente.",
+    "default_split_used": "Viene usata la divisione predefinita del gruppo.",
+    "empty_image_alt": "immagine senza utenti",
+    "form_error": "Impossibile caricare questo modulo di spesa.",
+    "invite_disabled": "Nota: l'invio di inviti è disattivato per ora a causa dello spam",
+    "invite_failed": "Impossibile invitare l'amico",
+    "invite_warning": "Attenzione: non usare \"invia invito\" se l'email non è valida, usa \"Aggiungi a Opossum Split\". Il tuo account verrà bloccato in caso di abuso di questa funzione",
+    "no_currency": "Nessuna valuta trovata.",
+    "recent": "Recenti",
+    "search_currency": "Cerca valuta",
+    "send_invite": "Invia invito all'utente",
+    "split_waiting": "Un invito è ancora in sospeso. Controlla la divisione quando è completato.",
+    "add_group_member": "Aggiungi qualcuno del gruppo"
+  },
+  "ads": {
+    "keeps_free": "Mantiene Opossum Split gratuito",
+    "sponsored": "Sponsorizzato"
+  },
+  "app_download": {
+    "dismiss": "Chiudi",
+    "drawer_description": "Scarica l'app Opossum Split per iPhone o Android.",
+    "get_app": "Scarica l'app",
+    "get_phone_app": "Scarica l'app per il telefono:"
+  },
+  "auth": {
+    "account_deleted": "Il tuo account è stato eliminato.",
+    "code_invalid": "Il codice non è valido o è scaduto. Richiedine uno nuovo.",
+    "otp_sent": "Ti abbiamo inviato un'email con il codice. Controlla la posta in arrivo",
+    "rate_limited": "Troppi tentativi, riprova tra {count, plural, one {# minuto} other {# minuti}}."
+  },
+  "delete_account": {
+    "balances_footer": "Questi saldi restano ai tuoi amici. Potresti voler regolare prima.",
+    "code_hint": "Invieremo un codice a {email} per confermare.",
+    "code_hint_no_email": "Ti invieremo un codice via email per confermare.",
+    "code_resent": "Ti abbiamo inviato un nuovo codice",
+    "code_sent": "Inserisci il codice che abbiamo inviato a {email} per eliminare il tuo account.",
+    "code_title": "Controlla la tua email",
+    "enter_code": "Inserisci il codice di {length} caratteri",
+    "group_archived": "Verrà archiviato",
+    "group_next_owner": "Passa a {name}",
+    "groups": "Gruppi che hai creato",
+    "groups_footer": "I gruppi passano a un altro membro e quelli in cui ci sei solo tu vengono archiviati. Resti nei gruppi in cui hai ancora un saldo, così può essere regolato.",
+    "permanent": "Questa azione è irreversibile.",
+    "removed": "Il tuo nome e la tua email vengono rimossi e vieni disconnesso da tutti i dispositivi.",
+    "resend_code": "Invia di nuovo il codice",
+    "resend_code_in": "Invia di nuovo il codice tra {time}",
+    "shared": "Le spese condivise restano per gli altri, come \"Utente eliminato\".",
+    "too_many_attempts": "Troppi tentativi. Riprova tra {time}."
+  },
+  "errors": {
+    "amount_too_large": "Questo importo è troppo alto. Importi e saldi possono arrivare al massimo a {max}.",
+    "decimals": "Usa al massimo 2 decimali.",
+    "give_one_share": "Assegna una condivisione ad almeno un membro.",
+    "include_one_member": "Includi almeno un membro.",
+    "include_or_leave_out": "Includi o escludi ogni membro.",
+    "members_changed": "I membri del gruppo sono cambiati. Ricarica e riprova.",
+    "percentage_sum": "Le percentuali devono sommare 100%.",
+    "share_range": "Usa un valore da 0 a 1.000.000.",
+    "paid_sum": "Gli importi pagati devono fare l'importo della spesa",
+    "repeating_one_payer": "Per ora le spese ricorrenti possono avere un solo pagante",
+    "fx_target_changed": "La valuta in cui si converte la spesa è cambiata. Ricarica la pagina e controlla il cambio.",
+    "fx_target_changed_payment": "La valuta in cui si converte il pagamento è cambiata. Ricarica la pagina e controlla il cambio."
+  },
+  "expense": {
+    "delete_failed": "Impossibile eliminare la spesa",
+    "nothing": "Niente",
+    "user_gets_back": "{name} riceve indietro {amount}",
+    "you_get_back": "Ricevi indietro {amount}",
+    "payers_two": "{actor, select, you {Tu e {name} avete pagato {amount}} other {{name} e {other} hanno pagato {amount}}}",
+    "payers_many": "{actor, select, you {Tu e {count, plural, one {# altra persona} other {# altre persone}} avete pagato {amount}} other {{name} e {count, plural, one {# altra persona} other {# altre persone}} hanno pagato {amount}}}",
+    "added_via_api": "Aggiunta tramite l'API",
+    "added_via_app": "Aggiunta tramite {name}",
+    "split_types": {
+      "ADJUSTMENT": "Dividi per aggiustamento",
+      "EXACT": "Dividi per importi esatti",
+      "PERCENTAGE": "Dividi per percentuale",
+      "SHARE": "Dividi per condivisioni"
+    }
+  },
+  "feedback": {
+    "too_long": "Il feedback deve avere al massimo 5000 caratteri"
+  },
+  "friend": {
+    "in_group": "in {group}"
+  },
+  "group": {
+    "archive": "Archivia",
+    "archive_confirm": "I gruppi archiviati sono nascosti dal tuo elenco. Puoi estrarli dall'archivio in qualsiasi momento. I saldi non cambiano.",
+    "archive_confirm_title": "Archiviare questo gruppo?",
+    "archive_group": "Archivia gruppo",
+    "archived_notice": "Questo gruppo è archiviato. Estrailo dall'archivio per aggiungere o modificare spese.",
+    "cannot_archive": "Impossibile archiviare il gruppo finché tutti non regolano il saldo",
+    "change_default_split": "Cambia divisione predefinita",
+    "default_split_description": "Le nuove spese in {name} partono con questa divisione. Si può comunque cambiare per ogni spesa.",
+    "default_split_equally": "Equamente tra {names}",
+    "default_split_none": "Nessuna, le nuove spese sono divise equamente",
+    "default_split_set_by": "Impostata da {name}",
+    "empty_alt": "Vuoto",
+    "include_member": "Includi {name}",
+    "invite_title": "Unisciti a {name} su Opossum Split",
+    "member_percentage": "Percentuale di {name}",
+    "member_shares": "Condivisioni di {name}",
+    "remove_default_split": "Rimuovi divisione predefinita",
+    "set_default_split": "Imposta divisione predefinita",
+    "share_count": "{count, plural, one {# condivisione} other {# condivisioni}}",
+    "unarchive": "Estrai dall'archivio",
+    "unarchive_group": "Estrai gruppo dall'archivio"
+  },
+  "groups": {
+    "archived_groups": "Gruppi archiviati",
+    "currency": "Valuta",
+    "currency_hint": "Le nuove spese di questo gruppo la usano come predefinita."
+  },
+  "import": {
+    "friends": "Amici ({count})",
+    "groups": "Gruppi ({count})",
+    "members": "{count, plural, one {# membro} other {# membri}}"
+  },
+  "language": {
+    "browser": "Lingua del browser",
+    "search": "Cerca lingue"
+  },
+  "recurrence": {
+    "dont_repeat": "Non ripetere",
+    "every_day": "Ogni giorno",
+    "every_month_on": "Ogni mese il giorno {day}",
+    "every_week_on": "Ogni settimana di {weekday}",
+    "every_year_on": "Ogni anno il {date}",
+    "group_none": "Nessuna. Usa Ripeti quando aggiungi una spesa.",
+    "group_title": "Spese ricorrenti",
+    "last_day_of_month": "L'ultimo giorno di ogni mese",
+    "next_on": "Prossima il {date}",
+    "pause": "Metti in pausa",
+    "paused": "In pausa",
+    "repeat": "Ripeti",
+    "repeats": "Si ripete",
+    "resume": "Riprendi",
+    "resumed": "Ripresa",
+    "short": {
+      "LAST_DAY_OF_MONTH": "Fine mese"
+    },
+    "status_reason": "{status}: {reason}",
+    "stop_description": "Non verranno aggiunte altre spese. Quelle già aggiunte restano.",
+    "stop_repeating": "Interrompi ripetizione",
+    "stop_title": "Interrompere la ripetizione?",
+    "stopped": "Interrotta",
+    "stopped_repeating": "Ripetizione interrotta"
+  },
+  "settle": {
+    "all_balances": "Tutti i saldi",
+    "all_balances_hint": "Pagare tutto regola anche tutti i gruppi",
+    "changed_currency": "I saldi sono cambiati. Scegli di nuovo cosa regolare.",
+    "changed_destination": "I saldi sono cambiati. Scegli di nuovo a cosa si riferisce questo pagamento.",
+    "changed_member": "I saldi sono cambiati. Scegli di nuovo con chi regolare.",
+    "destination_title": "A cosa si riferisce questo pagamento?",
+    "group_settled": "Tutti in pari in questo gruppo",
+    "group_title": "Svuota il marsupio",
+    "group_you_left": "Un gruppo che hai lasciato",
+    "left_group_hint": "Non è più in questo gruppo",
+    "left_member": "Qualcuno che ha lasciato il gruppo",
+    "left_member_hint": "Regola con questa persona dalla sua pagina",
+    "outside_groups": "Fuori dai gruppi: {amount}",
+    "payment_date": "Data del pagamento",
+    "settled": "regolato",
+    "settled_in_groups": "Regolato in totale, aperto nei gruppi",
+    "you_get_amount": "ti deve {amount}",
+    "you_are_paying": "Stai pagando {name}",
+    "is_paying_you": "{name} ti sta pagando",
+    "archived_group_hint": "Questo gruppo è archiviato",
+    "settle_up": "Salda"
+  },
+  "share": {
+    "no_balance": "Nessun saldo"
+  },
+  "split": {
+    "invite_pending": "Invito in sospeso",
+    "per_person": "{amount} a persona",
+    "remaining_amount": "Rimanente {amount}",
+    "remaining_percentage": "Rimanente {percentage}%",
+    "remaining_to_split_equally": "Rimanente da dividere equamente {amount}",
+    "total_shares": "Condivisioni totali {shares}",
+    "you": "te",
+    "multiple_people": "Più persone",
+    "who_paid": "Chi ha pagato?",
+    "done": "Fatto",
+    "payers_count": "{count, plural, one {# persona} other {# persone}}",
+    "payers_total": "Totale {amount}",
+    "amount_over": "{amount} in più",
+    "payers_mismatch": "Gli importi pagati fanno {paid}, non {total}. Tocca per correggere.",
+    "choose_payer": "scegli",
+    "no_payer": "Scegli chi ha pagato per salvare questa spesa."
+  },
+  "balances": {
+    "you_get": "Ti devono",
+    "you_get_short": "ti devono"
+  },
+  "expense_search": {
+    "placeholder": "Cerca tra le spese",
+    "clear": "Cancella ricerca",
+    "no_matches": "Nessuna spesa corrisponde alla ricerca",
+    "settlements": "Saldi"
+  },
+  "account": {
+    "api_access": "API e IA"
+  },
+  "api_access": {
+    "title": "API e IA",
+    "intro": "Collega al tuo account Opossum Split assistenti IA come Claude o ChatGPT, o i tuoi script.",
+    "mcp_title": "Server MCP",
+    "mcp_hint": "Aggiungi questo URL a un assistente IA che supporta MCP. Ti chiederà di accedere, oppure gli dai una chiave API.",
+    "docs_link": "Come collegarsi e usare l'API",
+    "keys_title": "Chiavi API",
+    "keys_hint": "Per gli script e gli assistenti che accettano una chiave. Ogni chiave agisce a tuo nome.",
+    "keys_empty": "Ancora nessuna chiave API.",
+    "create_key": "Crea chiave API",
+    "create": "Crea",
+    "key": "Chiave API",
+    "key_name": "Nome",
+    "key_name_placeholder": "ad es. Claude Code sul mio portatile",
+    "name_required": "Dai un nome alla chiave",
+    "access": "Accesso",
+    "read_only": "Sola lettura",
+    "read_only_hint": "Vedere saldi, gruppi e spese",
+    "read_write": "Lettura e scrittura",
+    "read_write_hint": "Anche aggiungere, modificare ed eliminare spese e registrare i saldi",
+    "created_title": "Copia la chiave",
+    "created_hint": "Copiala ora: non la vedrai più. Tienila segreta, chiunque la abbia può usare il tuo account.",
+    "copy": "Copia",
+    "done": "Fatto",
+    "create_failed": "Impossibile creare la chiave",
+    "last_used": "Ultimo utilizzo: {date}",
+    "never_used": "Mai usata",
+    "revoke": "Revoca",
+    "revoke_title": "Revocare questa chiave?",
+    "revoke_description": "Tutto ciò che usa {name} smette subito di funzionare. Questa azione è irreversibile.",
+    "revoked": "Chiave revocata",
+    "apps_title": "App collegate",
+    "apps_hint": "App a cui hai permesso di usare il tuo account accedendo, come Claude o ChatGPT.",
+    "apps_empty": "Nessuna app collegata.",
+    "disconnect": "Scollega",
+    "disconnect_title": "Scollegare {name}?",
+    "disconnect_description": "Perde subito l'accesso. Potrai collegarla di nuovo in seguito.",
+    "disconnected": "App scollegata"
+  },
+  "whats_new": {
+    "title": "Novità",
+    "unseen": "Nuovi aggiornamenti",
+    "try_it": "Prova",
+    "tag_new": "Nuovo",
+    "tag_improved": "Migliorato",
+    "tag_fixed": "Corretto",
+    "also_new": "Altre novità",
+    "see_all": "Vedi tutte le novità"
+  },
+  "money": {
+    "owes_you": "ti deve",
+    "youre_owed": "ti devono",
+    "you_owe": "devi",
+    "owes_you_named": "ti deve {name}",
+    "you_owe_named": "devi a {name}",
+    "gets_back": "deve ricevere",
+    "owes": "deve dare",
+    "settled": "in pari",
+    "not_involved": "non partecipi"
+  },
+  "nav": {
+    "account": "Profilo"
+  },
+  "app": {
+    "more_actions": "Altre azioni",
+    "balances": {
+      "total": "In totale, in {currency}",
+      "from_people": "{count, plural, one {da # persona} other {da # persone}}",
+      "to_people": "{count, plural, one {a # persona} other {a # persone}}",
+      "other_currencies": "In altre valute",
+      "other_note": "Ogni valuta resta a sé. Nessuna conversione.",
+      "settle": "Salda",
+      "invite": "Invita un amico",
+      "people": "Persona per persona",
+      "empty_title": "Marsupio vuoto.",
+      "empty_body": "Aggiungi la prima spesa: ai conti ci penso io. Stranamente, mi riesce bene.",
+      "empty_add": "Aggiungi la prima spesa",
+      "empty_group": "Crea un gruppo"
+    },
+    "back": "Indietro",
+    "friend": {
+      "between": "Tra te e {name}",
+      "list_title": "Spese con {name}",
+      "export": "Esporta le spese",
+      "delete": "Elimina amico",
+      "delete_hint": "Solo quando siete in pari."
+    },
+    "row": {
+      "paid": "{payer} ha pagato {amount}",
+      "you_paid": "Hai pagato {amount}",
+      "payment": "Pagamento",
+      "payment_meta": "{from} ha pagato {to}",
+      "you": "Tu",
+      "paid_you": "{from} ti ha pagato",
+      "you_paid_person": "Hai pagato {to}"
+    },
+    "groups": {
+      "new": "Nuovo gruppo",
+      "section_open": "Con conti aperti",
+      "section_settled": "In pari",
+      "all_square": "Tutti in pari",
+      "people": "{count, plural, one {# persona} other {# persone}}",
+      "last_expense": "ultima spesa {date}",
+      "empty_title": "Ancora nessun gruppo",
+      "empty_body": "Creane uno per un viaggio, la casa o una cena, poi invita gli altri.",
+      "empty_join": "Un amico ti ha mandato un link d'invito? Aprilo e sei nel suo gruppo.",
+      "you_square": "Sei in pari"
+    },
+    "group": {
+      "spent": "{amount} spesi in tutto",
+      "invite": "Invita",
+      "pouch_title": "Marsupio",
+      "pouch_sub": "Chi deve ricevere e chi deve dare, in questo gruppo.",
+      "pouch_yours": "La tua parte",
+      "settle": "Svuota il marsupio",
+      "list_title": "Spese",
+      "pay_meta": "Da {from} a {to}",
+      "pay_you": "te",
+      "settled_title": "Tana libera tutti!",
+      "settled_body": "Nessuno deve niente a nessuno. Fino alla prossima cena.",
+      "stamp_alt": "SALDATO",
+      "menu_info": "Dettagli del gruppo",
+      "menu_members": "Aggiungi persone",
+      "menu_link": "Copia il link d'invito",
+      "link_copied": "Link d'invito copiato.",
+      "menu_leave": "Esci dal gruppo",
+      "leave_hint": "Solo quando la tua parte è in pari.",
+      "archive_hint": "Solo quando tutti sono in pari."
+    },
+    "filter": "Filtra",
+    "add": {
+      "remove_group": "Togli il gruppo",
+      "remove_person": "Togli {name}",
+      "group_locked": "In modifica il gruppo non si cambia",
+      "for_you": "Per te",
+      "own_share": "È tutta tua: nessuno deve niente.",
+      "type_amount": "Scrivi un importo per vedere chi deve cosa."
+    },
+    "expense": {
+      "title": "Spesa",
+      "edit": "Modifica",
+      "total": "Totale",
+      "not_in": "Non partecipi a questa spesa.",
+      "settle_with": "Salda con {name}",
+      "details": "Dettagli",
+      "date": "Data",
+      "group": "Gruppo",
+      "category": "Categoria",
+      "receipt": "Scontrino",
+      "delete": "Elimina spesa",
+      "delete_hint": "I saldi di tutti vengono ricalcolati."
+    },
+    "error": {
+      "title": "Caricamento non riuscito.",
+      "body": "I tuoi dati sono al sicuro. Controlla la connessione e riprova.",
+      "retry": "Riprova"
+    },
+    "join": {
+      "eyebrow": "Invito a un gruppo",
+      "title": "Entri in {group}?",
+      "members": "{count, plural, one {C'è 1 persona: {names}.} other {Ci sono # persone: {names}.}}",
+      "empty": "Per ora non c'è nessun altro.",
+      "what": "Una volta dentro vedi le spese del gruppo e il marsupio, e gli altri possono aggiungerti alle spese.",
+      "go": "Entra nel gruppo",
+      "not_now": "Non adesso",
+      "joined": "Sei in {group}.",
+      "failed": "Non è stato possibile entrare nel gruppo. Riprova.",
+      "already_title": "Sei già in {group}",
+      "already_body": "Non c'è niente da fare: il gruppo è già nella tua lista.",
+      "already_go": "Apri il gruppo",
+      "bad_title": "Questo link d'invito non funziona",
+      "bad_body": "Forse il gruppo è stato eliminato, oppure il link è stato copiato a metà. Chiedine uno nuovo a chi te l'ha mandato.",
+      "archived_title": "{group} è archiviato",
+      "archived_body": "Un gruppo archiviato non accetta nuovi membri né nuove spese. Chiedi a un membro se va riaperto.",
+      "to_groups": "Vai ai tuoi gruppi"
+    },
+    "activity": {
+      "intro": "Tutto quello che ti riguarda, in ordine di data della spesa.",
+      "you_paid": "Hai pagato {amount}",
+      "paid": "{name} ha pagato {amount}",
+      "several_paid": "Più persone hanno pagato {amount}",
+      "added_late": "aggiunta il {date}",
+      "deleted_by": "{name} l'ha eliminata il {date}",
+      "you_deleted": "L'hai eliminata il {date}",
+      "refund_meta": "Rimborso · totale {amount}",
+      "paid_you": "{name} ti ha pagato",
+      "you_paid_person": "Hai pagato {name}",
+      "payment": "Pagamento",
+      "outside": "Fuori dai gruppi",
+      "deleted": "Eliminata",
+      "today": "Oggi",
+      "yesterday": "Ieri",
+      "repeats": "Si ripete",
+      "side_title": "A che punto sei",
+      "side_body": "Le attività dicono cos'è successo. I saldi dicono a che punto sei.",
+      "side_open": "Vai ai saldi",
+      "empty_title": "Ancora niente da raccontare.",
+      "empty_body": "Aggiungi una spesa o entra in un gruppo: qui segno tutto, giorno per giorno.",
+      "empty_add": "Aggiungi una spesa",
+      "error_title": "Caricamento delle attività non riuscito.",
+      "more": "Mostra le precedenti"
+    },
+    "loading": "Caricamento…",
+    "account": {
+      "sec_app": "App",
+      "sec_data": "I tuoi dati",
+      "sec_help": "Aiuto e note legali",
+      "new_badge": "Nuovo",
+      "notifications": "Notifiche",
+      "notifications_on": "Attive su questo dispositivo",
+      "notifications_off": "Disattivate",
+      "get_app": "Scarica l'app per il telefono",
+      "download_hint": "Un file JSON con tutto quello che c'è nel tuo account.",
+      "api": "API e assistenti IA",
+      "privacy": "Informativa sulla privacy",
+      "terms": "Termini di servizio",
+      "version": "Versione {version}",
+      "currency_note": "Valuta principale: arriva con il supporto a più valute.",
+      "edit_name": "Modifica nome",
+      "sign_out": "Esci",
+      "delete": "Elimina account",
+      "delete_hint": "Rimuove nome ed email. Le spese condivise restano agli altri."
+    },
+    "api": {
+      "created_title": "Copia subito la chiave",
+      "created_body": "Viene mostrata solo adesso. Chi ce l'ha può usare il tuo account: tienila al sicuro.",
+      "copied_it": "L'ho copiata",
+      "error_title": "Caricamento di chiavi e app non riuscito."
+    },
+    "delete": {
+      "title": "Elimina il tuo account",
+      "what": "Cosa succede",
+      "bal_title": "Conti aperti",
+      "bal_body": "Questi saldi restano ai tuoi amici anche dopo, e non potrai più saldarli. Se puoi, salda prima.",
+      "bal_settle": "Prima salda",
+      "bal_none": "Sei in pari con tutti.",
+      "go": "Mandami un codice per confermare",
+      "go_hint": "Lo mandiamo a {email}. Non viene eliminato niente finché non lo inserisci.",
+      "code_title": "Inserisci il codice",
+      "code_body": "Abbiamo mandato un codice di 6 caratteri a {email}. Scade tra 15 minuti.",
+      "code_go": "Elimina il mio account",
+      "err_code": "Il codice è sbagliato o scaduto.",
+      "err_locked": "Troppi tentativi. Chiedi un nuovo codice tra {time}.",
+      "send_failed": "Il codice non è partito. Riprova tra poco."
+    },
+    "import": {
+      "title": "Importa da Splitwise",
+      "intro": "Porta qui i tuoi amici, quanto vi dovete e i tuoi gruppi. Le singole spese non arrivano: ogni saldo diventa un importo unico.",
+      "step": "Passo {n} di 3",
+      "s1_title": "Esporta i dati da Splitwise",
+      "s1_body": "Splitwise non ha un file di esportazione suo. Questo strumento gratuito, fatto da altri, accede a Splitwise e ti salva un file JSON.",
+      "s1_go": "Apri lo strumento di esportazione",
+      "s2_title": "Scegli il file",
+      "s2_pick": "Scegli un file JSON",
+      "s2_none": "Nessun file scelto",
+      "s2_change": "Scegline un altro",
+      "s3_title": "Scegli cosa portare",
+      "s3_friends": "Amici con un saldo ({n})",
+      "s3_groups": "Gruppi ({n})",
+      "s3_members": "{n} persone",
+      "s3_new": "nuovo qui",
+      "s3_new_note": "Chi è segnato \"nuovo qui\" riceve un account con la sua email, così potrà accedere, come quando aggiungi un amico. Non scriviamo a nessuno.",
+      "s3_groups_note": "I gruppi arrivano con i loro membri e senza spese.",
+      "go": "{n, plural, one {Importa 1 elemento} other {Importa # elementi}}",
+      "working": "Importazione in corso…",
+      "working_body": "Sto aggiungendo amici e gruppi. Tieni aperta la pagina, ci vuole qualche secondo.",
+      "done_title": "Importazione completata",
+      "done_body": "{f} amici e {g} gruppi ora sono su Opossum Split.",
+      "done_balances": "I loro saldi sono nei Saldi, ciascuno come importo unico da Splitwise.",
+      "done_go": "Vai ai saldi",
+      "done_again": "Se importi di nuovo lo stesso file, quello che c'è già viene saltato.",
+      "err_file": "Questo file non si riesce a leggere. Scegli il file JSON salvato dallo strumento di esportazione, senza modificarlo.",
+      "err_server": "L'importazione non è andata a buon fine. Non è stato aggiunto niente. Riprova."
+    },
+    "people": {
+      "friends": "Amici",
+      "groups": "Gruppi",
+      "groups_hidden": "I gruppi sono nascosti mentre scegli le persone una per una: una spesa sta in un gruppo oppure tra amici.",
+      "no_match": "Nessuno si chiama \"{q}\". Scrivi la sua email per aggiungerlo.",
+      "add_title": "Non è ancora tra i tuoi amici",
+      "add_go": "Aggiungi {email}",
+      "add_invite": "Aggiungi e manda l'invito",
+      "add_hint": "\"Aggiungi\" lo mette dentro senza scrivergli. \"Aggiungi e manda l'invito\" gli manda anche una breve email da parte tua: controlla prima l'indirizzo.",
+      "add_off": "Per ora le email d'invito sono disattivate. Puoi comunque aggiungerlo: potrà accedere più avanti con questa email.",
+      "add_invalid": "Finisci di scrivere l'email per aggiungere qualcuno di nuovo.",
+      "error_title": "Caricamento di amici e gruppi non riuscito."
+    },
+    "members": {
+      "title": "Aggiungi persone a {group}",
+      "ph": "Nome o email",
+      "friends": "I tuoi amici che non sono nel gruppo",
+      "all_in": "Tutti i tuoi amici sono già nel gruppo. Scrivi un'email per aggiungere qualcuno di nuovo.",
+      "link": "Qualcuno che non è tra i tuoi amici?",
+      "link_copy": "Copia il link d'invito",
+      "go_zero": "Aggiungi persone",
+      "go": "Aggiungi {n} al gruppo",
+      "failed": "Aggiunta non riuscita. Non è stato aggiunto nessuno. Riprova."
+    },
+    "fx": {
+      "currency": {
+        "name": {
+          "EUR": "Euro",
+          "GBP": "Sterlina britannica",
+          "USD": "Dollaro statunitense",
+          "CHF": "Franco svizzero",
+          "JPY": "Yen giapponese",
+          "CZK": "Corona ceca",
+          "HUF": "Fiorino ungherese",
+          "NOK": "Corona norvegese",
+          "THB": "Baht thailandese",
+          "VND": "Dong vietnamita",
+          "MAD": "Dirham marocchino",
+          "ARS": "Peso argentino"
+        },
+        "pl": {
+          "EUR": "euro",
+          "GBP": "sterline",
+          "USD": "dollari",
+          "CHF": "franchi svizzeri",
+          "JPY": "yen",
+          "VND": "dong"
+        }
+      },
+      "box": {
+        "in": {
+          "group": "in {cur}, la valuta del gruppo",
+          "main": "in {cur}, la tua valuta principale"
+        },
+        "src": {
+          "ecb": "Cambio BCE del {date}",
+          "weekend": "Nel fine settimana e nei festivi la BCE non pubblica il cambio: si usa quello dell'ultimo giorno lavorativo."
+        },
+        "edit": "Modifica il cambio",
+        "loading": "Caricamento del cambio BCE del {date}…",
+        "rate": {
+          "label": "Cambio",
+          "hint": "Inserisci il cambio che hai avuto davvero, per esempio quello dell'estratto conto della carta."
+        },
+        "hand": {
+          "mark": "Cambio inserito a mano",
+          "kept": "Resta anche con la nuova data.",
+          "reset": "Usa il cambio BCE ({rate})"
+        },
+        "date": {
+          "updated": "Cambio aggiornato al {date} (prima era {old})."
+        },
+        "none": {
+          "title": "La BCE non pubblica un cambio per {code} ({name}).",
+          "body": "Inserisci tu il cambio per convertire l'importo in {cur}.",
+          "save": "Inserisci il cambio per salvare.",
+          "result": "Inserisci il cambio per vedere chi deve cosa."
+        },
+        "fail": {
+          "title": "Non è stato possibile recuperare il cambio BCE.",
+          "body": "Inserisci tu il cambio, oppure riprova.",
+          "retry": "Riprova",
+          "save": "Per salvare, inserisci un cambio o riprova."
+        },
+        "shares": {
+          "in": "Quote in {cur}"
+        }
+      },
+      "picker": {
+        "title": "Valuta",
+        "search": "Cerca una valuta",
+        "group": "Valuta del gruppo",
+        "main": "La tua valuta principale",
+        "recent": "Usate di recente",
+        "all": "Tutte le valute",
+        "tag": {
+          "hand": "cambio a mano"
+        },
+        "note": "Per le valute con \"cambio a mano\" la BCE non pubblica il cambio: lo inserisci tu quando aggiungi la spesa.",
+        "close": "Chiudi"
+      },
+      "add": {
+        "amount": {
+          "currency": "Valuta: {name}. Cambia"
+        },
+        "with": {
+          "label": "Con",
+          "value": "{name} · fuori dai gruppi"
+        }
+      },
+      "expense": {
+        "tot": {
+          "paid": "Pagato: {amount}"
+        },
+        "kv": {
+          "paid": "Importo pagato",
+          "conv": "In {cur}",
+          "rate": "Cambio",
+          "src": "Fonte del cambio"
+        },
+        "src": {
+          "ecb": "BCE, {date}",
+          "ecbLast": "BCE, {date}, l'ultimo giorno lavorativo prima del {exp}",
+          "hand": "Inserito a mano da {name}",
+          "handYou": "Inserito a mano da te"
+        },
+        "handNote": "Cambio BCE di quel giorno: {rate}.",
+        "fixed": "I saldi usano l'importo in {cur}: è stato fissato al salvataggio e non viene più riconvertito.",
+        "with": "Con",
+        "outside": "Fuori dai gruppi"
+      },
+      "group": {
+        "settlesIn": "Si salda in {code}",
+        "pouch": {
+          "in": "Tutto in {cur}, la valuta del gruppo."
+        },
+        "before": {
+          "title": "Da prima, in {cur}",
+          "body": "Aggiunto prima che il gruppo avesse una sola valuta. Non viene convertito: si salda a parte, come prima.",
+          "chip": "da prima"
+        },
+        "det": {
+          "cur": {
+            "label": "Si salda in",
+            "hint": "Tutti vedono e saldano quello che devono in questa valuta. Le spese in altre valute vengono convertite al salvataggio."
+          },
+          "change": "Cambia",
+          "locked": "Si può cambiare quando tutti sono in pari.",
+          "members": "Membri",
+          "split": {
+            "label": "Divisione predefinita",
+            "v": "In parti uguali"
+          },
+          "created": "Creato il"
+        },
+        "pick": {
+          "title": "Si salda in",
+          "sub": "Solo le spese aggiunte da ora in poi vengono convertite nella nuova valuta. Quello che c'è già nel gruppo non cambia.",
+          "save": "Salda in {code}"
+        }
+      },
+      "new_group": {
+        "title": "Crea un gruppo",
+        "name": {
+          "label": "Nome del gruppo",
+          "ph": "Viaggio, casa, squadra…"
+        },
+        "cur": {
+          "label": "Si salda in",
+          "hint": "Tutti vedono e saldano quello che devono in questa valuta. Parte dalla tua valuta principale.",
+          "other": "Le spese in altre valute si convertono al cambio BCE del loro giorno. Si può cambiare più avanti, quando tutti sono in pari."
+        },
+        "create": "Crea il gruppo",
+        "groups": "Gruppi",
+        "new": "Nuovo gruppo"
+      },
+      "settle": {
+        "title": "Salda",
+        "pair": "Da te a {name}",
+        "amount": "Importo",
+        "hint": "Hai pagato in un'altra valuta, magari in contanti durante il viaggio? Sceglila: viene convertita in {cur} al cambio di oggi.",
+        "today": "Cambio di oggi: BCE, {date} (l'ultimo pubblicato)",
+        "settles": "Così saldi quello che devi a {name}.",
+        "leaves": "Restano {amount} da saldare con {name}.",
+        "record": "Registra {amount}",
+        "recordFx": "Registra {orig} ({conv})",
+        "cancel": "Annulla"
+      },
+      "account": {
+        "main": {
+          "label": "Valuta principale",
+          "hint": "I nuovi gruppi partono da questa. Le spese con amici fuori dai gruppi vengono convertite in questa."
+        },
+        "sheet": {
+          "sub": "Cambiarla non tocca i gruppi e i saldi che hai già."
+        }
+      },
+      "activity": {
+        "line": "{orig} → {conv} · cambio inserito a mano da {name}",
+        "lineYou": "{orig} → {conv} · cambio inserito a mano da te"
+      }
+    },
+    "feedback": {
+      "title": "I tuoi messaggi",
+      "lead": "Quello che hai inviato con Invia feedback, e le risposte.",
+      "new_message": "Nuovo messaggio",
+      "new_reply": "Nuova risposta",
+      "team": "Opossum Split",
+      "you": "Tu",
+      "answer_label": "La tua risposta",
+      "answer_placeholder": "Scrivi una risposta",
+      "send": "Invia",
+      "empty": "Ancora nessun messaggio.",
+      "empty_hint": "Idee, problemi, domande: arrivano a chi fa l'app.",
+      "failed": "Non inviata. Riprova."
+    }
+  }
+}

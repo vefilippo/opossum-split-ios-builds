@@ -1,0 +1,707 @@
+{
+  "activity": {
+    "deleted_expense": "{actor, select, you {Usunąłeś(-ęłaś) wydatek <expense/>} other {<name/> usunął(-ęła) wydatek <expense/>}}",
+    "paid_for": "{actor, select, you {Zapłaciłeś(-aś) za <expense/>} other {<name/> zapłacił(a) za <expense/>}}",
+    "settled_up": "{actor, select, you {Rozliczyłeś(-aś) się} other {<name/> rozliczył(a) się}}",
+    "settled_up_in": "{actor, select, you {Rozliczyłeś(-aś) się w grupie <group/>} other {<name/> rozliczył(a) się w grupie <group/>}}",
+    "payers_two_paid_for": "{actor, select, you {Ty i <name/> zapłaciliście za <expense/>} other {<name/> i <other/> zapłacili za <expense/>}}",
+    "payers_many_paid_for": "{actor, select, you {Ty i {count, plural, one {# inna osoba} few {# inne osoby} many {# innych osób} other {# innej osoby}} zapłaciliście za <expense/>} other {<name/> i {count, plural, one {# inna osoba} few {# inne osoby} many {# innych osób} other {# innej osoby}} zapłacili za <expense/>}}"
+  },
+  "add": {
+    "add_more_friends": "Dodaj więcej znajomych",
+    "add_to_opossum_split": "Dodaj do Opossum Split",
+    "all_currencies": "Wszystkie waluty",
+    "default_split_added_equal": "{count, plural, one {{names} nie ma jeszcze w domyślnym podziale i ta osoba jest uwzględniana po równo.} other {{names} nie ma jeszcze w domyślnym podziale i te osoby są uwzględniane po równo.}}",
+    "default_split_added_share": "{count, plural, one {{names} nie ma jeszcze w domyślnym podziale i ta osoba otrzymuje 1 udział.} other {{names} nie ma jeszcze w domyślnym podziale i każda z tych osób otrzymuje 1 udział.}}",
+    "default_split_outdated": "Domyślny podział trzeba zaktualizować dla obecnych członków, więc na razie wydatek jest dzielony równo.",
+    "default_split_used": "Używany jest domyślny podział grupy.",
+    "empty_image_alt": "pusty obraz",
+    "form_error": "Nie udało się wczytać formularza wydatku.",
+    "invite_disabled": "Uwaga: wysyłanie zaproszeń jest na razie wyłączone z powodu spamu",
+    "invite_failed": "Nie udało się zaprosić znajomego",
+    "invite_warning": "Uwaga: nie używaj „wyślij zaproszenie”, jeśli adres e-mail jest nieprawidłowy, tylko „Dodaj do Opossum Split”. Twoje konto zostanie zablokowane, jeśli ta funkcja będzie nadużywana",
+    "no_currency": "Nie znaleziono waluty.",
+    "recent": "Ostatnie",
+    "search_currency": "Szukaj waluty",
+    "send_invite": "Wyślij zaproszenie",
+    "split_waiting": "Zaproszenie wciąż oczekuje. Sprawdź podział, gdy się zakończy.",
+    "add_group_member": "Dodaj kogoś z grupy"
+  },
+  "ads": {
+    "keeps_free": "Dzięki temu Opossum Split jest darmowe",
+    "sponsored": "Sponsorowane"
+  },
+  "app_download": {
+    "dismiss": "Zamknij",
+    "drawer_description": "Pobierz aplikację Opossum Split na iPhone'a lub Androida.",
+    "get_app": "Pobierz aplikację",
+    "get_phone_app": "Pobierz aplikację na telefon:"
+  },
+  "auth": {
+    "account_deleted": "Twoje konto zostało usunięte.",
+    "code_invalid": "Ten kod jest nieprawidłowy lub wygasł. Poproś o nowy.",
+    "otp_sent": "Wysłaliśmy e-mail z kodem. Sprawdź skrzynkę odbiorczą",
+    "rate_limited": "Zbyt wiele prób. Spróbuj ponownie za {count, plural, one {# minutę} few {# minuty} many {# minut} other {# minuty}}."
+  },
+  "delete_account": {
+    "balances_footer": "Te salda pozostaną u Twoich znajomych. Może najpierw warto się rozliczyć.",
+    "code_hint": "Wyślemy kod na adres {email}, aby to potwierdzić.",
+    "code_hint_no_email": "Wyślemy Ci kod e-mailem, aby to potwierdzić.",
+    "code_resent": "Wysłaliśmy Ci nowy kod",
+    "code_sent": "Wpisz kod wysłany na adres {email}, aby usunąć konto.",
+    "code_title": "Sprawdź pocztę",
+    "enter_code": "Wpisz kod składający się z {length} znaków",
+    "group_archived": "Zostanie zarchiwizowana",
+    "group_next_owner": "Przejdzie do: {name}",
+    "groups": "Grupy utworzone przez Ciebie",
+    "groups_footer": "Grupy przejdą na innego członka, a te, w których jesteś sam(a), zostaną zarchiwizowane. Pozostaniesz w grupach, w których masz jeszcze saldo, aby można było je rozliczyć.",
+    "permanent": "Tej operacji nie można cofnąć.",
+    "removed": "Twoje imię i adres e-mail zostaną usunięte, a Ty zostaniesz wylogowany(-a) na wszystkich urządzeniach.",
+    "resend_code": "Wyślij kod ponownie",
+    "resend_code_in": "Wyślij kod ponownie za {time}",
+    "shared": "Wspólne wydatki pozostaną dla innych jako „Usunięty użytkownik”.",
+    "too_many_attempts": "Zbyt wiele prób. Spróbuj ponownie za {time}."
+  },
+  "errors": {
+    "amount_too_large": "Ta kwota jest za duża. Kwoty i salda mogą wynosić maksymalnie {max}.",
+    "decimals": "Użyj najwyżej 2 miejsc po przecinku.",
+    "give_one_share": "Daj udział co najmniej jednemu członkowi.",
+    "include_one_member": "Uwzględnij co najmniej jednego członka.",
+    "include_or_leave_out": "Uwzględnij lub pomiń każdego członka.",
+    "members_changed": "Członkowie grupy się zmienili. Odśwież i spróbuj ponownie.",
+    "percentage_sum": "Procenty muszą sumować się do 100%.",
+    "share_range": "Użyj wartości od 0 do 1 000 000.",
+    "paid_sum": "Zapłacone kwoty muszą dać razem kwotę wydatku",
+    "repeating_one_payer": "Wydatki cykliczne mogą na razie mieć tylko jednego płacącego",
+    "fx_target_changed": "Waluta, na którą przeliczany jest ten wydatek, zmieniła się. Odśwież stronę i sprawdź kurs.",
+    "fx_target_changed_payment": "Waluta, na którą przeliczana jest ta płatność, zmieniła się. Odśwież stronę i sprawdź kurs."
+  },
+  "expense": {
+    "delete_failed": "Nie udało się usunąć wydatku",
+    "nothing": "Nic",
+    "user_gets_back": "{name} odzyskuje {amount}",
+    "you_get_back": "Odzyskujesz {amount}",
+    "payers_two": "{actor, select, you {Ty i {name} płacicie {amount}} other {{name} i {other} płacą {amount}}}",
+    "payers_many": "{actor, select, you {Ty i {count, plural, one {# inna osoba} few {# inne osoby} many {# innych osób} other {# innej osoby}} płacicie {amount}} other {{name} i {count, plural, one {# inna osoba} few {# inne osoby} many {# innych osób} other {# innej osoby}} płacą {amount}}}",
+    "added_via_api": "Dodano przez API",
+    "added_via_app": "Dodano przez {name}",
+    "split_types": {
+      "ADJUSTMENT": "Podziel z korektą",
+      "EXACT": "Podziel dokładnymi kwotami",
+      "PERCENTAGE": "Podziel procentowo",
+      "SHARE": "Podziel według udziałów"
+    }
+  },
+  "feedback": {
+    "too_long": "Opinia może mieć maksymalnie 5000 znaków"
+  },
+  "friend": {
+    "in_group": "w grupie {group}",
+    "you_lent": "Pożyczyłeś(-aś)"
+  },
+  "group": {
+    "archive": "Archiwizuj",
+    "archive_confirm": "Zarchiwizowane grupy są ukryte na twojej liście. Możesz je przywrócić w dowolnym momencie. Salda się nie zmieniają.",
+    "archive_confirm_title": "Zarchiwizować tę grupę?",
+    "archive_group": "Archiwizuj grupę",
+    "archived_notice": "Ta grupa jest zarchiwizowana. Przywróć ją z archiwum, aby dodawać lub zmieniać wydatki.",
+    "cannot_archive": "Nie można zarchiwizować grupy, dopóki wszyscy się nie rozliczą",
+    "change_default_split": "Zmień domyślny podział",
+    "default_split_description": "Nowe wydatki w grupie {name} zaczynają się od tego podziału. Nadal można go zmienić w każdym wydatku.",
+    "default_split_equally": "Po równo między: {names}",
+    "default_split_none": "Brak, nowe wydatki są dzielone po równo",
+    "default_split_set_by": "Ustawione przez: {name}",
+    "empty_alt": "Pusto",
+    "include_member": "Uwzględnij: {name}",
+    "invite_title": "Dołącz do grupy {name} w Opossum Split",
+    "member_percentage": "Procent: {name}",
+    "member_shares": "Udziały: {name}",
+    "remove_default_split": "Usuń domyślny podział",
+    "set_default_split": "Ustaw domyślny podział",
+    "share_count": "{count, plural, one {# udział} few {# udziały} many {# udziałów} other {# udziału}}",
+    "unarchive": "Przywróć z archiwum",
+    "unarchive_group": "Przywróć grupę z archiwum"
+  },
+  "groups": {
+    "archived_groups": "Zarchiwizowane grupy",
+    "currency": "Waluta",
+    "currency_hint": "Nowe wydatki w tej grupie domyślnie używają tej waluty.",
+    "you_lent": "pożyczyłeś(-aś)"
+  },
+  "import": {
+    "friends": "Znajomi ({count})",
+    "groups": "Grupy ({count})",
+    "members": "{count, plural, one {# członek} few {# członków} many {# członków} other {# członka}}"
+  },
+  "language": {
+    "browser": "Język przeglądarki",
+    "search": "Szukaj języków"
+  },
+  "recurrence": {
+    "dont_repeat": "Nie powtarzaj",
+    "every_day": "Codziennie",
+    "every_month_on": "Co miesiąc, {day}. dnia",
+    "every_week_on": "Co tydzień: {weekday}",
+    "every_year_on": "Co roku: {date}",
+    "group_none": "Brak. Użyj opcji Powtarzaj przy dodawaniu wydatku.",
+    "group_title": "Wydatki cykliczne",
+    "last_day_of_month": "Ostatniego dnia każdego miesiąca",
+    "next_on": "Następny: {date}",
+    "pause": "Wstrzymaj",
+    "paused": "Wstrzymane",
+    "repeat": "Powtarzaj",
+    "repeats": "Powtarza się",
+    "resume": "Wznów",
+    "resumed": "Wznowione",
+    "short": {
+      "LAST_DAY_OF_MONTH": "Koniec miesiąca"
+    },
+    "status_reason": "{status}: {reason}",
+    "stop_description": "Nie będą dodawane kolejne wydatki. Już dodane pozostaną.",
+    "stop_repeating": "Zatrzymaj powtarzanie",
+    "stop_title": "Zatrzymać powtarzanie?",
+    "stopped": "Zatrzymane",
+    "stopped_repeating": "Powtarzanie zatrzymane"
+  },
+  "settle": {
+    "all_balances": "Wszystkie salda",
+    "all_balances_hint": "Spłata całości rozlicza też wszystkie grupy",
+    "archived_group_hint": "Ta grupa jest zarchiwizowana",
+    "changed_currency": "Salda się zmieniły. Wybierz ponownie, co chcesz rozliczyć.",
+    "changed_destination": "Salda się zmieniły. Wybierz ponownie, na co jest ta płatność.",
+    "changed_member": "Salda się zmieniły. Wybierz ponownie, z kim chcesz się rozliczyć.",
+    "destination_title": "Na co jest ta płatność?",
+    "group_settled": "W tej grupie wszystko jest rozliczone",
+    "group_title": "Rozlicz w tej grupie",
+    "group_you_left": "Grupa, z której wyszedłeś(-aś)",
+    "left_group_hint": "Już nie w tej grupie",
+    "left_member": "Osoba, która opuściła grupę",
+    "left_member_hint": "Rozlicz się z tą osobą na jej stronie znajomego",
+    "outside_groups": "Poza grupami: {amount}",
+    "payment_date": "Data płatności",
+    "settled": "rozliczone",
+    "settled_in_groups": "Rozliczone ogółem, otwarte w grupach",
+    "you_get_amount": "odzyskujesz {amount}"
+  },
+  "share": {
+    "no_balance": "Brak salda",
+    "lent": "Pożyczyłeś(-aś)"
+  },
+  "split": {
+    "invite_pending": "Zaproszenie oczekuje",
+    "per_person": "{amount} na osobę",
+    "remaining_amount": "Pozostało {amount}",
+    "remaining_percentage": "Pozostało {percentage}%",
+    "remaining_to_split_equally": "Pozostało do równego podziału: {amount}",
+    "total_shares": "Łącznie udziałów: {shares}",
+    "you": "Ciebie",
+    "multiple_people": "Kilka osób",
+    "who_paid": "Kto zapłacił?",
+    "done": "Gotowe",
+    "payers_count": "{count, plural, one {# osoba} few {# osoby} many {# osób} other {# osoby}}",
+    "payers_total": "Razem {amount}",
+    "amount_over": "{amount} za dużo",
+    "payers_mismatch": "Zapłacone kwoty dają razem {paid}, a nie {total}. Stuknij, aby poprawić.",
+    "choose_payer": "wybierz",
+    "no_payer": "Wybierz, kto zapłacił, aby zapisać ten wydatek."
+  },
+  "balances": {
+    "you_get": "Odzyskujesz",
+    "you_get_short": "odzyskujesz"
+  },
+  "expense_search": {
+    "no_matches": "Żadne wydatki nie pasują do wyszukiwania",
+    "settlements": "Rozliczenia"
+  },
+  "account": {
+    "api_access": "API i AI"
+  },
+  "api_access": {
+    "title": "API i AI",
+    "intro": "Połącz asystentów AI, takich jak Claude lub ChatGPT, albo własne skrypty ze swoim kontem Opossum Split.",
+    "mcp_title": "Serwer MCP",
+    "mcp_hint": "Dodaj ten adres URL do asystenta AI obsługującego MCP. Poprosi Cię o zalogowanie się albo podasz mu klucz API.",
+    "docs_link": "Jak się połączyć i korzystać z API",
+    "keys_title": "Klucze API",
+    "keys_hint": "Dla skryptów i asystentów, które przyjmują klucz. Każdy klucz działa w Twoim imieniu.",
+    "keys_empty": "Nie masz jeszcze kluczy API.",
+    "create_key": "Utwórz klucz API",
+    "create": "Utwórz",
+    "key": "Klucz API",
+    "key_name": "Nazwa",
+    "key_name_placeholder": "np. Claude Code na moim laptopie",
+    "name_required": "Nadaj kluczowi nazwę",
+    "access": "Dostęp",
+    "read_only": "Tylko odczyt",
+    "read_only_hint": "Przeglądanie sald, grup i wydatków",
+    "read_write": "Odczyt i zapis",
+    "read_write_hint": "Również dodawanie, zmienianie i usuwanie wydatków oraz zapisywanie rozliczeń",
+    "created_title": "Skopiuj klucz",
+    "created_hint": "Skopiuj go teraz: nie zobaczysz go ponownie. Zachowaj go w tajemnicy, każdy, kto go ma, może korzystać z Twojego konta.",
+    "copy": "Kopiuj",
+    "done": "Gotowe",
+    "create_failed": "Nie udało się utworzyć klucza",
+    "last_used": "Ostatnio użyty {date}",
+    "never_used": "Nigdy nieużyty",
+    "revoke": "Unieważnij",
+    "revoke_title": "Unieważnić ten klucz?",
+    "revoke_description": "Wszystko, co używa klucza {name}, natychmiast przestanie działać. Tej operacji nie można cofnąć.",
+    "revoked": "Klucz unieważniony",
+    "apps_title": "Połączone aplikacje",
+    "apps_hint": "Aplikacje, którym po zalogowaniu pozwoliłeś korzystać z konta, np. Claude lub ChatGPT.",
+    "apps_empty": "Brak połączonych aplikacji.",
+    "disconnect": "Odłącz",
+    "disconnect_title": "Odłączyć {name}?",
+    "disconnect_description": "Aplikacja natychmiast straci dostęp. Możesz ją później połączyć ponownie.",
+    "disconnected": "Aplikacja odłączona"
+  },
+  "whats_new": {
+    "title": "Co nowego",
+    "unseen": "Nowe aktualizacje",
+    "try_it": "Wypróbuj",
+    "tag_new": "Nowość",
+    "tag_improved": "Ulepszone",
+    "tag_fixed": "Naprawione",
+    "also_new": "Również nowe",
+    "see_all": "Zobacz wszystkie aktualizacje"
+  },
+  "money": {
+    "owes_you": "jest ci winien",
+    "youre_owed": "masz do odebrania",
+    "you_owe": "jesteś winien",
+    "owes_you_named": "{name} jest ci winien",
+    "you_owe_named": "jesteś winien: {name}",
+    "gets_back": "dostaje zwrot",
+    "owes": "jest winien",
+    "settled": "rozliczone",
+    "not_involved": "nie uczestniczysz"
+  },
+  "app": {
+    "more_actions": "Więcej działań",
+    "balances": {
+      "total": "Łącznie, w {currency}",
+      "from_people": "{count, plural, one {od # osoby} few {od # osób} many {od # osób} other {od # osoby}}",
+      "to_people": "{count, plural, one {dla # osoby} few {dla # osób} many {dla # osób} other {dla # osoby}}",
+      "other_currencies": "W innych walutach",
+      "other_note": "Każda waluta liczy się osobno. Nic nie jest przeliczane.",
+      "settle": "Rozlicz",
+      "invite": "Zaproś znajomego",
+      "people": "Osoba po osobie",
+      "empty_title": "Jeszcze nic tu nie ma.",
+      "empty_body": "Dodaj pierwszy wydatek, a ja to policzę.",
+      "empty_add": "Dodaj pierwszy wydatek",
+      "empty_group": "Utwórz grupę"
+    },
+    "back": "Wstecz",
+    "friend": {
+      "between": "Między tobą a {name}",
+      "list_title": "Wydatki z {name}",
+      "export": "Eksportuj wydatki",
+      "delete": "Usuń znajomego",
+      "delete_hint": "Tylko gdy jesteście rozliczeni."
+    },
+    "row": {
+      "paid": "{payer} zapłacił(a) {amount}",
+      "you_paid": "Zapłaciłeś(-aś) {amount}",
+      "payment": "Płatność",
+      "payment_meta": "{from} zapłacił(a) {to}",
+      "you": "Ty",
+      "paid_you": "{from} zapłacił(a) tobie",
+      "you_paid_person": "Zapłaciłeś(-aś) {to}"
+    },
+    "groups": {
+      "new": "Nowa grupa",
+      "section_open": "Z otwartymi saldami",
+      "section_settled": "Rozliczone",
+      "all_square": "Wszyscy rozliczeni",
+      "people": "{count, plural, one {# osoba} few {# osoby} many {# osób} other {# osoby}}",
+      "last_expense": "ostatni wydatek {date}",
+      "empty_title": "Jeszcze brak grup",
+      "empty_body": "Utwórz ją na wyjazd, mieszkanie albo kolację, a potem zaproś resztę.",
+      "empty_join": "Masz link z zaproszeniem od znajomego? Otwórz go i jesteś w grupie.",
+      "you_square": "Jesteś rozliczony(-a)"
+    },
+    "group": {
+      "spent": "łącznie wydano {amount}",
+      "invite": "Zaproś",
+      "pouch_title": "Sakiewka",
+      "pouch_sub": "Kto dostaje zwrot, a kto jest winien, w tej grupie.",
+      "pouch_yours": "Twoja część",
+      "settle": "Rozlicz grupę",
+      "list_title": "Wydatki",
+      "pay_meta": "Od {from} dla {to}",
+      "pay_you": "ciebie",
+      "settled_title": "Wszyscy rozliczeni.",
+      "settled_body": "Nikt nikomu nic nie jest winien. Do następnej kolacji.",
+      "stamp_alt": "ROZLICZONE",
+      "menu_info": "Szczegóły grupy",
+      "menu_members": "Dodaj osoby",
+      "menu_link": "Kopiuj link z zaproszeniem",
+      "link_copied": "Link skopiowany.",
+      "menu_leave": "Opuść grupę",
+      "leave_hint": "Tylko gdy twoja część jest rozliczona.",
+      "archive_hint": "Tylko gdy wszyscy są rozliczeni."
+    },
+    "filter": "Filtruj",
+    "add": {
+      "remove_group": "Usuń grupę",
+      "remove_person": "Usuń {name}",
+      "group_locked": "Podczas edycji nie można zmienić grupy",
+      "for_you": "Dla ciebie",
+      "own_share": "W całości twoje: nikt nic nie jest winien.",
+      "type_amount": "Wpisz kwotę, aby zobaczyć, kto ile jest winien."
+    },
+    "expense": {
+      "title": "Wydatek",
+      "edit": "Edytuj",
+      "total": "Razem",
+      "not_in": "Nie uczestniczysz w tym wydatku.",
+      "settle_with": "Rozlicz się z {name}",
+      "details": "Szczegóły",
+      "date": "Data",
+      "group": "Grupa",
+      "category": "Kategoria",
+      "receipt": "Paragon",
+      "delete": "Usuń wydatek",
+      "delete_hint": "Salda wszystkich zostaną przeliczone."
+    },
+    "error": {
+      "title": "Nie udało się wczytać tej strony.",
+      "body": "Twoje dane są bezpieczne. Sprawdź połączenie i spróbuj ponownie.",
+      "retry": "Spróbuj ponownie"
+    },
+    "join": {
+      "eyebrow": "Zaproszenie do grupy",
+      "title": "Dołączyć do {group}?",
+      "members": "{count, plural, one {Jest w niej 1 osoba: {names}.} few {Są w niej # osoby: {names}.} other {Jest w niej # osób: {names}.}}",
+      "empty": "Na razie nie ma nikogo więcej.",
+      "what": "Po dołączeniu zobaczysz wydatki grupy, a inni będą mogli dodawać cię do wydatków.",
+      "go": "Dołącz do grupy",
+      "not_now": "Nie teraz",
+      "joined": "Jesteś w {group}.",
+      "failed": "Nie udało się dołączyć. Spróbuj ponownie.",
+      "already_title": "Już jesteś w {group}",
+      "already_body": "Nic do zrobienia: grupa jest już na twojej liście.",
+      "already_go": "Otwórz grupę",
+      "bad_title": "Ten link z zaproszeniem nie działa",
+      "bad_body": "Grupa mogła zostać usunięta albo link skopiowano tylko częściowo. Poproś nadawcę o nowy.",
+      "archived_title": "{group} jest zarchiwizowana",
+      "archived_body": "Zarchiwizowana grupa nie przyjmuje nowych członków ani wydatków. Zapytaj członka, czy ją otworzyć.",
+      "to_groups": "Przejdź do grup"
+    },
+    "activity": {
+      "intro": "Wszystko, co cię dotyczy, według daty wydatku.",
+      "you_paid": "Zapłaciłeś(-aś) {amount}",
+      "paid": "{name} zapłacił(a) {amount}",
+      "several_paid": "Kilka osób zapłaciło {amount}",
+      "added_late": "dodano {date}",
+      "deleted_by": "{name} usunął(-ęła) {date}",
+      "you_deleted": "Usunąłeś(-ęłaś) {date}",
+      "refund_meta": "Zwrot · razem {amount}",
+      "paid_you": "{name} zapłacił(a) ci",
+      "you_paid_person": "Zapłaciłeś(-aś) {name}",
+      "payment": "Płatność",
+      "outside": "Poza grupami",
+      "deleted": "Usunięto",
+      "today": "Dzisiaj",
+      "yesterday": "Wczoraj",
+      "repeats": "Powtarza się",
+      "side_title": "Jak stoisz",
+      "side_body": "Aktywność pokazuje, co się stało. Salda pokazują, jak stoisz.",
+      "side_open": "Otwórz salda",
+      "empty_title": "Jeszcze nic się nie wydarzyło.",
+      "empty_body": "Dodaj wydatek albo dołącz do grupy, a ja zapiszę tu wszystko, dzień po dniu.",
+      "empty_add": "Dodaj wydatek",
+      "error_title": "Nie udało się wczytać aktywności.",
+      "more": "Pokaż starsze"
+    },
+    "loading": "Wczytywanie…",
+    "account": {
+      "sec_app": "Aplikacja",
+      "sec_data": "Twoje dane",
+      "sec_help": "Pomoc i informacje prawne",
+      "new_badge": "Nowe",
+      "notifications": "Powiadomienia",
+      "notifications_on": "Włączone na tym urządzeniu",
+      "notifications_off": "Wyłączone",
+      "get_app": "Pobierz aplikację na telefon",
+      "download_hint": "Plik JSON ze wszystkim z twojego konta.",
+      "api": "API i asystenci AI",
+      "privacy": "Polityka prywatności",
+      "terms": "Warunki korzystania",
+      "version": "Wersja {version}",
+      "currency_note": "Waluta główna: pojawi się wraz z obsługą wielu walut.",
+      "edit_name": "Edytuj imię",
+      "sign_out": "Wyloguj się",
+      "delete": "Usuń konto",
+      "delete_hint": "Usuwa imię i e-mail. Wspólne wydatki zostają dla innych."
+    },
+    "api": {
+      "created_title": "Skopiuj klucz teraz",
+      "created_body": "Jest pokazywany tylko teraz. Kto go ma, może używać twojego konta, więc przechowuj go bezpiecznie.",
+      "copied_it": "Skopiowałem(-am)",
+      "error_title": "Nie udało się wczytać kluczy i aplikacji."
+    },
+    "delete": {
+      "title": "Usuń konto",
+      "what": "Co się stanie",
+      "bal_title": "Otwarte salda",
+      "bal_body": "Te salda zostaną u znajomych i nie będziesz już mógł(-ogła) ich rozliczyć. Jeśli możesz, rozlicz się wcześniej.",
+      "bal_settle": "Najpierw rozlicz",
+      "bal_none": "Jesteś rozliczony(-a) ze wszystkimi.",
+      "go": "Wyślij mi kod potwierdzający",
+      "go_hint": "Wyślemy go na {email}. Nic nie zostanie usunięte, dopóki go nie wpiszesz.",
+      "code_title": "Wpisz kod",
+      "code_body": "Wysłaliśmy 6-znakowy kod na {email}. Wygaśnie za 15 minut.",
+      "code_go": "Usuń moje konto",
+      "err_code": "Kod jest błędny lub wygasł.",
+      "err_locked": "Zbyt wiele prób. Poproś o nowy kod za {time}.",
+      "send_failed": "Kod nie został wysłany. Spróbuj za chwilę."
+    },
+    "import": {
+      "title": "Import ze Splitwise",
+      "intro": "Przenieś znajomych, wzajemne długi i grupy. Pojedyncze wydatki nie są przenoszone: każde saldo trafia jako jedna kwota.",
+      "step": "Krok {n} z 3",
+      "s1_title": "Wyeksportuj dane ze Splitwise",
+      "s1_body": "Splitwise nie ma własnego eksportu. To darmowe narzędzie, zrobione przez kogoś innego, loguje się do Splitwise i zapisuje plik JSON.",
+      "s1_go": "Otwórz narzędzie eksportu",
+      "s2_title": "Wybierz plik",
+      "s2_pick": "Wybierz plik JSON",
+      "s2_none": "Nie wybrano pliku",
+      "s2_change": "Wybierz inny",
+      "s3_title": "Wybierz, co przenieść",
+      "s3_friends": "Znajomi z saldem ({n})",
+      "s3_groups": "Grupy ({n})",
+      "s3_members": "{n} os.",
+      "s3_new": "nowy tutaj",
+      "s3_new_note": "Osoby oznaczone „nowy tutaj” dostają konto na swój e-mail, by mogły się później zalogować, jak przy dodaniu znajomego. Nikt nie dostaje maila.",
+      "s3_groups_note": "Grupy przychodzą z członkami i bez wydatków.",
+      "go": "{n, plural, one {Importuj 1 element} few {Importuj # elementy} other {Importuj # elementów}}",
+      "working": "Importowanie…",
+      "working_body": "Dodaję znajomych i grupy. Nie zamykaj strony, to potrwa kilka sekund.",
+      "done_title": "Import zakończony",
+      "done_body": "{f} znajomych i {g} grup jest już w Opossum Split.",
+      "done_balances": "Ich salda są w Saldach, każde jako jedna kwota ze Splitwise.",
+      "done_go": "Zobacz salda",
+      "done_again": "Jeśli zaimportujesz ten sam plik ponownie, to, co już jest, zostanie pominięte.",
+      "err_file": "Nie można odczytać tego pliku. Wybierz plik JSON zapisany przez narzędzie eksportu, bez zmian.",
+      "err_server": "Import się nie udał. Nic nie dodano. Spróbuj ponownie."
+    },
+    "people": {
+      "friends": "Znajomi",
+      "groups": "Grupy",
+      "groups_hidden": "Grupy są ukryte, gdy wybierasz osoby pojedynczo: wydatek jest w grupie albo między znajomymi.",
+      "no_match": "Nikt nie nazywa się „{q}”. Wpisz e-mail, aby dodać tę osobę.",
+      "add_title": "Jeszcze nie ma wśród znajomych",
+      "add_go": "Dodaj {email}",
+      "add_invite": "Dodaj i wyślij zaproszenie",
+      "add_hint": "„Dodaj” dodaje bez maila. „Dodaj i wyślij zaproszenie” wysyła też krótki e-mail od ciebie, więc sprawdź adres.",
+      "add_off": "E-maile z zaproszeniem są na razie wyłączone. Możesz i tak dodać osobę: zaloguje się później tym e-mailem.",
+      "add_invalid": "Dokończ e-mail, aby dodać nową osobę.",
+      "error_title": "Nie udało się wczytać znajomych i grup."
+    },
+    "members": {
+      "title": "Dodaj osoby do {group}",
+      "ph": "Imię lub e-mail",
+      "friends": "Znajomi spoza tej grupy",
+      "all_in": "Wszyscy twoi znajomi już są w grupie. Wpisz e-mail, aby dodać nową osobę.",
+      "link": "Ktoś spoza twoich znajomych?",
+      "link_copy": "Skopiuj link z zaproszeniem",
+      "go_zero": "Dodaj osoby",
+      "go": "Dodaj {n} do grupy",
+      "failed": "Nie udało się dodać. Nikt nie został dodany. Spróbuj ponownie."
+    },
+    "fx": {
+      "currency": {
+        "name": {
+          "EUR": "Euro",
+          "GBP": "British pound",
+          "USD": "US dollar",
+          "CHF": "Swiss franc",
+          "JPY": "Japanese yen",
+          "CZK": "Czech koruna",
+          "HUF": "Hungarian forint",
+          "NOK": "Norwegian krone",
+          "THB": "Thai baht",
+          "VND": "Vietnamese dong",
+          "MAD": "Moroccan dirham",
+          "ARS": "Argentine peso"
+        },
+        "pl": {
+          "EUR": "euros",
+          "GBP": "pounds",
+          "USD": "dollars",
+          "CHF": "Swiss francs",
+          "JPY": "yen",
+          "VND": "dong"
+        }
+      },
+      "box": {
+        "in": {
+          "group": "in {cur}, the group's currency",
+          "main": "in {cur}, your main currency"
+        },
+        "src": {
+          "ecb": "ECB rate of {date}",
+          "weekend": "No ECB rate on weekends and holidays: this is the last working day's."
+        },
+        "edit": "Change rate",
+        "loading": "Getting the ECB rate of {date}…",
+        "rate": {
+          "label": "Rate",
+          "hint": "Type the rate you really got, for example the one on your card statement."
+        },
+        "hand": {
+          "mark": "Rate set by hand",
+          "kept": "Kept when the date changed.",
+          "reset": "Use the ECB rate ({rate})"
+        },
+        "date": {
+          "updated": "Rate updated for {date} (it was {old})."
+        },
+        "none": {
+          "title": "The ECB publishes no rate for {code} ({name}).",
+          "body": "Type the rate to convert the amount into {cur}.",
+          "save": "Type the rate to save.",
+          "result": "Type the rate to see who owes what."
+        },
+        "fail": {
+          "title": "Couldn't get the ECB rate.",
+          "body": "Type the rate yourself, or try again.",
+          "retry": "Try again",
+          "save": "Type a rate or try again to save."
+        },
+        "shares": {
+          "in": "Shares in {cur}"
+        }
+      },
+      "picker": {
+        "title": "Currency",
+        "search": "Search currency",
+        "group": "The group's currency",
+        "main": "Your main currency",
+        "recent": "Recent",
+        "all": "All currencies",
+        "tag": {
+          "hand": "rate by hand"
+        },
+        "note": "For currencies marked \"rate by hand\" the ECB publishes no rate: you type it when you add the expense.",
+        "close": "Close"
+      },
+      "add": {
+        "amount": {
+          "currency": "Currency: {name}. Change"
+        },
+        "with": {
+          "label": "With",
+          "value": "{name} · outside groups"
+        }
+      },
+      "expense": {
+        "tot": {
+          "paid": "Paid: {amount}"
+        },
+        "kv": {
+          "paid": "Amount paid",
+          "conv": "In {cur}",
+          "rate": "Rate",
+          "src": "Rate from"
+        },
+        "src": {
+          "ecb": "ECB, {date}",
+          "ecbLast": "ECB, {date}, the last working day before {exp}",
+          "hand": "Set by hand by {name}",
+          "handYou": "Set by hand by you"
+        },
+        "handNote": "ECB rate that day: {rate}.",
+        "fixed": "Balances use the amount in {cur}. It was fixed when the expense was saved and is never converted again.",
+        "with": "With",
+        "outside": "Outside groups"
+      },
+      "group": {
+        "settlesIn": "Settles in {code}",
+        "pouch": {
+          "in": "Everything in {cur}, the group's currency."
+        },
+        "before": {
+          "title": "From before, in {cur}",
+          "body": "Added before the group had one currency. It isn't converted: it's settled on its own, as before.",
+          "chip": "from before"
+        },
+        "det": {
+          "cur": {
+            "label": "Settle in",
+            "hint": "Everyone sees and settles what they owe in this currency. Expenses in other currencies are converted into it when they're saved."
+          },
+          "change": "Change",
+          "locked": "It can be changed once everyone is settled up.",
+          "members": "Members",
+          "split": {
+            "label": "Default split",
+            "v": "Equally"
+          },
+          "created": "Created"
+        },
+        "pick": {
+          "title": "Settle in",
+          "sub": "Only expenses added from now on are converted into the new currency. Nothing already in the group changes.",
+          "save": "Settle in {code}"
+        }
+      },
+      "new_group": {
+        "title": "Create a group",
+        "name": {
+          "label": "Group name",
+          "ph": "Trip, flat, team…"
+        },
+        "cur": {
+          "label": "Settle in",
+          "hint": "Everyone sees and settles what they owe in this currency. It starts as your main currency.",
+          "other": "Expenses in other currencies are converted at the ECB rate of their date. It can be changed later, while everyone is settled up."
+        },
+        "create": "Create group",
+        "groups": "Groups",
+        "new": "New group"
+      },
+      "settle": {
+        "title": "Settle up",
+        "pair": "From you to {name}",
+        "amount": "Amount",
+        "hint": "Paid in another currency, for example in cash on the trip? Pick it: it's converted into {cur} at today's rate.",
+        "today": "Today's rate: ECB, {date} (the latest)",
+        "settles": "This settles what you owe {name}.",
+        "leaves": "{amount} still to settle with {name}.",
+        "record": "Record {amount}",
+        "recordFx": "Record {orig} ({conv})",
+        "cancel": "Cancel"
+      },
+      "account": {
+        "main": {
+          "label": "Main currency",
+          "hint": "New groups start in it. Expenses with friends outside groups are converted into it."
+        },
+        "sheet": {
+          "sub": "Changing it doesn't touch the groups and balances you already have."
+        }
+      },
+      "activity": {
+        "line": "{orig} → {conv} · rate set by hand by {name}",
+        "lineYou": "{orig} → {conv} · rate set by hand by you"
+      }
+    },
+    "feedback": {
+      "title": "Twoje wiadomości",
+      "lead": "To, co wysłałeś(-aś) przez Wyślij opinię, i odpowiedzi.",
+      "new_message": "Nowa wiadomość",
+      "new_reply": "Nowa odpowiedź",
+      "team": "Opossum Split",
+      "you": "Ty",
+      "answer_label": "Twoja odpowiedź",
+      "answer_placeholder": "Napisz odpowiedź",
+      "send": "Wyślij",
+      "empty": "Jeszcze nie ma wiadomości.",
+      "empty_hint": "Pomysły, problemy, pytania: trafiają do ludzi, którzy tworzą aplikację.",
+      "failed": "Nie wysłano. Spróbuj ponownie."
+    }
+  }
+}

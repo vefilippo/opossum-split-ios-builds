@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Opossum surfaces for the home-screen widget (B1 call 23), never the wallpaper's colours -->
+<resources>
+  <color name="widget_surface">#FFFCF7</color>
+  <color name="widget_text">#3B1F3A</color>
+  <color name="widget_muted">#6E5A68</color>
+  <color name="widget_primary">#3B1F3A</color>
+  <color name="widget_on_primary">#FBF4E9</color>
+  <color name="widget_owed">#1E7048</color>
+  <color name="widget_owe">#B23A00</color>
+  <color name="widget_avatar">#F3E8DA</color>
+  <color name="widget_border">#E2D3C3</color>
+</resources>

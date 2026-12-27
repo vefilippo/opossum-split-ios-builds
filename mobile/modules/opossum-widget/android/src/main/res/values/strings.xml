@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Before the server's words arrive, and in the widget picker (B3b). Other languages: English. -->
+<resources>
+  <string name="widget_name">Balances</string>
+  <string name="widget_description">Your balance, who owes what, and a button to add an expense.</string>
+  <string name="widget_total">In total</string>
+  <string name="widget_add">Add expense</string>
+  <string name="widget_add_short">Add</string>
+  <string name="widget_sign_in">Sign in</string>
+  <string name="widget_sign_in_hint">to see your balances</string>
+  <string name="widget_preview_amount">+€42.00</string>
+  <string name="widget_preview_word">you\'re owed</string>
+</resources>

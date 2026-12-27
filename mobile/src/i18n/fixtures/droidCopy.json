@@ -1,0 +1,36 @@
+{
+  "common.app_name": ["Opossum Split", "Opossum Split"],
+  "auth.tagline": [
+    "The friend who always pays you back.",
+    "L'amico che i soldi te li ridà sempre."
+  ],
+  "auth.paste_code": ["Paste code", "Incolla il codice"],
+  "droid.offline_title": [
+    "No signal. I'm playing dead. Your expenses aren't.",
+    "Niente rete: faccio il morto. Le tue spese no."
+  ],
+  "droid.new_group": ["New group", "Nuovo gruppo"],
+  "droid.close": ["Close", "Chiudi"],
+  "droid.done": ["Done", "Fatto"],
+  "droid.share_invite": ["Share the invite link", "Condividi il link d'invito"],
+  "droid.share_text": [
+    "Join {{group}} on Opossum Split: {{url}}",
+    "Entra in {{group}} su Opossum Split: {{url}}"
+  ],
+  "droid.group_actions": ["Group", "Gruppo"],
+  "droid.split_how": ["How to split", "Come dividere"],
+  "droid.split_equal": ["Equally", "In parti uguali"],
+  "droid.split_exact": ["Exact amounts", "Importi esatti"],
+  "droid.split_percent": ["Percentages", "Percentuali"],
+  "droid.split_shares": ["By shares", "A quote"],
+  "droid.split_edit": ["Change who paid and who's in", "Cambia chi ha pagato e chi partecipa"],
+  "droid.date_title": ["Select date", "Seleziona la data"],
+  "droid.date_type": ["Type a date", "Scrivi la data"],
+  "droid.theme": ["Theme", "Tema"],
+  "droid.theme_system": ["Same as the phone", "Come il telefono"],
+  "droid.theme_light": ["Light", "Chiaro"],
+  "droid.theme_dark": ["Dark", "Scuro"],
+  "droid.shortcut_add": ["Add expense", "Aggiungi spesa"],
+  "droid.shortcut_add_to": ["Add to {{name}}", "Aggiungi a {{name}}"],
+  "droid.shortcut_settle": ["Settle up", "Salda"]
+}

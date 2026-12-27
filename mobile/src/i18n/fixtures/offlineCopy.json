@@ -1,0 +1,348 @@
+{
+  "offline.updated_today": ["Updated today at {{time}}", "Aggiornato oggi alle {{time}}"],
+  "offline.updated_on": ["Updated on {{date}} at {{time}}", "Aggiornato il {{date}} alle {{time}}"],
+  "offline.title": ["Waiting to send", "Da inviare"],
+  "offline.waiting": ["{{count}} waiting to send", "{{count}} da inviare"],
+  "offline.waiting_sub": [
+    "On this phone only. Not in the balances yet.",
+    "Per ora solo su questo telefono. Non ancora nei saldi."
+  ],
+  "offline.fix_one": ["1 item needs you", "1 voce da sistemare"],
+  "offline.fix_other": ["{{count}} items need you", "{{count}} voci da sistemare"],
+  "offline.fix_expense": ["1 expense needs you", "1 spesa da sistemare"],
+  "offline.fix_payment": ["1 payment needs you", "1 pagamento da sistemare"],
+  "offline.fix_sub_one": [
+    "It couldn't be saved. Your balances don't include it.",
+    "Non è stata salvata. Nei saldi non c'è."
+  ],
+  "offline.fix_sub_other": [
+    "They couldn't be saved. Your balances don't include them.",
+    "Non sono state salvate. Nei saldi non ci sono."
+  ],
+  "offline.fix_sub_payment": [
+    "It couldn't be saved. Your balances don't include it.",
+    "Non è stato salvato. Nei saldi non c'è."
+  ],
+  "offline.list_offline": [
+    "These are only on this phone. They send themselves when you're back online, and only then count in the balances.",
+    "Sono solo su questo telefono. Partono da sole appena torna la connessione, e solo allora entrano nei saldi."
+  ],
+  "offline.list_online": [
+    "They send themselves, one at a time. Each one counts in the balances once it's saved.",
+    "Partono da sole, una alla volta. Ognuna entra nei saldi solo quando è salvata."
+  ],
+  "offline.list_empty": [
+    "Nothing waiting. Everything has been sent.",
+    "Niente da inviare: è partito tutto."
+  ],
+  "offline.section_fix": ["To fix", "Da sistemare"],
+  "offline.section_queue": ["Next", "In coda"],
+  "offline.state.waiting": ["Waiting", "In attesa"],
+  "offline.state.sending": ["Sending…", "Invio in corso…"],
+  "offline.state.unconfirmed": ["Checking", "Da verificare"],
+  "offline.state.refused": ["Not saved", "Non salvata"],
+  "offline.state.refused_payment": ["Not saved", "Non salvato"],
+  "offline.rate_later": ["rate added when it's sent", "cambio aggiunto all'invio"],
+  "offline.with_photo": ["with photo", "con foto"],
+  "offline.payment_to": ["Payment to {{name}}", "Pagamento a {{name}}"],
+  "offline.payment_from": ["Payment from {{name}}", "Pagamento da {{name}}"],
+  "offline.edit": ["Edit", "Modifica"],
+  "offline.delete": ["Delete", "Elimina"],
+  "offline.retry": ["Try again", "Riprova"],
+  "offline.remove_photo": ["Send without the photo", "Invia senza foto"],
+  "offline.close": ["Close", "Chiudi"],
+  "offline.sheet_waiting": [
+    "Nobody else has seen this yet. You can still change or delete it.",
+    "Non l'ha ancora vista nessuno. Puoi ancora modificarla o eliminarla."
+  ],
+  "offline.sheet_waiting_payment": [
+    "Nobody else has seen this yet. You can still change or delete it.",
+    "Non l'ha ancora visto nessuno. Puoi ancora modificarlo o eliminarlo."
+  ],
+  "offline.sheet_sending": ["It's being sent now.", "La stiamo inviando adesso."],
+  "offline.sheet_sending_payment": ["It's being sent now.", "Lo stiamo inviando adesso."],
+  "offline.sheet_check_title": ["It may already be saved", "Forse è già stata salvata"],
+  "offline.sheet_check_title_payment": ["It may already be saved", "Forse è già stato salvato"],
+  "offline.sheet_check": [
+    "It was sent, but no answer came back. The app checks again by itself, and it won't be added twice. Until then it can't be changed or deleted.",
+    "È partita, ma non è arrivata nessuna risposta. L'app ricontrolla da sola, e non verrà aggiunta due volte. Fino ad allora non si può modificare né eliminare."
+  ],
+  "offline.sheet_check_payment": [
+    "It was sent, but no answer came back. The app checks again by itself, and it won't be added twice. Until then it can't be changed or deleted.",
+    "È partito, ma non è arrivata nessuna risposta. L'app ricontrolla da sola, e non verrà aggiunto due volte. Fino ad allora non si può modificare né eliminare."
+  ],
+  "offline.refused.not_member.title": [
+    "You're no longer in {{group}}",
+    "Non fai più parte di {{group}}"
+  ],
+  "offline.refused.not_member.body": [
+    "So this expense couldn't be saved. Choose another group or person, or delete it.",
+    "Per questo la spesa non è stata salvata. Scegli un altro gruppo o un'altra persona, oppure eliminala."
+  ],
+  "offline.refused.not_member.body_payment": [
+    "So this payment couldn't be saved. You can delete it.",
+    "Per questo il pagamento non è stato salvato. Puoi eliminarlo."
+  ],
+  "offline.refused.archived.title": ["{{group}} is archived", "{{group}} è archiviato"],
+  "offline.refused.archived.body": [
+    "Nothing can be added to an archived group. Restore it and try again, or choose another group.",
+    "In un gruppo archiviato non si può aggiungere nulla. Ripristinalo e riprova, oppure scegli un altro gruppo."
+  ],
+  "offline.refused.archived.body_payment": [
+    "Nothing can be added to an archived group. Restore it and try again, or delete the payment.",
+    "In un gruppo archiviato non si può aggiungere nulla. Ripristinalo e riprova, oppure elimina il pagamento."
+  ],
+  "offline.refused.people_changed.title": [
+    "Someone here has left the group",
+    "Qualcuno non fa più parte del gruppo"
+  ],
+  "offline.refused.people_changed.body": [
+    "Edit the expense and choose who's in it again.",
+    "Modifica la spesa e scegli di nuovo chi partecipa."
+  ],
+  "offline.refused.people_changed.body_payment": [
+    "A payment can only be recorded between people in the group. You can delete it.",
+    "Un pagamento si registra solo tra persone del gruppo. Puoi eliminarlo."
+  ],
+  "offline.refused.currency_changed.title": ["The currency has changed", "La valuta è cambiata"],
+  "offline.refused.currency_changed.body": [
+    "It's now converted into another currency than when you saved it. Open it, check the amount and the rate, and save it again.",
+    "Ora si converte in una valuta diversa da quando l'hai salvata. Aprila, controlla importo e cambio e salvala di nuovo."
+  ],
+  "offline.refused.currency_changed.body_payment": [
+    "It's now converted into another currency than when you saved it. Open it, check the amount and the rate, and save it again.",
+    "Ora si converte in una valuta diversa da quando l'hai salvato. Aprilo, controlla importo e cambio e salvalo di nuovo."
+  ],
+  "offline.refused.rate_needed.title": ["It needs an exchange rate", "Serve il cambio"],
+  "offline.refused.rate_needed.body": [
+    "The ECB has no rate for this currency. Open the expense and type one.",
+    "La BCE non pubblica il cambio di questa valuta. Apri la spesa e inseriscilo tu."
+  ],
+  "offline.refused.rate_needed.body_payment": [
+    "The ECB has no rate for this currency. Open the payment and type one.",
+    "La BCE non pubblica il cambio di questa valuta. Apri il pagamento e inseriscilo tu."
+  ],
+  "offline.refused.photo.title": ["The photo couldn't be sent", "La foto non è partita"],
+  "offline.refused.photo.body": [
+    "The expense hasn't been saved. Try again, or send it without the photo.",
+    "La spesa non è stata salvata. Riprova, oppure inviala senza foto."
+  ],
+  "offline.refused.other.title": ["It couldn't be saved", "Non è stata salvata"],
+  "offline.refused.other.title_payment": ["It couldn't be saved", "Non è stato salvato"],
+  "offline.refused.other.body": [
+    "Open it and check the details, then save it again. Or delete it.",
+    "Aprila, controlla i dati e salvala di nuovo. Oppure eliminala."
+  ],
+  "offline.refused.other.body_payment": [
+    "Open it and check the details, then save it again. Or delete it.",
+    "Aprilo, controlla i dati e salvalo di nuovo. Oppure eliminalo."
+  ],
+  "offline.row_group": ["Group", "Gruppo"],
+  "offline.row_person": ["With", "Con"],
+  "offline.row_date": ["Date", "Data"],
+  "offline.row_paid": ["Paid by", "Ha pagato"],
+  "offline.row_split": ["Split", "Divisione"],
+  "offline.row_photo": ["Receipt", "Scontrino"],
+  "offline.photo_value": ["1 photo, sent with the expense", "1 foto, parte con la spesa"],
+  "offline.note_expense": [
+    "No connection. Save it anyway: it sends itself when you're back online.",
+    "Sei senza connessione. Salvala lo stesso: parte da sola appena torni online."
+  ],
+  "offline.note_payment": [
+    "No connection. Save it anyway: it sends itself when you're back online.",
+    "Sei senza connessione. Salvalo lo stesso: parte da solo appena torni online."
+  ],
+  "offline.fx_title": ["Converted when it's sent", "Si converte all'invio"],
+  "offline.fx_body": [
+    "At the ECB rate for {{date}}. Shares stay in {{cur}} until then.",
+    "Al cambio BCE del {{date}}. Fino ad allora le quote restano in {{cur}}."
+  ],
+  "offline.fx_body_payment": ["At the ECB rate for {{date}}.", "Al cambio BCE del {{date}}."],
+  "offline.fx_type": ["Type a rate", "Inserisci il cambio"],
+  "offline.saved_here": [
+    "Saved on this phone, waiting to send",
+    "Salvata sul telefono, da inviare"
+  ],
+  "offline.saved_here_payment": [
+    "Saved on this phone, waiting to send",
+    "Salvato sul telefono, da inviare"
+  ],
+  "offline.view": ["View", "Vedi"],
+  "offline.settle_updated_today": [
+    "Based on balances from today at {{time}}.",
+    "In base ai saldi di oggi alle {{time}}."
+  ],
+  "offline.settle_updated_on": [
+    "Based on balances from {{date}} at {{time}}.",
+    "In base ai saldi del {{date}} alle {{time}}."
+  ],
+  "offline.settle_waiting_to": [
+    "A payment to {{name}} is already waiting",
+    "C'è già un pagamento a {{name}} da inviare"
+  ],
+  "offline.settle_waiting_from": [
+    "A payment from {{name}} is already waiting",
+    "C'è già un pagamento da {{name}} da inviare"
+  ],
+  "offline.settle_waiting_today": [
+    "{{amount}}, recorded today. The balance below doesn't include it.",
+    "{{amount}}, registrato oggi. Il saldo qui sotto non ne tiene conto."
+  ],
+  "offline.settle_waiting_on": [
+    "{{amount}}, recorded on {{date}}. The balance below doesn't include it.",
+    "{{amount}}, registrato il {{date}}. Il saldo qui sotto non ne tiene conto."
+  ],
+  "offline.needs_connection": ["Needs a connection", "Serve la connessione"],
+  "offline.needs_connection_expense": [
+    "You need a connection to edit or delete an expense.",
+    "Per modificare o eliminare una spesa serve la connessione."
+  ],
+  "offline.needs_connection_invite": [
+    "You need a connection to invite someone new.",
+    "Per invitare una persona nuova serve la connessione."
+  ],
+  "offline.not_here_title": ["Not on this phone yet", "Non è ancora su questo telefono"],
+  "offline.not_here": [
+    "Open this page once with a connection and you'll find it here offline too.",
+    "Apri questa pagina una volta con la connessione e la ritrovi qui anche offline."
+  ],
+  "offline.not_here_expense": [
+    "Open this expense once with a connection and you'll find it here offline too.",
+    "Apri questa spesa una volta con la connessione e la ritrovi qui anche offline."
+  ],
+  "offline.damaged_title": [
+    "Some unsent items couldn't be read",
+    "Alcune voci da inviare non si leggono più"
+  ],
+  "offline.damaged": [
+    "The file on this phone is damaged. Check your recent expenses and add the missing ones again.",
+    "Il file su questo telefono è danneggiato. Controlla le ultime spese e aggiungi di nuovo quelle che mancano."
+  ],
+  "offline.sign_out_title_one": ["Sign out and lose 1 item?", "Esci e perdi 1 voce?"],
+  "offline.sign_out_title_other": [
+    "Sign out and lose {{count}} items?",
+    "Esci e perdi {{count}} voci?"
+  ],
+  "offline.sign_out_one": [
+    "1 item hasn't been sent yet. If you sign out now, it's deleted from this phone and nobody will see it.",
+    "1 voce non è ancora stata inviata. Se esci ora, viene eliminata da questo telefono e non la vedrà nessuno."
+  ],
+  "offline.sign_out_other": [
+    "{{count}} items haven't been sent yet. If you sign out now, they're deleted from this phone and nobody will see them.",
+    "{{count}} voci non sono ancora state inviate. Se esci ora, vengono eliminate da questo telefono e non le vedrà nessuno."
+  ],
+  "offline.sign_out_stay": ["Stay signed in", "Non uscire"],
+  "offline.sign_out_go": ["Sign out and delete", "Esci ed elimina"],
+  "offline.other_title": [
+    "Someone else has unsent items here",
+    "Qui ci sono voci di un'altra persona"
+  ],
+  "offline.other_one": [
+    "Another account left 1 item to send on this phone. If you continue, it's deleted.",
+    "Un altro account ha lasciato 1 voce da inviare su questo telefono. Se continui, viene eliminata."
+  ],
+  "offline.other_other": [
+    "Another account left {{count}} items to send on this phone. If you continue, they're deleted.",
+    "Un altro account ha lasciato {{count}} voci da inviare su questo telefono. Se continui, vengono eliminate."
+  ],
+  "offline.other_back": ["Go back", "Torna indietro"],
+  "offline.other_go": ["Delete and continue", "Elimina e continua"],
+  "offline.already_sent": [
+    "It has already been sent. You'll find it among the expenses.",
+    "È già stata inviata. La trovi tra le spese."
+  ],
+  "offline.already_sent_payment": [
+    "It has already been sent. You'll find it among the expenses.",
+    "È già stato inviato. Lo trovi tra le spese."
+  ],
+  "offline.edit_too_late": [
+    "It was sent before you saved, so your changes were lost. You can edit it from its page.",
+    "È partita prima che salvassi, quindi le modifiche sono andate perse. Puoi modificarla dalla sua pagina."
+  ],
+  "offline.edit_too_late_payment": [
+    "It was sent before you saved, so your changes were lost. You can edit it from its page.",
+    "È partito prima che salvassi, quindi le modifiche sono andate perse. Puoi modificarlo dalla sua pagina."
+  ],
+  "offline.delete_title": ["Delete this expense?", "Eliminare questa spesa?"],
+  "offline.delete_title_payment": ["Delete this payment?", "Eliminare questo pagamento?"],
+  "offline.delete_message": [
+    "It's only on this phone, so nobody else has seen it. This can't be undone.",
+    "È solo su questo telefono, quindi non l'ha vista nessuno. Non si può annullare."
+  ],
+  "offline.delete_message_payment": [
+    "It's only on this phone, so nobody else has seen it. This can't be undone.",
+    "È solo su questo telefono, quindi non l'ha visto nessuno. Non si può annullare."
+  ],
+  "offline.other_unknown": [
+    "Another account left unsent items on this phone. If you continue, they're deleted.",
+    "Un altro account ha lasciato voci da inviare su questo telefono. Se continui, vengono eliminate."
+  ],
+  "offline.delete_account_one": [
+    "1 item hasn't been sent yet. It's deleted with your account.",
+    "1 voce non è ancora stata inviata. Viene eliminata con l'account."
+  ],
+  "offline.delete_account_other": [
+    "{{count}} items haven't been sent yet. They're deleted with your account.",
+    "{{count}} voci non sono ancora state inviate. Vengono eliminate con l'account."
+  ],
+  "offline.needs_connection_join": [
+    "You need a connection to join a group.",
+    "Per entrare in un gruppo serve la connessione."
+  ],
+  "offline.balance_changed": [
+    "The balance has changed. Check the amount.",
+    "Il saldo è cambiato. Controlla l'importo."
+  ],
+  "offline.search_partial": [
+    "Some of your activity couldn't be loaded. There may be more results.",
+    "Non è stato possibile caricare tutta l'attività. Potrebbero esserci altri risultati."
+  ],
+  "offline.changes_not_saved": [
+    "Your changes weren't saved. The expense is still waiting as it was.",
+    "Le modifiche non sono state salvate. La spesa è ancora in attesa com'era prima."
+  ],
+  "offline.changes_not_saved_payment": [
+    "Your changes weren't saved. The payment is still waiting as it was.",
+    "Le modifiche non sono state salvate. Il pagamento è ancora in attesa com'era prima."
+  ],
+  "offline.sign_out_unknown_title": [
+    "Sign out and lose unsent items?",
+    "Esci e perdi le voci da inviare?"
+  ],
+  "offline.sign_out_unknown": [
+    "Some items on this phone couldn't be read, so we can't say how many. If you sign out now, they're deleted. Some may already have been saved: check your expenses before adding them again.",
+    "Alcune voci su questo telefono non si leggono più, quindi non sappiamo quante sono. Se esci ora, vengono eliminate. Alcune potrebbero essere già state salvate: controlla le spese prima di aggiungerle di nuovo."
+  ],
+  "offline.sign_out_maybe_saved_one": [
+    "1 item isn't confirmed as saved yet. If you sign out now, it's deleted from this phone. It may already have been saved: check your expenses before adding it again.",
+    "1 voce non risulta ancora salvata. Se esci ora, viene eliminata da questo telefono. Potrebbe essere già stata salvata: controlla le spese prima di aggiungerla di nuovo."
+  ],
+  "offline.sign_out_maybe_saved_other": [
+    "{{count}} items aren't confirmed as saved yet. If you sign out now, they're deleted from this phone. Some may already have been saved: check your expenses before adding them again.",
+    "{{count}} voci non risultano ancora salvate. Se esci ora, vengono eliminate da questo telefono. Alcune potrebbero essere già state salvate: controlla le spese prima di aggiungerle di nuovo."
+  ],
+  "offline.delete_account_unknown": [
+    "Some unsent items on this phone couldn't be read. They're deleted with your account.",
+    "Alcune voci da inviare su questo telefono non si leggono più. Vengono eliminate con l'account."
+  ],
+  "offline.delete_account_maybe_saved_one": [
+    "1 item isn't confirmed as saved yet, so others may already see it. It's deleted from this phone with your account.",
+    "1 voce non risulta ancora salvata, ma gli altri potrebbero già vederla. Viene eliminata da questo telefono con l'account."
+  ],
+  "offline.delete_account_maybe_saved_other": [
+    "{{count}} items aren't confirmed as saved yet, so others may already see some of them. They're deleted from this phone with your account.",
+    "{{count}} voci non risultano ancora salvate, ma gli altri potrebbero già vederne alcune. Vengono eliminate da questo telefono con l'account."
+  ],
+  "offline.settle_refused_to": [
+    "A payment to {{name}} was not saved",
+    "Un pagamento a {{name}} non è stato salvato"
+  ],
+  "offline.settle_refused_from": [
+    "A payment from {{name}} was not saved",
+    "Un pagamento da {{name}} non è stato salvato"
+  ],
+  "offline.settle_refused": [
+    "{{amount}}. It's still in \"Waiting to send\": fix it or delete it there before you record another.",
+    "{{amount}}. È ancora in \"Da inviare\": sistemalo o eliminalo lì prima di registrarne un altro."
+  ]
+}
